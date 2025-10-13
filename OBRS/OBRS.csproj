@@ -1,0 +1,1448 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{45C8BCBC-6CBF-42D1-9BC2-B3052BC53616}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>OBRS</RootNamespace>
+    <AssemblyName>OBRS</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <PublishUrl>\\apbiphsh07\D0_ShareBrotherGroup\19_BPS\17_Installer\ORS\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Unc</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <InstallUrl>\\apbiphsh07\D0_ShareBrotherGroup\19_BPS\17_Installer\ORS\</InstallUrl>
+    <ApplicationRevision>226</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <CreateDesktopShortcut>true</CreateDesktopShortcut>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>AB2F6F0D6C970482725F6491A0B710D74B2C2BAA</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>OBRS_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>orsicon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ExcelDataReader, Version=3.6.0.0, Culture=neutral, PublicKeyToken=93517dbe6a4012fa, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelDataReader.3.6.0\lib\net45\ExcelDataReader.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="ExcelDataReader.DataSet, Version=3.6.0.0, Culture=neutral, PublicKeyToken=93517dbe6a4012fa, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelDataReader.DataSet.3.6.0\lib\net35\ExcelDataReader.DataSet.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=14.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Office.Interop.Excel.14.0.0.1\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Outlook, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\packages\Microsoft.Office.Interop.Outlook.15.0.4797.1004\lib\net20\Microsoft.Office.Interop.Outlook.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.Core, Version=1.0.1210.30, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Web.WebView2.1.0.1210.30\lib\net45\Microsoft.Web.WebView2.Core.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.WinForms, Version=1.0.1210.30, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Web.WebView2.1.0.1210.30\lib\net45\Microsoft.Web.WebView2.WinForms.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.Web.WebView2.Wpf, Version=1.0.1210.30, Culture=neutral, PublicKeyToken=2a8ab48044d2601e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Web.WebView2.1.0.1210.30\lib\net45\Microsoft.Web.WebView2.Wpf.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Office, Version=14.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Office.Excel.14.0.4760.1000\lib\net20\Office.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CHILDFRM_ADMINPAGE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CHILDFRM_ADMINPAGE.designer.cs">
+      <DependentUpon>CHILDFRM_ADMINPAGE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CHILDFRM_COMPANYNAME_LIST.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CHILDFRM_COMPANYNAME_LIST.Designer.cs">
+      <DependentUpon>CHILDFRM_COMPANYNAME_LIST.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CHILDFRM_DELIVERED_CATEGORY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CHILDFRM_DELIVERED_CATEGORY.Designer.cs">
+      <DependentUpon>CHILDFRM_DELIVERED_CATEGORY.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CHILDFRM_ENDORSETOWH_CATEGORY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CHILDFRM_ENDORSETOWH_CATEGORY.Designer.cs">
+      <DependentUpon>CHILDFRM_ENDORSETOWH_CATEGORY.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CHILDFRM_FORCOSTAPP_CATEGORY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CHILDFRM_FORCOSTAPP_CATEGORY.Designer.cs">
+      <DependentUpon>CHILDFRM_FORCOSTAPP_CATEGORY.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CHILDFRM_FORPICKUP_CATEGORY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CHILDFRM_FORPICKUP_CATEGORY.Designer.cs">
+      <DependentUpon>CHILDFRM_FORPICKUP_CATEGORY.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CHILDFRM_REJECT_CATEGORY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CHILDFRM_REJECT_CATEGORY.Designer.cs">
+      <DependentUpon>CHILDFRM_REJECT_CATEGORY.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CHILDFRM_REQUEST.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CHILDFRM_REQUEST.designer.cs">
+      <DependentUpon>CHILDFRM_REQUEST.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CHILDFRM_REQUESTCARGO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CHILDFRM_REQUESTCARGO.designer.cs">
+      <DependentUpon>CHILDFRM_REQUESTCARGO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CHILDFRM_REQUESTDOCUMENTS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CHILDFRM_REQUESTDOCUMENTS.designer.cs">
+      <DependentUpon>CHILDFRM_REQUESTDOCUMENTS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CHILDFRM_REQUESTORS_LIST.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CHILDFRM_REQUESTORS_LIST.Designer.cs">
+      <DependentUpon>CHILDFRM_REQUESTORS_LIST.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CHILDFRM_REQUEST_CATEGORY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CHILDFRM_REQUEST_CATEGORY.Designer.cs">
+      <DependentUpon>CHILDFRM_REQUEST_CATEGORY.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CHILDFRM_SHIPMENTSTATUS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CHILDFRM_SHIPMENTSTATUS.designer.cs">
+      <DependentUpon>CHILDFRM_SHIPMENTSTATUS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CHILDFRM_TRANSACTION_LOGS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CHILDFRM_TRANSACTION_LOGS.Designer.cs">
+      <DependentUpon>CHILDFRM_TRANSACTION_LOGS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CHILDFRM_USERACCESS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CHILDFRM_USERACCESS.Designer.cs">
+      <DependentUpon>CHILDFRM_USERACCESS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CHILFRM_ADMIN_ACCESS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CHILFRM_ADMIN_ACCESS.Designer.cs">
+      <DependentUpon>CHILFRM_ADMIN_ACCESS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Common.cs" />
+    <Compile Include="CRUD\BPS_LOGIN.cs" />
+    <Compile Include="CRUD\Connection.cs" />
+    <Compile Include="CRUD\CRUD.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_ADDITIONALREMARKS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_ADDITIONALREMARKS.Designer.cs">
+      <DependentUpon>FRM_ADDITIONALREMARKS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_ADD_CONSIGNEEINFO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_ADD_CONSIGNEEINFO.Designer.cs">
+      <DependentUpon>FRM_ADD_CONSIGNEEINFO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_ADD_REQUESTOR.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_ADD_REQUESTOR.Designer.cs">
+      <DependentUpon>FRM_ADD_REQUESTOR.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_BROWSER_DOCU_ORSPIC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_BROWSER_DOCU_ORSPIC.Designer.cs">
+      <DependentUpon>FRM_BROWSER_DOCU_ORSPIC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_CANCELLEDNOTIF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_CANCELLEDNOTIF.designer.cs">
+      <DependentUpon>FRM_CANCELLEDNOTIF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_CARGO_EDITPAGE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_CARGO_EDITPAGE.Designer.cs">
+      <DependentUpon>FRM_CARGO_EDITPAGE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_CARGO_VIEWPAGE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_CARGO_VIEWPAGE.Designer.cs">
+      <DependentUpon>FRM_CARGO_VIEWPAGE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_CENTRALIZEDAPPROVAL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_CENTRALIZEDAPPROVAL.Designer.cs">
+      <DependentUpon>FRM_CENTRALIZEDAPPROVAL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_DASHBOARD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_DASHBOARD.designer.cs">
+      <DependentUpon>FRM_DASHBOARD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_DELIVEREDNOTIF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_DELIVEREDNOTIF.designer.cs">
+      <DependentUpon>FRM_DELIVEREDNOTIF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_DELIVERED_CARGO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_DELIVERED_CARGO.Designer.cs">
+      <DependentUpon>FRM_DELIVERED_CARGO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_DELIVERED_DOCUMENT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_DELIVERED_DOCUMENT.Designer.cs">
+      <DependentUpon>FRM_DELIVERED_DOCUMENT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_DHL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_DHL.Designer.cs">
+      <DependentUpon>FRM_DHL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_DOCUMENTS_VIEWINGPAGE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_DOCUMENTS_VIEWINGPAGE.Designer.cs">
+      <DependentUpon>FRM_DOCUMENTS_VIEWINGPAGE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_DOWNLOAD_FINISHEDREQUEST.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_DOWNLOAD_FINISHEDREQUEST.Designer.cs">
+      <DependentUpon>FRM_DOWNLOAD_FINISHEDREQUEST.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_DOWNLOAD_FINISHEDREQUEST_DOCS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_DOWNLOAD_FINISHEDREQUEST_DOCS.Designer.cs">
+      <DependentUpon>FRM_DOWNLOAD_FINISHEDREQUEST_DOCS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_EDIT_CARGODETAILS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_EDIT_CARGODETAILS.Designer.cs">
+      <DependentUpon>FRM_EDIT_CARGODETAILS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_EDIT_CARGOITEMDESC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_EDIT_CARGOITEMDESC.Designer.cs">
+      <DependentUpon>FRM_EDIT_CARGOITEMDESC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_EDIT_DOCUMENTDETAILS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_EDIT_DOCUMENTDETAILS.Designer.cs">
+      <DependentUpon>FRM_EDIT_DOCUMENTDETAILS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_ENDORSETOWH_CARGO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_ENDORSETOWH_CARGO.Designer.cs">
+      <DependentUpon>FRM_ENDORSETOWH_CARGO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_ENDORSETOWH_DOCUMENT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_ENDORSETOWH_DOCUMENT.Designer.cs">
+      <DependentUpon>FRM_ENDORSETOWH_DOCUMENT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_FEDEX.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_FEDEX.Designer.cs">
+      <DependentUpon>FRM_FEDEX.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_FINISHED_CARGOREQUEST.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_FINISHED_CARGOREQUEST.Designer.cs">
+      <DependentUpon>FRM_FINISHED_CARGOREQUEST.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_FINISHED_DOCUMENTREQUEST.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_FINISHED_DOCUMENTREQUEST.Designer.cs">
+      <DependentUpon>FRM_FINISHED_DOCUMENTREQUEST.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_FORAPPROVALNOTIF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_FORAPPROVALNOTIF.designer.cs">
+      <DependentUpon>FRM_FORAPPROVALNOTIF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_FORCOSTAPP_CARGO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_FORCOSTAPP_CARGO.Designer.cs">
+      <DependentUpon>FRM_FORCOSTAPP_CARGO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_FORCOSTAPP_DOCUMENT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_FORCOSTAPP_DOCUMENT.Designer.cs">
+      <DependentUpon>FRM_FORCOSTAPP_DOCUMENT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_FORLOACOST_APP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_FORLOACOST_APP.Designer.cs">
+      <DependentUpon>FRM_FORLOACOST_APP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_FORPICKUPNOTIF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_FORPICKUPNOTIF.designer.cs">
+      <DependentUpon>FRM_FORPICKUPNOTIF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_FORPICKUP_CARGO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_FORPICKUP_CARGO.Designer.cs">
+      <DependentUpon>FRM_FORPICKUP_CARGO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_FORPICKUP_DOCUMENT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_FORPICKUP_DOCUMENT.Designer.cs">
+      <DependentUpon>FRM_FORPICKUP_DOCUMENT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_GUIDELINES.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_GUIDELINES.Designer.cs">
+      <DependentUpon>FRM_GUIDELINES.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_LOA_APPLICATION_NOTIF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_LOA_APPLICATION_NOTIF.Designer.cs">
+      <DependentUpon>FRM_LOA_APPLICATION_NOTIF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_LOGINPAGE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_LOGINPAGE.designer.cs">
+      <DependentUpon>FRM_LOGINPAGE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_MGRAPPROVAL_CATEGORY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_MGRAPPROVAL_CATEGORY.Designer.cs">
+      <DependentUpon>FRM_MGRAPPROVAL_CATEGORY.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_MGRCARGO_NOTIF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_MGRCARGO_NOTIF.Designer.cs">
+      <DependentUpon>FRM_MGRCARGO_NOTIF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_MGRDOCUMENTS_NOTIF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_MGRDOCUMENTS_NOTIF.Designer.cs">
+      <DependentUpon>FRM_MGRDOCUMENTS_NOTIF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_MOTHERFORM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_MOTHERFORM.designer.cs">
+      <DependentUpon>FRM_MOTHERFORM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_NEXTWDNOTIF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_NEXTWDNOTIF.designer.cs">
+      <DependentUpon>FRM_NEXTWDNOTIF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_NEXTWDNOTIF_CARGO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_NEXTWDNOTIF_CARGO.Designer.cs">
+      <DependentUpon>FRM_NEXTWDNOTIF_CARGO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_NEXTWDNOTIF_CARGOWLOA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_NEXTWDNOTIF_CARGOWLOA.Designer.cs">
+      <DependentUpon>FRM_NEXTWDNOTIF_CARGOWLOA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_NEXTWD_CATEGORY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_NEXTWD_CATEGORY.Designer.cs">
+      <DependentUpon>FRM_NEXTWD_CATEGORY.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_ONGOINGNOTIF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_ONGOINGNOTIF.designer.cs">
+      <DependentUpon>FRM_ONGOINGNOTIF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_ORSCARGO_PICAPPROVAL_NOTIF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_ORSCARGO_PICAPPROVAL_NOTIF.Designer.cs">
+      <DependentUpon>FRM_ORSCARGO_PICAPPROVAL_NOTIF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_ORSCARGO_SPVAPPROVAL_NOTIF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_ORSCARGO_SPVAPPROVAL_NOTIF.Designer.cs">
+      <DependentUpon>FRM_ORSCARGO_SPVAPPROVAL_NOTIF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_ORSDOC_PICAPPROVAL_NOTIF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_ORSDOC_PICAPPROVAL_NOTIF.Designer.cs">
+      <DependentUpon>FRM_ORSDOC_PICAPPROVAL_NOTIF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_ORSDOC_SPVAPPROVAL_NOTIF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_ORSDOC_SPVAPPROVAL_NOTIF.Designer.cs">
+      <DependentUpon>FRM_ORSDOC_SPVAPPROVAL_NOTIF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_ORSPIC_CATEGORY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_ORSPIC_CATEGORY.Designer.cs">
+      <DependentUpon>FRM_ORSPIC_CATEGORY.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_ORSSPV_CATEGORY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_ORSSPV_CATEGORY.Designer.cs">
+      <DependentUpon>FRM_ORSSPV_CATEGORY.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_REJECTEDREQUEST_CARGO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_REJECTEDREQUEST_CARGO.Designer.cs">
+      <DependentUpon>FRM_REJECTEDREQUEST_CARGO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_REJECTEDREQUEST_DOCUMENT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_REJECTEDREQUEST_DOCUMENT.Designer.cs">
+      <DependentUpon>FRM_REJECTEDREQUEST_DOCUMENT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_RELOAD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_RELOAD.Designer.cs">
+      <DependentUpon>FRM_RELOAD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_REMINDER.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_REMINDER.designer.cs">
+      <DependentUpon>FRM_REMINDER.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_REQUESTDOCUMENTS_EDITPAGE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_REQUESTDOCUMENTS_EDITPAGE.designer.cs">
+      <DependentUpon>FRM_REQUESTDOCUMENTS_EDITPAGE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_REQUESTNOTIF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_REQUESTNOTIF.designer.cs">
+      <DependentUpon>FRM_REQUESTNOTIF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_REQUESTNOTIF_CARGO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_REQUESTNOTIF_CARGO.Designer.cs">
+      <DependentUpon>FRM_REQUESTNOTIF_CARGO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_SECTIONMANAGER_NOTIF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_SECTIONMANAGER_NOTIF.Designer.cs">
+      <DependentUpon>FRM_SECTIONMANAGER_NOTIF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_TRANSACTIONLOGS_CARGO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_TRANSACTIONLOGS_CARGO.Designer.cs">
+      <DependentUpon>FRM_TRANSACTIONLOGS_CARGO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_TRANSACTIONLOGS_DOCUMENTS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_TRANSACTIONLOGS_DOCUMENTS.Designer.cs">
+      <DependentUpon>FRM_TRANSACTIONLOGS_DOCUMENTS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_UPDATE_CARGODETAILS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_UPDATE_CARGODETAILS.Designer.cs">
+      <DependentUpon>FRM_UPDATE_CARGODETAILS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_UPDATE_CARGOREQUEST.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_UPDATE_CARGOREQUEST.Designer.cs">
+      <DependentUpon>FRM_UPDATE_CARGOREQUEST.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_UPDATE_ITEMDESC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_UPDATE_ITEMDESC.Designer.cs">
+      <DependentUpon>FRM_UPDATE_ITEMDESC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_UPDATE_LOACARGODETAILS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_UPDATE_LOACARGODETAILS.Designer.cs">
+      <DependentUpon>FRM_UPDATE_LOACARGODETAILS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_UPDATE_LOAITEMDESC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_UPDATE_LOAITEMDESC.Designer.cs">
+      <DependentUpon>FRM_UPDATE_LOAITEMDESC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_UPLOAD_BILLINGDETAILS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_UPLOAD_BILLINGDETAILS.Designer.cs">
+      <DependentUpon>FRM_UPLOAD_BILLINGDETAILS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_UPLOAD_ESIGNATURE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_UPLOAD_ESIGNATURE.Designer.cs">
+      <DependentUpon>FRM_UPLOAD_ESIGNATURE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_UPLOAD_FORCOST_APP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_UPLOAD_FORCOST_APP.Designer.cs">
+      <DependentUpon>FRM_UPLOAD_FORCOST_APP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_UPLOAD_FORCOST_APP_CARGO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_UPLOAD_FORCOST_APP_CARGO.Designer.cs">
+      <DependentUpon>FRM_UPLOAD_FORCOST_APP_CARGO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_UPLOAD_LOA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_UPLOAD_LOA.Designer.cs">
+      <DependentUpon>FRM_UPLOAD_LOA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_VIEWINGOFFILES_DOCUMENT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_VIEWINGOFFILES_DOCUMENT.Designer.cs">
+      <DependentUpon>FRM_VIEWINGOFFILES_DOCUMENT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_VIEWINGOFILES_CARGO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_VIEWINGOFILES_CARGO.Designer.cs">
+      <DependentUpon>FRM_VIEWINGOFILES_CARGO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_VIEWINGOFPHOTO_CARGO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_VIEWINGOFPHOTO_CARGO.Designer.cs">
+      <DependentUpon>FRM_VIEWINGOFPHOTO_CARGO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_VIEWING_CARGO_BILLING.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_VIEWING_CARGO_BILLING.Designer.cs">
+      <DependentUpon>FRM_VIEWING_CARGO_BILLING.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_VIEWING_CARGO_FORCOSTAPP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_VIEWING_CARGO_FORCOSTAPP.Designer.cs">
+      <DependentUpon>FRM_VIEWING_CARGO_FORCOSTAPP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_VIEWING_DOC_BILLING.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_VIEWING_DOC_BILLING.Designer.cs">
+      <DependentUpon>FRM_VIEWING_DOC_BILLING.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_VIEWING_DOC_FORCOSTAPP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_VIEWING_DOC_FORCOSTAPP.Designer.cs">
+      <DependentUpon>FRM_VIEWING_DOC_FORCOSTAPP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_VIEWING_OF_CARGOPDF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_VIEWING_OF_CARGOPDF.Designer.cs">
+      <DependentUpon>FRM_VIEWING_OF_CARGOPDF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_VIEWING_OF_CARGOPDF2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_VIEWING_OF_CARGOPDF2.Designer.cs">
+      <DependentUpon>FRM_VIEWING_OF_CARGOPDF2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_VIEWING_OF_FILE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_VIEWING_OF_FILE.Designer.cs">
+      <DependentUpon>FRM_VIEWING_OF_FILE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_VIEWING_OF_FILE_CARGO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_VIEWING_OF_FILE_CARGO.Designer.cs">
+      <DependentUpon>FRM_VIEWING_OF_FILE_CARGO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_VIEWING_OF_FILE_CARGO2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_VIEWING_OF_FILE_CARGO2.Designer.cs">
+      <DependentUpon>FRM_VIEWING_OF_FILE_CARGO2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_VIEWING_OF_LOA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_VIEWING_OF_LOA.Designer.cs">
+      <DependentUpon>FRM_VIEWING_OF_LOA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FRM_VIEWING_URGENTREASON.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM_VIEWING_URGENTREASON.Designer.cs">
+      <DependentUpon>FRM_VIEWING_URGENTREASON.cs</DependentUpon>
+    </Compile>
+    <Compile Include="panelform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="panelform.Designer.cs">
+      <DependentUpon>panelform.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RevisionHistory_EditDocs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RevisionHistory_EditDocs.Designer.cs">
+      <DependentUpon>RevisionHistory_EditDocs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="sample.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="sample.Designer.cs">
+      <DependentUpon>sample.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SuccessfullyError.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SuccessfullyError.Designer.cs">
+      <DependentUpon>SuccessfullyError.cs</DependentUpon>
+    </Compile>
+    <Compile Include="testingform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="testingform.Designer.cs">
+      <DependentUpon>testingform.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UPLOAD_TEMPLATE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UPLOAD_TEMPLATE.Designer.cs">
+      <DependentUpon>UPLOAD_TEMPLATE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VERIFICATION_FORPICKUP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VERIFICATION_FORPICKUP.Designer.cs">
+      <DependentUpon>VERIFICATION_FORPICKUP.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="CHILDFRM_ADMINPAGE.resx">
+      <DependentUpon>CHILDFRM_ADMINPAGE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CHILDFRM_COMPANYNAME_LIST.resx">
+      <DependentUpon>CHILDFRM_COMPANYNAME_LIST.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CHILDFRM_DELIVERED_CATEGORY.resx">
+      <DependentUpon>CHILDFRM_DELIVERED_CATEGORY.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CHILDFRM_ENDORSETOWH_CATEGORY.resx">
+      <DependentUpon>CHILDFRM_ENDORSETOWH_CATEGORY.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CHILDFRM_FORCOSTAPP_CATEGORY.resx">
+      <DependentUpon>CHILDFRM_FORCOSTAPP_CATEGORY.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CHILDFRM_FORPICKUP_CATEGORY.resx">
+      <DependentUpon>CHILDFRM_FORPICKUP_CATEGORY.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CHILDFRM_REJECT_CATEGORY.resx">
+      <DependentUpon>CHILDFRM_REJECT_CATEGORY.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CHILDFRM_REQUEST.resx">
+      <DependentUpon>CHILDFRM_REQUEST.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CHILDFRM_REQUESTCARGO.resx">
+      <DependentUpon>CHILDFRM_REQUESTCARGO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CHILDFRM_REQUESTDOCUMENTS.resx">
+      <DependentUpon>CHILDFRM_REQUESTDOCUMENTS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CHILDFRM_REQUESTORS_LIST.resx">
+      <DependentUpon>CHILDFRM_REQUESTORS_LIST.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CHILDFRM_REQUEST_CATEGORY.resx">
+      <DependentUpon>CHILDFRM_REQUEST_CATEGORY.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CHILDFRM_SHIPMENTSTATUS.resx">
+      <DependentUpon>CHILDFRM_SHIPMENTSTATUS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CHILDFRM_TRANSACTION_LOGS.resx">
+      <DependentUpon>CHILDFRM_TRANSACTION_LOGS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CHILDFRM_USERACCESS.resx">
+      <DependentUpon>CHILDFRM_USERACCESS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CHILFRM_ADMIN_ACCESS.resx">
+      <DependentUpon>CHILFRM_ADMIN_ACCESS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_ADDITIONALREMARKS.resx">
+      <DependentUpon>FRM_ADDITIONALREMARKS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_ADD_CONSIGNEEINFO.resx">
+      <DependentUpon>FRM_ADD_CONSIGNEEINFO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_ADD_REQUESTOR.resx">
+      <DependentUpon>FRM_ADD_REQUESTOR.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_BROWSER_DOCU_ORSPIC.resx">
+      <DependentUpon>FRM_BROWSER_DOCU_ORSPIC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_CANCELLEDNOTIF.resx">
+      <DependentUpon>FRM_CANCELLEDNOTIF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_CARGO_EDITPAGE.resx">
+      <DependentUpon>FRM_CARGO_EDITPAGE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_CARGO_VIEWPAGE.resx">
+      <DependentUpon>FRM_CARGO_VIEWPAGE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_CENTRALIZEDAPPROVAL.resx">
+      <DependentUpon>FRM_CENTRALIZEDAPPROVAL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_DASHBOARD.resx">
+      <DependentUpon>FRM_DASHBOARD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_DELIVEREDNOTIF.resx">
+      <DependentUpon>FRM_DELIVEREDNOTIF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_DELIVERED_CARGO.resx">
+      <DependentUpon>FRM_DELIVERED_CARGO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_DELIVERED_DOCUMENT.resx">
+      <DependentUpon>FRM_DELIVERED_DOCUMENT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_DHL.resx">
+      <DependentUpon>FRM_DHL.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_DOCUMENTS_VIEWINGPAGE.resx">
+      <DependentUpon>FRM_DOCUMENTS_VIEWINGPAGE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_DOWNLOAD_FINISHEDREQUEST.resx">
+      <DependentUpon>FRM_DOWNLOAD_FINISHEDREQUEST.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_DOWNLOAD_FINISHEDREQUEST_DOCS.resx">
+      <DependentUpon>FRM_DOWNLOAD_FINISHEDREQUEST_DOCS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_EDIT_CARGODETAILS.resx">
+      <DependentUpon>FRM_EDIT_CARGODETAILS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_EDIT_CARGOITEMDESC.resx">
+      <DependentUpon>FRM_EDIT_CARGOITEMDESC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_EDIT_DOCUMENTDETAILS.resx">
+      <DependentUpon>FRM_EDIT_DOCUMENTDETAILS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_ENDORSETOWH_CARGO.resx">
+      <DependentUpon>FRM_ENDORSETOWH_CARGO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_ENDORSETOWH_DOCUMENT.resx">
+      <DependentUpon>FRM_ENDORSETOWH_DOCUMENT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_FEDEX.resx">
+      <DependentUpon>FRM_FEDEX.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_FINISHED_CARGOREQUEST.resx">
+      <DependentUpon>FRM_FINISHED_CARGOREQUEST.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_FINISHED_DOCUMENTREQUEST.resx">
+      <DependentUpon>FRM_FINISHED_DOCUMENTREQUEST.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_FORAPPROVALNOTIF.resx">
+      <DependentUpon>FRM_FORAPPROVALNOTIF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_FORCOSTAPP_CARGO.resx">
+      <DependentUpon>FRM_FORCOSTAPP_CARGO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_FORCOSTAPP_DOCUMENT.resx">
+      <DependentUpon>FRM_FORCOSTAPP_DOCUMENT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_FORLOACOST_APP.resx">
+      <DependentUpon>FRM_FORLOACOST_APP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_FORPICKUPNOTIF.resx">
+      <DependentUpon>FRM_FORPICKUPNOTIF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_FORPICKUP_CARGO.resx">
+      <DependentUpon>FRM_FORPICKUP_CARGO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_FORPICKUP_DOCUMENT.resx">
+      <DependentUpon>FRM_FORPICKUP_DOCUMENT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_GUIDELINES.resx">
+      <DependentUpon>FRM_GUIDELINES.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_LOA_APPLICATION_NOTIF.resx">
+      <DependentUpon>FRM_LOA_APPLICATION_NOTIF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_LOGINPAGE.resx">
+      <DependentUpon>FRM_LOGINPAGE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_MGRAPPROVAL_CATEGORY.resx">
+      <DependentUpon>FRM_MGRAPPROVAL_CATEGORY.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_MGRCARGO_NOTIF.resx">
+      <DependentUpon>FRM_MGRCARGO_NOTIF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_MGRDOCUMENTS_NOTIF.resx">
+      <DependentUpon>FRM_MGRDOCUMENTS_NOTIF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_MOTHERFORM.resx">
+      <DependentUpon>FRM_MOTHERFORM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_NEXTWDNOTIF.resx">
+      <DependentUpon>FRM_NEXTWDNOTIF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_NEXTWDNOTIF_CARGO.resx">
+      <DependentUpon>FRM_NEXTWDNOTIF_CARGO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_NEXTWDNOTIF_CARGOWLOA.resx">
+      <DependentUpon>FRM_NEXTWDNOTIF_CARGOWLOA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_NEXTWD_CATEGORY.resx">
+      <DependentUpon>FRM_NEXTWD_CATEGORY.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_ONGOINGNOTIF.resx">
+      <DependentUpon>FRM_ONGOINGNOTIF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_ORSCARGO_PICAPPROVAL_NOTIF.resx">
+      <DependentUpon>FRM_ORSCARGO_PICAPPROVAL_NOTIF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_ORSCARGO_SPVAPPROVAL_NOTIF.resx">
+      <DependentUpon>FRM_ORSCARGO_SPVAPPROVAL_NOTIF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_ORSDOC_PICAPPROVAL_NOTIF.resx">
+      <DependentUpon>FRM_ORSDOC_PICAPPROVAL_NOTIF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_ORSDOC_SPVAPPROVAL_NOTIF.resx">
+      <DependentUpon>FRM_ORSDOC_SPVAPPROVAL_NOTIF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_ORSPIC_CATEGORY.resx">
+      <DependentUpon>FRM_ORSPIC_CATEGORY.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_ORSSPV_CATEGORY.resx">
+      <DependentUpon>FRM_ORSSPV_CATEGORY.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_REJECTEDREQUEST_CARGO.resx">
+      <DependentUpon>FRM_REJECTEDREQUEST_CARGO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_REJECTEDREQUEST_DOCUMENT.resx">
+      <DependentUpon>FRM_REJECTEDREQUEST_DOCUMENT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_RELOAD.resx">
+      <DependentUpon>FRM_RELOAD.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_REMINDER.resx">
+      <DependentUpon>FRM_REMINDER.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_REQUESTDOCUMENTS_EDITPAGE.resx">
+      <DependentUpon>FRM_REQUESTDOCUMENTS_EDITPAGE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_REQUESTNOTIF.resx">
+      <DependentUpon>FRM_REQUESTNOTIF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_REQUESTNOTIF_CARGO.resx">
+      <DependentUpon>FRM_REQUESTNOTIF_CARGO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_SECTIONMANAGER_NOTIF.resx">
+      <DependentUpon>FRM_SECTIONMANAGER_NOTIF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_TRANSACTIONLOGS_CARGO.resx">
+      <DependentUpon>FRM_TRANSACTIONLOGS_CARGO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_TRANSACTIONLOGS_DOCUMENTS.resx">
+      <DependentUpon>FRM_TRANSACTIONLOGS_DOCUMENTS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_UPDATE_CARGODETAILS.resx">
+      <DependentUpon>FRM_UPDATE_CARGODETAILS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_UPDATE_CARGOREQUEST.resx">
+      <DependentUpon>FRM_UPDATE_CARGOREQUEST.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_UPDATE_ITEMDESC.resx">
+      <DependentUpon>FRM_UPDATE_ITEMDESC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_UPDATE_LOACARGODETAILS.resx">
+      <DependentUpon>FRM_UPDATE_LOACARGODETAILS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_UPDATE_LOAITEMDESC.resx">
+      <DependentUpon>FRM_UPDATE_LOAITEMDESC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_UPLOAD_BILLINGDETAILS.resx">
+      <DependentUpon>FRM_UPLOAD_BILLINGDETAILS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_UPLOAD_ESIGNATURE.resx">
+      <DependentUpon>FRM_UPLOAD_ESIGNATURE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_UPLOAD_FORCOST_APP.resx">
+      <DependentUpon>FRM_UPLOAD_FORCOST_APP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_UPLOAD_FORCOST_APP_CARGO.resx">
+      <DependentUpon>FRM_UPLOAD_FORCOST_APP_CARGO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_UPLOAD_LOA.resx">
+      <DependentUpon>FRM_UPLOAD_LOA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_VIEWINGOFFILES_DOCUMENT.resx">
+      <DependentUpon>FRM_VIEWINGOFFILES_DOCUMENT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_VIEWINGOFILES_CARGO.resx">
+      <DependentUpon>FRM_VIEWINGOFILES_CARGO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_VIEWINGOFPHOTO_CARGO.resx">
+      <DependentUpon>FRM_VIEWINGOFPHOTO_CARGO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_VIEWING_CARGO_BILLING.resx">
+      <DependentUpon>FRM_VIEWING_CARGO_BILLING.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_VIEWING_CARGO_FORCOSTAPP.resx">
+      <DependentUpon>FRM_VIEWING_CARGO_FORCOSTAPP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_VIEWING_DOC_BILLING.resx">
+      <DependentUpon>FRM_VIEWING_DOC_BILLING.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_VIEWING_DOC_FORCOSTAPP.resx">
+      <DependentUpon>FRM_VIEWING_DOC_FORCOSTAPP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_VIEWING_OF_CARGOPDF.resx">
+      <DependentUpon>FRM_VIEWING_OF_CARGOPDF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_VIEWING_OF_CARGOPDF2.resx">
+      <DependentUpon>FRM_VIEWING_OF_CARGOPDF2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_VIEWING_OF_FILE.resx">
+      <DependentUpon>FRM_VIEWING_OF_FILE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_VIEWING_OF_FILE_CARGO.resx">
+      <DependentUpon>FRM_VIEWING_OF_FILE_CARGO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_VIEWING_OF_FILE_CARGO2.resx">
+      <DependentUpon>FRM_VIEWING_OF_FILE_CARGO2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_VIEWING_OF_LOA.resx">
+      <DependentUpon>FRM_VIEWING_OF_LOA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FRM_VIEWING_URGENTREASON.resx">
+      <DependentUpon>FRM_VIEWING_URGENTREASON.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="panelform.resx">
+      <DependentUpon>panelform.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="RevisionHistory_EditDocs.resx">
+      <DependentUpon>RevisionHistory_EditDocs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sample.resx">
+      <DependentUpon>sample.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SuccessfullyError.resx">
+      <DependentUpon>SuccessfullyError.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="testingform.resx">
+      <DependentUpon>testingform.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UPLOAD_TEMPLATE.resx">
+      <DependentUpon>UPLOAD_TEMPLATE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VERIFICATION_FORPICKUP.resx">
+      <DependentUpon>VERIFICATION_FORPICKUP.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="OBRS_TemporaryKey.pfx" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\man.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image %287%291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %2824%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %2829%29 %281%291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow-91-32 %281%29.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow-27-32 %281%29.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %2823%291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\monitor-32 %281%29.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add-list-32.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\truck-2-32.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\administrator-32 %281%29.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\text-file-4-32.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bell-3-16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\upload-2-32.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\upload-2-321.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add-list-32 %281%29.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sinchronize-24.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sinchronize-241.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search-9-24.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit-12-24.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\save-24.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\brother-logo %281%291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\brother-logo %281%292.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\brother-logo %281%293.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\save-241.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\send-file-24.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit-12-241.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eye-2-24.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sinchronize-16.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sinchronize-242.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\loading-load.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\full-folder-32.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\upload-3-64.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\upload-3-641.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\x-mark-5-32.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-warehouse-32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-warehouse-321.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-w.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-delivery-32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-list-32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-warehouse-38.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-to-collection.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-create-document-38.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-shipment-38.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-to-collection1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-deliver-food-38.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-sell-stock-42.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-handle-with-care-42.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-in-transit-38.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-shipment-381.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-opened-folder-38.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-done-38.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-history-38.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-reject-38.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-not-applicable-40.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-name-40.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-box.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-shipment.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-pages.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-check.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-time.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-folder.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MicrosoftTeams-image %289%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MicrosoftTeams-image %2810%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\letter-i %281%29 %281111%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\conference-call-32 %281%29.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\check %283%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\loading1332.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PIC66.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\loading-load1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\folder-2-24.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MicrosoftTeams-image %2811%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image %2825%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close-window-32.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add-list-32 %281%291.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete-property-24.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-update.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-update1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image %2826%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image %2826%291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow-post-finance.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\home-4-24 %281%29.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\new-flashing-new.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\transparent-new.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sinchronize-161.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\upload-2-322.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\upload-2-24 %281%29.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sinchronize-243.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\printer-24.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="orsicon.ico" />
+    <None Include="Resources\Animation - 1746585319291.gif" />
+    <None Include="Resources\Animation - 1746585256279.gif" />
+    <None Include="Resources\Animation - 1746585204232 %281%29.gif" />
+    <None Include="Resources\wifixxx.gif" />
+    <None Include="Resources\Animation - 1746583531288.gif" />
+    <None Include="Resources\network.gif" />
+    <None Include="Resources\icons8-wi-fi-connected-50.png" />
+    <None Include="Resources\business-analysis2.gif" />
+    <None Include="Resources\business-analysis1.gif" />
+    <None Include="Resources\icons8-website-401.png" />
+    <None Include="Resources\icons8-website-40.png" />
+    <None Include="Resources\icons8-website-50.png" />
+    <None Include="Resources\image %2842%29.png" />
+    <None Include="Resources\ewaeaw.gif" />
+    <None Include="Resources\snow02.gif" />
+    <None Include="Resources\pngtree-christmas-top-border-vector-png-image_6889554-removebg-preview %281%29.png" />
+    <None Include="Resources\aaaa.png" />
+    <None Include="Resources\christmas-elements-for-your-designs-vector-17724709-removebg-preview %281%29 %281%29.png" />
+    <None Include="Resources\christmas-elements-for-your-designs-vector-17724709-removebg-preview %281%29.png" />
+    <None Include="Resources\Dark Green One Photo Merry Christmas Banner1.png" />
+    <None Include="Resources\christmas-holly-garland-clip-art-12-removebg-preview %281%29.png" />
+    <None Include="Resources\Dark Green One Photo Merry Christmas Banner %281%29.png" />
+    <None Include="Resources\image %2846%29 %281%29.png" />
+    <None Include="Resources\XX.png" />
+    <None Include="Resources\X.png" />
+    <None Include="Resources\XXXXXX.png" />
+    <None Include="Resources\XXXw.png" />
+    <None Include="Resources\icons8-dhl-dalsey,-hillblom-and-lynn-international-which-is-international-courier,-parcel,-and-express-mail-company-58.png" />
+    <None Include="Resources\icons8-fedex-58.png" />
+    <None Include="Resources\icons8-fedex-48.png" />
+    <None Include="Resources\fedex3.png" />
+    <None Include="Resources\fedex1.png" />
+    <None Include="Resources\fedex.png" />
+    <None Include="Resources\image %2846%29.png" />
+    <None Include="Resources\Dark Green One Photo Merry Christmas Banner.png" />
+    <None Include="Resources\New Project %2850%29.png" />
+    <None Include="Resources\pngtree-christmas-stickers-with-cute-gnomes-and-wishes-png-image_10728567-removebg-preview %281%29.png" />
+    <None Include="Resources\icons8-select.gif" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.Web.WebView2.1.0.1210.30\build\Microsoft.Web.WebView2.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.Web.WebView2.1.0.1210.30\build\Microsoft.Web.WebView2.targets'))" />
+  </Target>
+  <Import Project="..\packages\Microsoft.Web.WebView2.1.0.1210.30\build\Microsoft.Web.WebView2.targets" Condition="Exists('..\packages\Microsoft.Web.WebView2.1.0.1210.30\build\Microsoft.Web.WebView2.targets')" />
+</Project>

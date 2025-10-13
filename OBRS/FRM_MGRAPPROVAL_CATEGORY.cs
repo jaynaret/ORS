@@ -1,0 +1,267 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace OBRS
+{
+    public partial class FRM_MGRAPPROVAL_CATEGORY : Form
+    {
+        public static FRM_MGRAPPROVAL_CATEGORY _instance;
+        private Button currentBtn;
+        private Panel leftBorderBtn;
+        private Form currentChildForm;
+        public FRM_MGRAPPROVAL_CATEGORY()
+        {
+            _instance = this;
+            InitializeComponent();
+        }
+        private void Calculate(int i)
+        {
+            double pow = Math.Pow(i, i);
+        }
+        public void DoWork(IProgress<int> progress)
+        {
+            // This method is executed in the context of
+            // another thread (different than the main UI thread),
+            // so use only thread-safe code
+            for (int j = 0; j < 100000; j++)
+            {
+                Calculate(j);
+
+                // Use progress to notify UI thread that progress has
+                // changed
+                if (progress != null)
+                    progress.Report((j + 1) * 100 / 100000);
+            }
+        }
+        private void ActivateButton(object senderBtn, Color color)
+        {
+            if (senderBtn != null)
+            {
+                DisableButton();
+                //Button
+                currentBtn = (Button)senderBtn;
+                currentBtn.BackColor = Color.FromArgb(16, 85, 192);
+                currentBtn.ForeColor = color;
+                currentBtn.TextAlign = ContentAlignment.MiddleCenter;
+                //currentBtn.BackColor = color;
+                //currentBtn.TextImageRelation = TextImageRelation.TextBeforeImage;
+                //currentBtn.ImageAlign = ContentAlignment.MiddleRight;
+                //Left Border Button
+                leftBorderBtn.BackColor = color;
+                leftBorderBtn.Location = new Point(0, currentBtn.Location.Y);
+                leftBorderBtn.Visible = true;
+                leftBorderBtn.BringToFront();
+                //picturebox
+                //imageBox.BackColor = Color.FromArgb(36, 9, 53);
+                //imageBox.ForeColor = color;
+                //imageBox.Image = ContentAlignment.MiddleCenter;
+            }
+        }
+
+        private void OpenChildForm(Form childForm)
+        {
+            if (currentChildForm != null)
+            {
+                //open only form
+                currentChildForm.Close();
+            }
+            currentChildForm = childForm;
+            childForm.TopLevel = false;
+            childForm.FormBorderStyle = FormBorderStyle.None;
+            childForm.Dock = DockStyle.Fill;
+            panelDesktop.Controls.Add(childForm);
+            panelDesktop.Tag = childForm;
+            childForm.BringToFront();
+            childForm.Show();
+            // lblTitleChildForm.Text = childForm.Text;
+        }
+
+        private void DisableButton()
+        {
+            if (currentBtn != null)
+            {
+
+                currentBtn.BackColor = Color.FromArgb(16, 85, 192);
+                currentBtn.ForeColor = Color.Gainsboro;
+                currentBtn.TextAlign = ContentAlignment.MiddleCenter;
+                //currentBtn.BackColor = Color.Gainsboro;
+                //currentBtn.TextImageRelation = TextImageRelation.ImageBeforeText;
+                //currentBtn.ImageAlign = ContentAlignment.MiddleRight;
+
+            }
+        }
+
+        private void Reset()
+        {
+            DisableButton();
+            leftBorderBtn.Visible = false;
+            //   lblTitleChildForm.Text = "HOME";
+
+        }
+
+
+        private void btnCargo_Click(object sender, EventArgs e)
+        {
+            OpenChildForm(new FRM_MGRCARGO_NOTIF());
+
+            btnDocument.ForeColor = Color.WhiteSmoke;
+            btnDocument.BackColor = Color.FromArgb(0, 135, 122);
+
+            btnCargo.BackColor = Color.Yellow;
+            btnCargo.ForeColor = Color.Black;
+
+            //DataProgressBar.Step = 2;
+
+            //var progress = new Progress<int>(v =>
+            //{
+            //    // so it can safely update form controls
+            //    DataProgressBar.Value = v;
+            //});
+
+            //// Run operation in another thread
+            //await Task.Run(() => DoWork(progress));
+
+            //// TODO: Do something after all calculations
+            ////materialProgressBar1.Maximum = 100;    
+        }
+
+        public void opendocuments()
+        {
+            OpenChildForm(new FRM_MGRDOCUMENTS_NOTIF());
+        }
+
+        public void opencargo()
+        {
+            OpenChildForm(new FRM_MGRCARGO_NOTIF());
+        }
+
+
+        private void btnDocument_Click(object sender, EventArgs e)
+        {
+            OpenChildForm(new FRM_MGRDOCUMENTS_NOTIF());
+
+            btnDocument.ForeColor = Color.Black;
+            btnDocument.BackColor = Color.Yellow;
+
+            btnCargo.BackColor = Color.FromArgb(0, 135, 122);
+            btnCargo.ForeColor = Color.WhiteSmoke;
+
+            //DataProgressBar.Step = 2;
+
+            //var progress = new Progress<int>(v =>
+            //{
+            //    // so it can safely update form controls
+            //    DataProgressBar.Value = v;
+            //});
+
+            //// Run operation in another thread
+            //await Task.Run(() => DoWork(progress));
+
+            //// TODO: Do something after all calculations
+            ////materialProgressBar1.Maximum = 100;    
+        }
+
+        //----------------------------------------------------------------------------------->Select Count For Section SPV Approval Application
+        string countmgrapproval;
+        string countmgrapprovalx;
+        public void countall_tbl_masterlist_mgrrequest_documentscargo()
+        {
+            if (FRM_MOTHERFORM._instance.lblsection.Text == "SHIP")
+            {
+                string select_pending_forspvapproval = "select count(*) FROM [APBIPHBPSDB02].ORS.[dbo].[Tbl_Masterlist_Request_Documents] a join [dbo].[Tbl_ApprovalTRANSACTION] b on a.transacNum = b.[SYSTEM TRANSACTION] where [APPROVER ID] = 2";
+                bool Count_select_pending_forspvapproval = BPS_LOGIN.RETRIEVESINGLE(select_pending_forspvapproval);
+                if (Count_select_pending_forspvapproval == true)
+                {
+                    countmgrapproval = BPS_LOGIN.dt.Rows[0][0].ToString();
+
+                }
+                else
+                {
+
+                }
+                lbldocuments.Text = countmgrapproval;
+
+                string select_pending_forspvapprovalx = "select count(*) FROM [APBIPHBPSDB02].ORS.[dbo].[Tbl_Masterlist_Request_Cargo] a join [dbo].[Tbl_ApprovalTRANSACTION] b on a.transacNum = b.[SYSTEM TRANSACTION] where [APPROVER ID] = 2";
+                bool Count_select_pending_forspvapprovalx = BPS_LOGIN.RETRIEVESINGLE(select_pending_forspvapprovalx);
+                if (Count_select_pending_forspvapprovalx == true)
+                {
+                    countmgrapprovalx = BPS_LOGIN.dt.Rows[0][0].ToString();
+
+                }
+                else
+                {
+
+                }
+                lblCargo.Text = countmgrapprovalx;
+            }
+            else
+            {
+                string select_pending_forspvapproval = "select count(*) FROM [APBIPHBPSDB02].ORS.[dbo].[Tbl_Masterlist_Request_Documents] a join [dbo].[Tbl_ApprovalTRANSACTION] b on a.transacNum = b.[SYSTEM TRANSACTION] where section = '" + BPS_LOGIN.SECTION + "' AND [APPROVER ID] = 2";
+                bool Count_select_pending_forspvapproval = BPS_LOGIN.RETRIEVESINGLE(select_pending_forspvapproval);
+                if (Count_select_pending_forspvapproval == true)
+                {
+                    countmgrapproval = BPS_LOGIN.dt.Rows[0][0].ToString();
+
+                }
+                else
+                {
+
+                }
+                lbldocuments.Text = countmgrapproval;
+
+                string select_pending_forspvapprovalx = "select count(*) FROM [APBIPHBPSDB02].ORS.[dbo].[Tbl_Masterlist_Request_Cargo] a join [dbo].[Tbl_ApprovalTRANSACTION] b on a.transacNum = b.[SYSTEM TRANSACTION] where section = '" + BPS_LOGIN.SECTION + "' AND [APPROVER ID] = 2";
+                bool Count_select_pending_forspvapprovalx = BPS_LOGIN.RETRIEVESINGLE(select_pending_forspvapprovalx);
+                if (Count_select_pending_forspvapprovalx == true)
+                {
+                    countmgrapprovalx = BPS_LOGIN.dt.Rows[0][0].ToString();
+
+                }
+                else
+                {
+
+                }
+                lblCargo.Text = countmgrapprovalx;
+            }        
+        }
+
+        private void FRM_MGRAPPROVAL_CATEGORY_Load(object sender, EventArgs e)
+        {
+            countall_tbl_masterlist_mgrrequest_documentscargo();
+            timer2.Start();
+        }
+
+
+        public void click_SPV_button_docs()
+        {
+            btnDocument.PerformClick();
+        }
+
+        public void click_SPV_button_cargo()
+        {
+            btnCargo.PerformClick();
+        }
+
+        int timeleft = 5;
+        private void timer2_Tick(object sender, EventArgs e)
+        {
+            if (timeleft > 0)
+            {
+                timeleft = timeleft - 1;
+                lblcountdown.Text = timeleft + "";
+            }
+
+            if (lblcountdown.Text == "0")
+            {
+                timeleft = 5;
+                countall_tbl_masterlist_mgrrequest_documentscargo();
+            }
+        }
+    }
+}
