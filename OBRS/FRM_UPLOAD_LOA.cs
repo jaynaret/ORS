@@ -437,7 +437,7 @@ namespace OBRS
                 oXL = new Microsoft.Office.Interop.Excel.Application();
                 oXL.Visible = false;
 
-                oWB = oXL.Workbooks.Open(@"\\apbiphsh04\B1_BIPHCommon\13_Ship\00. OUTBOUND REQUEST SYSTEM\Cargo_31to80.xlsx");
+                oWB = oXL.Workbooks.Open(@"\\apbiphsh04\B1_BIPHCommon\13_Ship\00. OUTBOUND REQUEST SYSTEM\ORS_Template_80.xlsx");
 
                 //string currentSheet = "Sheet1";
                 //Microsoft.Office.Interop.Excel.Worksheet excelWorksheet =(Microsoft.Office.Interop.Excel.Worksheet)excelSheet.get_Item(currentSheet);
@@ -490,12 +490,13 @@ namespace OBRS
 
                 for (int i = 0; dtg_fortransfer_toexcel.RowCount > i; i++)
                 {
-                    oSheet1.Cells[35 + i, 2] = dtg_fortransfer_toexcel.Rows[i].Cells["Part Code"].Value.ToString();
-                    oSheet1.Cells[35 + i, 3] = dtg_fortransfer_toexcel.Rows[i].Cells["Description of Goods"].Value.ToString();
-                    oSheet1.Cells[35 + i, 5] = dtg_fortransfer_toexcel.Rows[i].Cells["Quantity"].Value.ToString();
-                    oSheet1.Cells[35 + i, 6] = dtg_fortransfer_toexcel.Rows[i].Cells["UOM"].Value.ToString();
-                    oSheet1.Cells[35 + i, 7] = dtg_fortransfer_toexcel.Rows[i].Cells["Unit Value"].Value.ToString();
-                    oSheet1.Cells[35 + i, 8] = dtg_fortransfer_toexcel.Rows[i].Cells["Total Amount"].Value.ToString();
+                    oSheet1.Cells[32 + i, 2] = dtg_fortransferPL.Rows[i].Cells["Part Code"].Value.ToString();
+                    oSheet1.Cells[32 + i, 3] = dtg_fortransferPL.Rows[i].Cells["Description of Goods"].Value.ToString();
+                    oSheet1.Cells[32 + i, 5] = dtg_fortransferPL.Rows[i].Cells["Quantity"].Value.ToString();
+                    oSheet1.Cells[32 + i, 6] = dtg_fortransferPL.Rows[i].Cells["UOM"].Value.ToString();
+                    oSheet1.Cells[32 + i, 7] = dtg_fortransferPL.Rows[i].Cells["Unit Value"].Value.ToString();
+                    oSheet1.Cells[32 + i, 8] = dtg_fortransferPL.Rows[i].Cells["Total Amount"].Value.ToString();
+                    oSheet1.Cells[32 + i, 9] = dtg_fortransferPL.Rows[i].Cells["Country of Origin"].Value.ToString();
                 }
 
                 oSheet1.Cells[122, 1] = FRM_LOA_APPLICATION_NOTIF.FIncoterms;
@@ -571,6 +572,8 @@ namespace OBRS
                     oSheet2.Cells[35 + i, 3] = dtg_fortransferPL.Rows[i].Cells["Description of Goods"].Value.ToString();
                     oSheet2.Cells[35 + i, 6] = dtg_fortransferPL.Rows[i].Cells["Quantity"].Value.ToString();
                     oSheet2.Cells[35 + i, 7] = dtg_fortransferPL.Rows[i].Cells["UOM"].Value.ToString();
+
+                    oSheet1.Cells[35 + i, 6] = dtg_fortransferPL.Rows[i].Cells["Country of Origin"].Value.ToString();
                 }
 
                 for (int i = 0; dtg_fortransferCargodetails.RowCount > i; i++)
@@ -644,7 +647,7 @@ namespace OBRS
                 oXL = new Microsoft.Office.Interop.Excel.Application();
                 oXL.Visible = false;
 
-                oWB = oXL.Workbooks.Open(@"\\apbiphsh04\B1_BIPHCommon\13_Ship\00. OUTBOUND REQUEST SYSTEM\Cargo_1to30.xlsx");
+                oWB = oXL.Workbooks.Open(@"\\apbiphsh04\B1_BIPHCommon\13_Ship\00. OUTBOUND REQUEST SYSTEM\ORS_Template_30.xlsx");
 
                 //string currentSheet = "Sheet1";
                 //Microsoft.Office.Interop.Excel.Worksheet excelWorksheet =(Microsoft.Office.Interop.Excel.Worksheet)excelSheet.get_Item(currentSheet);
@@ -711,10 +714,6 @@ namespace OBRS
                 oSheet1.Cells[14, 2] = "Attention to:" + "  " + FRM_LOA_APPLICATION_NOTIF.FContactPerson;
                 oSheet1.Cells[24, 1] = FRM_LOA_APPLICATION_NOTIF.FShipmentMode;
 
-
-
-
-
                 oSheet1.Cells[27, 3] = FRM_LOA_APPLICATION_NOTIF.FCountry;
                 oSheet1.Cells[35, 8] = FRM_LOA_APPLICATION_NOTIF.FTotalWeight;
                 oSheet1.Cells[69, 9] = FRM_LOA_APPLICATION_NOTIF.FTotalQtyPcs;
@@ -732,18 +731,26 @@ namespace OBRS
                 {
                     oSheet2.Cells[35 + i, 2] = dtg_fortransfer_toexcel.Rows[i].Cells["Part Code"].Value.ToString();
                     oSheet2.Cells[35 + i, 3] = dtg_fortransfer_toexcel.Rows[i].Cells["Description of Goods"].Value.ToString();
-                    oSheet2.Cells[35 + i, 5] = dtg_fortransfer_toexcel.Rows[i].Cells["Quantity"].Value.ToString();
-                    oSheet2.Cells[35 + i, 6] = dtg_fortransfer_toexcel.Rows[i].Cells["UOM"].Value.ToString();
-                    oSheet2.Cells[35 + i, 7] = dtg_fortransfer_toexcel.Rows[i].Cells["Unit Value"].Value.ToString();
-                    oSheet2.Cells[35 + i, 8] = dtg_fortransfer_toexcel.Rows[i].Cells["Total Amount"].Value.ToString();
+                    oSheet2.Cells[35 + i, 6] = dtg_fortransfer_toexcel.Rows[i].Cells["Quantity"].Value.ToString();
+                    oSheet2.Cells[35 + i, 7] = dtg_fortransfer_toexcel.Rows[i].Cells["UOM"].Value.ToString();
+                    oSheet2.Cells[35 + i, 8] = dtg_fortransfer_toexcel.Rows[i].Cells["Country of Origin"].Value.ToString();
+                    oSheet2.Cells[35 + i, 9] = dtg_fortransfer_toexcel.Rows[i].Cells["Weight"].Value.ToString();
                 }
 
                 for (int i = 0; dtg_fortransferPL.RowCount > i; i++)
                 {
-                    oSheet1.Cells[35 + i, 2] = dtg_fortransferPL.Rows[i].Cells["Part Code"].Value.ToString();
-                    oSheet1.Cells[35 + i, 3] = dtg_fortransferPL.Rows[i].Cells["Description of Goods"].Value.ToString();
-                    oSheet1.Cells[35 + i, 6] = dtg_fortransferPL.Rows[i].Cells["Quantity"].Value.ToString();
-                    oSheet1.Cells[35 + i, 7] = dtg_fortransferPL.Rows[i].Cells["UOM"].Value.ToString();
+                    //oSheet1.Cells[35 + i, 2] = dtg_fortransferPL.Rows[i].Cells["Part Code"].Value.ToString();
+                    //oSheet1.Cells[35 + i, 3] = dtg_fortransferPL.Rows[i].Cells["Description of Goods"].Value.ToString();
+                    //oSheet1.Cells[35 + i, 4] = dtg_fortransferPL.Rows[i].Cells["Quantity"].Value.ToString();
+                    //oSheet1.Cells[35 + i, 5] = dtg_fortransferPL.Rows[i].Cells["UOM"].Value.ToString();
+
+                    oSheet1.Cells[32 + i, 2] = dtg_fortransferPL.Rows[i].Cells["Part Code"].Value.ToString();
+                    oSheet1.Cells[32 + i, 3] = dtg_fortransferPL.Rows[i].Cells["Description of Goods"].Value.ToString();
+                    oSheet1.Cells[32 + i, 5] = dtg_fortransferPL.Rows[i].Cells["Quantity"].Value.ToString();
+                    oSheet1.Cells[32 + i, 6] = dtg_fortransferPL.Rows[i].Cells["UOM"].Value.ToString();
+                    oSheet1.Cells[32 + i, 7] = dtg_fortransferPL.Rows[i].Cells["Unit Value"].Value.ToString();
+                    oSheet1.Cells[32 + i, 8] = dtg_fortransferPL.Rows[i].Cells["Total Amount"].Value.ToString();
+                    oSheet1.Cells[32 + i, 9] = dtg_fortransferPL.Rows[i].Cells["Country of Origin"].Value.ToString();
                 }
 
                 for (int i = 0; dtg_fortransferCargodetails.RowCount > i; i++)
@@ -816,8 +823,6 @@ namespace OBRS
             oSheet1_.Cells[18, 2] = FRM_LOA_APPLICATION_NOTIF.FContactNumber;
            
             oSheet1_.Cells[20, 2] = FRM_LOA_APPLICATION_NOTIF.FSection;
-
-
 
             for (int i = 0; dtg_Descriptofgoods.RowCount > i; i++)
             {
