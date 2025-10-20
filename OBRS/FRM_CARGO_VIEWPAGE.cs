@@ -900,7 +900,7 @@ namespace OBRS
                 oXL = new Microsoft.Office.Interop.Excel.Application();
                 oXL.Visible = false;
 
-                oWB = oXL.Workbooks.Open(@"\\apbiphsh04\B1_BIPHCommon\13_Ship\00. OUTBOUND REQUEST SYSTEM\Cargo_31to80 - Copy.xlsx");
+                oWB = oXL.Workbooks.Open(@"\\apbiphsh04\B1_BIPHCommon\13_Ship\00. OUTBOUND REQUEST SYSTEM\ORS_Template_80.xlsx");
                 
 
                 //string currentSheet = "Sheet1";
@@ -1085,7 +1085,7 @@ namespace OBRS
                 oXL = new Microsoft.Office.Interop.Excel.Application();
                 oXL.Visible = false;
 
-                oWB = oXL.Workbooks.Open(@"\\apbiphsh04\B1_BIPHCommon\13_Ship\00. OUTBOUND REQUEST SYSTEM\Cargo_1to30.xlsx");
+                oWB = oXL.Workbooks.Open(@"\\apbiphsh04\B1_BIPHCommon\13_Ship\00. OUTBOUND REQUEST SYSTEM\ORS_Template_30.xlsx");
 
                 //string currentSheet = "Sheet1";
                 //Microsoft.Office.Interop.Excel.Worksheet excelWorksheet =(Microsoft.Office.Interop.Excel.Worksheet)excelSheet.get_Item(currentSheet);
