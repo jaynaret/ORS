@@ -28,7 +28,7 @@
     <MapFileExtensions>true</MapFileExtensions>
     <CreateWebPageOnPublish>true</CreateWebPageOnPublish>
     <WebPage>publish.htm</WebPage>
-    <ApplicationRevision>227</ApplicationRevision>
+    <ApplicationRevision>228</ApplicationRevision>
     <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
     <UseApplicationTrust>false</UseApplicationTrust>
     <CreateDesktopShortcut>true</CreateDesktopShortcut>
@@ -218,6 +218,12 @@
     <Compile Include="CRUD\BPS_LOGIN.cs" />
     <Compile Include="CRUD\Connection.cs" />
     <Compile Include="CRUD\CRUD.cs" />
+    <Compile Include="FilesDisplay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FilesDisplay.Designer.cs">
+      <DependentUpon>FilesDisplay.cs</DependentUpon>
+    </Compile>
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -813,6 +819,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="CHILFRM_ADMIN_ACCESS.resx">
       <DependentUpon>CHILFRM_ADMIN_ACCESS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FilesDisplay.resx">
+      <DependentUpon>FilesDisplay.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>

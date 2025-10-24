@@ -172,7 +172,6 @@
             this.txtPartcode = new System.Windows.Forms.TextBox();
             this.txtSalesOrder = new System.Windows.Forms.TextBox();
             this.button3 = new System.Windows.Forms.Button();
-            this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.dtg_itemdescription = new System.Windows.Forms.DataGridView();
             this.dtg_esignature = new System.Windows.Forms.DataGridView();
             this.groupBox11 = new System.Windows.Forms.GroupBox();
@@ -185,27 +184,29 @@
             this.groupBox12 = new System.Windows.Forms.GroupBox();
             this.txtTotalAmount = new System.Windows.Forms.TextBox();
             this.panel5 = new System.Windows.Forms.Panel();
-            this.btnApproval = new System.Windows.Forms.Button();
-            this.btnCancelLoa = new System.Windows.Forms.Button();
-            this.btnRejectRequest = new System.Windows.Forms.Button();
-            this.btnORSPICFILES = new System.Windows.Forms.Button();
             this.btnUrgent = new System.Windows.Forms.Button();
-            this.picDelivered = new System.Windows.Forms.PictureBox();
             this.lblDelivered = new System.Windows.Forms.Label();
-            this.picForpickup = new System.Windows.Forms.PictureBox();
             this.lblForpickup = new System.Windows.Forms.Label();
-            this.picEndorse = new System.Windows.Forms.PictureBox();
             this.lblendorse = new System.Windows.Forms.Label();
             this.lblendorse1 = new System.Windows.Forms.Label();
-            this.btnUploadLoa = new System.Windows.Forms.Button();
-            this.btnViewLoa = new System.Windows.Forms.Button();
             this.btnUploadBilling = new System.Windows.Forms.Button();
-            this.btnEdit = new System.Windows.Forms.Button();
-            this.btnSave = new System.Windows.Forms.Button();
             this.btnUploadCostApplication = new System.Windows.Forms.Button();
             this.btnVerifyCostApp = new System.Windows.Forms.Button();
             this.btnVerification = new System.Windows.Forms.Button();
             this.btnConfirm = new System.Windows.Forms.Button();
+            this.WebViewFileDisplay = new System.Windows.Forms.Button();
+            this.btnApproval = new System.Windows.Forms.Button();
+            this.btnCancelLoa = new System.Windows.Forms.Button();
+            this.btnRejectRequest = new System.Windows.Forms.Button();
+            this.btnORSPICFILES = new System.Windows.Forms.Button();
+            this.picDelivered = new System.Windows.Forms.PictureBox();
+            this.picForpickup = new System.Windows.Forms.PictureBox();
+            this.picEndorse = new System.Windows.Forms.PictureBox();
+            this.pictureBox2 = new System.Windows.Forms.PictureBox();
+            this.btnUploadLoa = new System.Windows.Forms.Button();
+            this.btnViewLoa = new System.Windows.Forms.Button();
+            this.btnEdit = new System.Windows.Forms.Button();
+            this.btnSave = new System.Windows.Forms.Button();
             this.panel7.SuspendLayout();
             this.panel4.SuspendLayout();
             this.groupBox5.SuspendLayout();
@@ -224,7 +225,6 @@
             this.groupBox9.SuspendLayout();
             this.groupBox10.SuspendLayout();
             this.panelItemdescription.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dtg_itemdescription)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dtg_esignature)).BeginInit();
             this.groupBox11.SuspendLayout();
@@ -233,6 +233,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.picDelivered)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.picForpickup)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.picEndorse)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.SuspendLayout();
             // 
             // panel3
@@ -1855,16 +1856,6 @@
             this.button3.UseVisualStyleBackColor = false;
             this.button3.Click += new System.EventHandler(this.button3_Click);
             // 
-            // pictureBox2
-            // 
-            this.pictureBox2.Location = new System.Drawing.Point(480, 69);
-            this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(42, 40);
-            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox2.TabIndex = 128;
-            this.pictureBox2.TabStop = false;
-            this.pictureBox2.Visible = false;
-            // 
             // dtg_itemdescription
             // 
             this.dtg_itemdescription.AllowUserToAddRows = false;
@@ -2034,6 +2025,7 @@
             // 
             // panel5
             // 
+            this.panel5.Controls.Add(this.WebViewFileDisplay);
             this.panel5.Controls.Add(this.btnApproval);
             this.panel5.Controls.Add(this.btnCancelLoa);
             this.panel5.Controls.Add(this.btnRejectRequest);
@@ -2068,6 +2060,183 @@
             this.panel5.Name = "panel5";
             this.panel5.Size = new System.Drawing.Size(698, 639);
             this.panel5.TabIndex = 105;
+            // 
+            // btnUrgent
+            // 
+            this.btnUrgent.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(160)))), ((int)(((byte)(50)))), ((int)(((byte)(34)))));
+            this.btnUrgent.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(103)))), ((int)(((byte)(84)))));
+            this.btnUrgent.FlatAppearance.BorderSize = 2;
+            this.btnUrgent.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnUrgent.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnUrgent.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.btnUrgent.Location = new System.Drawing.Point(511, 280);
+            this.btnUrgent.Name = "btnUrgent";
+            this.btnUrgent.Size = new System.Drawing.Size(180, 33);
+            this.btnUrgent.TabIndex = 122;
+            this.btnUrgent.Text = "REASON OF URGENCY";
+            this.btnUrgent.UseVisualStyleBackColor = false;
+            this.btnUrgent.Visible = false;
+            this.btnUrgent.Click += new System.EventHandler(this.btnUrgent_Click);
+            // 
+            // lblDelivered
+            // 
+            this.lblDelivered.AutoSize = true;
+            this.lblDelivered.Font = new System.Drawing.Font("Segoe UI Black", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblDelivered.ForeColor = System.Drawing.Color.Gray;
+            this.lblDelivered.Location = new System.Drawing.Point(404, 602);
+            this.lblDelivered.Name = "lblDelivered";
+            this.lblDelivered.Size = new System.Drawing.Size(67, 13);
+            this.lblDelivered.TabIndex = 116;
+            this.lblDelivered.Text = "DELIVERED";
+            this.lblDelivered.Visible = false;
+            // 
+            // lblForpickup
+            // 
+            this.lblForpickup.AutoSize = true;
+            this.lblForpickup.Font = new System.Drawing.Font("Segoe UI Black", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblForpickup.ForeColor = System.Drawing.Color.Gray;
+            this.lblForpickup.Location = new System.Drawing.Point(404, 580);
+            this.lblForpickup.Name = "lblForpickup";
+            this.lblForpickup.Size = new System.Drawing.Size(76, 13);
+            this.lblForpickup.TabIndex = 114;
+            this.lblForpickup.Text = "FOR PICK UP";
+            this.lblForpickup.Visible = false;
+            // 
+            // lblendorse
+            // 
+            this.lblendorse.AutoSize = true;
+            this.lblendorse.Font = new System.Drawing.Font("Segoe UI Black", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblendorse.ForeColor = System.Drawing.Color.Gray;
+            this.lblendorse.Location = new System.Drawing.Point(404, 558);
+            this.lblendorse.Name = "lblendorse";
+            this.lblendorse.Size = new System.Drawing.Size(100, 13);
+            this.lblendorse.TabIndex = 112;
+            this.lblendorse.Text = "ENDORSE TO WH";
+            this.lblendorse.Visible = false;
+            // 
+            // lblendorse1
+            // 
+            this.lblendorse1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblendorse1.AutoSize = true;
+            this.lblendorse1.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblendorse1.ForeColor = System.Drawing.Color.Red;
+            this.lblendorse1.Location = new System.Drawing.Point(532, 579);
+            this.lblendorse1.Name = "lblendorse1";
+            this.lblendorse1.Size = new System.Drawing.Size(150, 13);
+            this.lblendorse1.TabIndex = 106;
+            this.lblendorse1.Text = "* Are item/s already in WH?";
+            this.lblendorse1.Visible = false;
+            // 
+            // btnUploadBilling
+            // 
+            this.btnUploadBilling.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(150)))), ((int)(((byte)(136)))));
+            this.btnUploadBilling.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnUploadBilling.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(105)))), ((int)(((byte)(95)))));
+            this.btnUploadBilling.FlatAppearance.BorderSize = 2;
+            this.btnUploadBilling.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnUploadBilling.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnUploadBilling.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.btnUploadBilling.Location = new System.Drawing.Point(535, 522);
+            this.btnUploadBilling.Name = "btnUploadBilling";
+            this.btnUploadBilling.Size = new System.Drawing.Size(156, 33);
+            this.btnUploadBilling.TabIndex = 119;
+            this.btnUploadBilling.Text = "UPLOAD BILLING DETAILS";
+            this.btnUploadBilling.UseVisualStyleBackColor = false;
+            this.btnUploadBilling.Visible = false;
+            this.btnUploadBilling.Click += new System.EventHandler(this.btnUploadBilling_Click);
+            // 
+            // btnUploadCostApplication
+            // 
+            this.btnUploadCostApplication.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(150)))), ((int)(((byte)(136)))));
+            this.btnUploadCostApplication.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnUploadCostApplication.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(105)))), ((int)(((byte)(95)))));
+            this.btnUploadCostApplication.FlatAppearance.BorderSize = 2;
+            this.btnUploadCostApplication.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnUploadCostApplication.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnUploadCostApplication.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.btnUploadCostApplication.Location = new System.Drawing.Point(535, 522);
+            this.btnUploadCostApplication.Name = "btnUploadCostApplication";
+            this.btnUploadCostApplication.Size = new System.Drawing.Size(156, 33);
+            this.btnUploadCostApplication.TabIndex = 120;
+            this.btnUploadCostApplication.Text = "UPLOAD COST APPLICATION";
+            this.btnUploadCostApplication.UseVisualStyleBackColor = false;
+            this.btnUploadCostApplication.Visible = false;
+            this.btnUploadCostApplication.Click += new System.EventHandler(this.btnUploadCostApplication_Click);
+            // 
+            // btnVerifyCostApp
+            // 
+            this.btnVerifyCostApp.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(150)))), ((int)(((byte)(136)))));
+            this.btnVerifyCostApp.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnVerifyCostApp.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(105)))), ((int)(((byte)(95)))));
+            this.btnVerifyCostApp.FlatAppearance.BorderSize = 2;
+            this.btnVerifyCostApp.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnVerifyCostApp.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnVerifyCostApp.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.btnVerifyCostApp.Location = new System.Drawing.Point(505, 599);
+            this.btnVerifyCostApp.Name = "btnVerifyCostApp";
+            this.btnVerifyCostApp.Size = new System.Drawing.Size(180, 33);
+            this.btnVerifyCostApp.TabIndex = 121;
+            this.btnVerifyCostApp.Text = "VERIFY COST APPLICATION";
+            this.btnVerifyCostApp.UseVisualStyleBackColor = false;
+            this.btnVerifyCostApp.Visible = false;
+            this.btnVerifyCostApp.Click += new System.EventHandler(this.btnVerifyCostApp_Click);
+            // 
+            // btnVerification
+            // 
+            this.btnVerification.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(150)))), ((int)(((byte)(136)))));
+            this.btnVerification.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnVerification.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(105)))), ((int)(((byte)(95)))));
+            this.btnVerification.FlatAppearance.BorderSize = 2;
+            this.btnVerification.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnVerification.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnVerification.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.btnVerification.Location = new System.Drawing.Point(511, 599);
+            this.btnVerification.Name = "btnVerification";
+            this.btnVerification.Size = new System.Drawing.Size(180, 33);
+            this.btnVerification.TabIndex = 118;
+            this.btnVerification.Text = "VIEWING OF VERIFICATION";
+            this.btnVerification.UseVisualStyleBackColor = false;
+            this.btnVerification.Visible = false;
+            this.btnVerification.Click += new System.EventHandler(this.btnVerification_Click);
+            // 
+            // btnConfirm
+            // 
+            this.btnConfirm.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnConfirm.BackColor = System.Drawing.Color.DarkGoldenrod;
+            this.btnConfirm.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnConfirm.FlatAppearance.BorderColor = System.Drawing.Color.Tan;
+            this.btnConfirm.FlatAppearance.BorderSize = 2;
+            this.btnConfirm.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnConfirm.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnConfirm.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.btnConfirm.Location = new System.Drawing.Point(542, 596);
+            this.btnConfirm.Name = "btnConfirm";
+            this.btnConfirm.Size = new System.Drawing.Size(133, 38);
+            this.btnConfirm.TabIndex = 107;
+            this.btnConfirm.Text = "CONFIRM";
+            this.btnConfirm.UseVisualStyleBackColor = false;
+            this.btnConfirm.Visible = false;
+            this.btnConfirm.Click += new System.EventHandler(this.btnConfirm_Click);
+            // 
+            // WebViewFileDisplay
+            // 
+            this.WebViewFileDisplay.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(150)))), ((int)(((byte)(136)))));
+            this.WebViewFileDisplay.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(105)))), ((int)(((byte)(95)))));
+            this.WebViewFileDisplay.FlatAppearance.BorderSize = 2;
+            this.WebViewFileDisplay.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.WebViewFileDisplay.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.WebViewFileDisplay.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.WebViewFileDisplay.Image = global::OBRS.Properties.Resources.folder_2_24;
+            this.WebViewFileDisplay.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.WebViewFileDisplay.Location = new System.Drawing.Point(358, 280);
+            this.WebViewFileDisplay.Name = "WebViewFileDisplay";
+            this.WebViewFileDisplay.Padding = new System.Windows.Forms.Padding(8, 0, 15, 0);
+            this.WebViewFileDisplay.Size = new System.Drawing.Size(147, 33);
+            this.WebViewFileDisplay.TabIndex = 131;
+            this.WebViewFileDisplay.Text = "ORS PIC FILES";
+            this.WebViewFileDisplay.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.WebViewFileDisplay.UseVisualStyleBackColor = false;
+            this.WebViewFileDisplay.Click += new System.EventHandler(this.WebViewFileDisplay_Click);
             // 
             // btnApproval
             // 
@@ -2149,23 +2318,6 @@
             this.btnORSPICFILES.Visible = false;
             this.btnORSPICFILES.Click += new System.EventHandler(this.btnORSPICFILES_Click);
             // 
-            // btnUrgent
-            // 
-            this.btnUrgent.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(160)))), ((int)(((byte)(50)))), ((int)(((byte)(34)))));
-            this.btnUrgent.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(103)))), ((int)(((byte)(84)))));
-            this.btnUrgent.FlatAppearance.BorderSize = 2;
-            this.btnUrgent.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnUrgent.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnUrgent.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.btnUrgent.Location = new System.Drawing.Point(511, 280);
-            this.btnUrgent.Name = "btnUrgent";
-            this.btnUrgent.Size = new System.Drawing.Size(180, 33);
-            this.btnUrgent.TabIndex = 122;
-            this.btnUrgent.Text = "REASON OF URGENCY";
-            this.btnUrgent.UseVisualStyleBackColor = false;
-            this.btnUrgent.Visible = false;
-            this.btnUrgent.Click += new System.EventHandler(this.btnUrgent_Click);
-            // 
             // picDelivered
             // 
             this.picDelivered.Image = global::OBRS.Properties.Resources.check__3_;
@@ -2176,18 +2328,6 @@
             this.picDelivered.TabIndex = 117;
             this.picDelivered.TabStop = false;
             this.picDelivered.Visible = false;
-            // 
-            // lblDelivered
-            // 
-            this.lblDelivered.AutoSize = true;
-            this.lblDelivered.Font = new System.Drawing.Font("Segoe UI Black", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblDelivered.ForeColor = System.Drawing.Color.Gray;
-            this.lblDelivered.Location = new System.Drawing.Point(404, 602);
-            this.lblDelivered.Name = "lblDelivered";
-            this.lblDelivered.Size = new System.Drawing.Size(67, 13);
-            this.lblDelivered.TabIndex = 116;
-            this.lblDelivered.Text = "DELIVERED";
-            this.lblDelivered.Visible = false;
             // 
             // picForpickup
             // 
@@ -2200,18 +2340,6 @@
             this.picForpickup.TabStop = false;
             this.picForpickup.Visible = false;
             // 
-            // lblForpickup
-            // 
-            this.lblForpickup.AutoSize = true;
-            this.lblForpickup.Font = new System.Drawing.Font("Segoe UI Black", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblForpickup.ForeColor = System.Drawing.Color.Gray;
-            this.lblForpickup.Location = new System.Drawing.Point(404, 580);
-            this.lblForpickup.Name = "lblForpickup";
-            this.lblForpickup.Size = new System.Drawing.Size(76, 13);
-            this.lblForpickup.TabIndex = 114;
-            this.lblForpickup.Text = "FOR PICK UP";
-            this.lblForpickup.Visible = false;
-            // 
             // picEndorse
             // 
             this.picEndorse.Image = global::OBRS.Properties.Resources.check__3_;
@@ -2223,30 +2351,15 @@
             this.picEndorse.TabStop = false;
             this.picEndorse.Visible = false;
             // 
-            // lblendorse
+            // pictureBox2
             // 
-            this.lblendorse.AutoSize = true;
-            this.lblendorse.Font = new System.Drawing.Font("Segoe UI Black", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblendorse.ForeColor = System.Drawing.Color.Gray;
-            this.lblendorse.Location = new System.Drawing.Point(404, 558);
-            this.lblendorse.Name = "lblendorse";
-            this.lblendorse.Size = new System.Drawing.Size(100, 13);
-            this.lblendorse.TabIndex = 112;
-            this.lblendorse.Text = "ENDORSE TO WH";
-            this.lblendorse.Visible = false;
-            // 
-            // lblendorse1
-            // 
-            this.lblendorse1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblendorse1.AutoSize = true;
-            this.lblendorse1.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblendorse1.ForeColor = System.Drawing.Color.Red;
-            this.lblendorse1.Location = new System.Drawing.Point(532, 579);
-            this.lblendorse1.Name = "lblendorse1";
-            this.lblendorse1.Size = new System.Drawing.Size(150, 13);
-            this.lblendorse1.TabIndex = 106;
-            this.lblendorse1.Text = "* Are item/s already in WH?";
-            this.lblendorse1.Visible = false;
+            this.pictureBox2.Location = new System.Drawing.Point(480, 69);
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.Size = new System.Drawing.Size(42, 40);
+            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox2.TabIndex = 128;
+            this.pictureBox2.TabStop = false;
+            this.pictureBox2.Visible = false;
             // 
             // btnUploadLoa
             // 
@@ -2288,24 +2401,6 @@
             this.btnViewLoa.Visible = false;
             this.btnViewLoa.Click += new System.EventHandler(this.btnViewLoa_Click);
             // 
-            // btnUploadBilling
-            // 
-            this.btnUploadBilling.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(150)))), ((int)(((byte)(136)))));
-            this.btnUploadBilling.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnUploadBilling.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(105)))), ((int)(((byte)(95)))));
-            this.btnUploadBilling.FlatAppearance.BorderSize = 2;
-            this.btnUploadBilling.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnUploadBilling.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnUploadBilling.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.btnUploadBilling.Location = new System.Drawing.Point(535, 522);
-            this.btnUploadBilling.Name = "btnUploadBilling";
-            this.btnUploadBilling.Size = new System.Drawing.Size(156, 33);
-            this.btnUploadBilling.TabIndex = 119;
-            this.btnUploadBilling.Text = "UPLOAD BILLING DETAILS";
-            this.btnUploadBilling.UseVisualStyleBackColor = false;
-            this.btnUploadBilling.Visible = false;
-            this.btnUploadBilling.Click += new System.EventHandler(this.btnUploadBilling_Click);
-            // 
             // btnEdit
             // 
             this.btnEdit.BackColor = System.Drawing.Color.White;
@@ -2345,79 +2440,6 @@
             this.btnSave.UseVisualStyleBackColor = false;
             this.btnSave.Visible = false;
             this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
-            // 
-            // btnUploadCostApplication
-            // 
-            this.btnUploadCostApplication.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(150)))), ((int)(((byte)(136)))));
-            this.btnUploadCostApplication.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnUploadCostApplication.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(105)))), ((int)(((byte)(95)))));
-            this.btnUploadCostApplication.FlatAppearance.BorderSize = 2;
-            this.btnUploadCostApplication.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnUploadCostApplication.Font = new System.Drawing.Font("Segoe UI", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnUploadCostApplication.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.btnUploadCostApplication.Location = new System.Drawing.Point(535, 522);
-            this.btnUploadCostApplication.Name = "btnUploadCostApplication";
-            this.btnUploadCostApplication.Size = new System.Drawing.Size(156, 33);
-            this.btnUploadCostApplication.TabIndex = 120;
-            this.btnUploadCostApplication.Text = "UPLOAD COST APPLICATION";
-            this.btnUploadCostApplication.UseVisualStyleBackColor = false;
-            this.btnUploadCostApplication.Visible = false;
-            this.btnUploadCostApplication.Click += new System.EventHandler(this.btnUploadCostApplication_Click);
-            // 
-            // btnVerifyCostApp
-            // 
-            this.btnVerifyCostApp.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(150)))), ((int)(((byte)(136)))));
-            this.btnVerifyCostApp.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnVerifyCostApp.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(105)))), ((int)(((byte)(95)))));
-            this.btnVerifyCostApp.FlatAppearance.BorderSize = 2;
-            this.btnVerifyCostApp.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnVerifyCostApp.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnVerifyCostApp.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.btnVerifyCostApp.Location = new System.Drawing.Point(505, 599);
-            this.btnVerifyCostApp.Name = "btnVerifyCostApp";
-            this.btnVerifyCostApp.Size = new System.Drawing.Size(180, 33);
-            this.btnVerifyCostApp.TabIndex = 121;
-            this.btnVerifyCostApp.Text = "VERIFY COST APPLICATION";
-            this.btnVerifyCostApp.UseVisualStyleBackColor = false;
-            this.btnVerifyCostApp.Visible = false;
-            this.btnVerifyCostApp.Click += new System.EventHandler(this.btnVerifyCostApp_Click);
-            // 
-            // btnVerification
-            // 
-            this.btnVerification.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(150)))), ((int)(((byte)(136)))));
-            this.btnVerification.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnVerification.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(105)))), ((int)(((byte)(95)))));
-            this.btnVerification.FlatAppearance.BorderSize = 2;
-            this.btnVerification.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnVerification.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnVerification.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.btnVerification.Location = new System.Drawing.Point(511, 599);
-            this.btnVerification.Name = "btnVerification";
-            this.btnVerification.Size = new System.Drawing.Size(180, 33);
-            this.btnVerification.TabIndex = 118;
-            this.btnVerification.Text = "VIEWING OF VERIFICATION";
-            this.btnVerification.UseVisualStyleBackColor = false;
-            this.btnVerification.Visible = false;
-            this.btnVerification.Click += new System.EventHandler(this.btnVerification_Click);
-            // 
-            // btnConfirm
-            // 
-            this.btnConfirm.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnConfirm.BackColor = System.Drawing.Color.DarkGoldenrod;
-            this.btnConfirm.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnConfirm.FlatAppearance.BorderColor = System.Drawing.Color.Tan;
-            this.btnConfirm.FlatAppearance.BorderSize = 2;
-            this.btnConfirm.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnConfirm.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnConfirm.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.btnConfirm.Location = new System.Drawing.Point(542, 596);
-            this.btnConfirm.Name = "btnConfirm";
-            this.btnConfirm.Size = new System.Drawing.Size(133, 38);
-            this.btnConfirm.TabIndex = 107;
-            this.btnConfirm.Text = "CONFIRM";
-            this.btnConfirm.UseVisualStyleBackColor = false;
-            this.btnConfirm.Visible = false;
-            this.btnConfirm.Click += new System.EventHandler(this.btnConfirm_Click);
             // 
             // FRM_UPDATE_CARGOREQUEST
             // 
@@ -2466,7 +2488,6 @@
             this.groupBox10.ResumeLayout(false);
             this.panelItemdescription.ResumeLayout(false);
             this.panelItemdescription.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dtg_itemdescription)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dtg_esignature)).EndInit();
             this.groupBox11.ResumeLayout(false);
@@ -2478,6 +2499,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.picDelivered)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.picForpickup)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.picEndorse)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -2649,5 +2671,6 @@
         private System.Windows.Forms.DataGridView dtg_fortransferCargodetails;
         private System.Windows.Forms.DataGridView dtg_fortransferPL;
         private System.Windows.Forms.DataGridView dtg_fortransfer_toexcel;
+        private System.Windows.Forms.Button WebViewFileDisplay;
     }
 }

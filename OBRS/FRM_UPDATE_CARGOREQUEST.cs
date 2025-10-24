@@ -3846,5 +3846,11 @@ namespace OBRS
         {
 
         }
+
+        private void WebViewFileDisplay_Click(object sender, EventArgs e)
+        {
+            FilesDisplay filesDisplay = new FilesDisplay(txtTransacNum.Text);
+            filesDisplay.Show();
+        }
     }
 }

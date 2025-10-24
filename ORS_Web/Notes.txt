@@ -1,0 +1,18 @@
+﻿Packing / Inv Link
+\\apbiphsh04\B1_BIPHCommon\13_Ship\00. OUTBOUND REQUEST SYSTEM\Cargo Request\BPS TRIAL SIDE_202406002.pdf
+Tbl_Cargo_Label_InvoicePacking
+
+Cargo label
+\\apbiphsh04\B1_BIPHCommon\13_Ship\00. OUTBOUND REQUEST SYSTEM\Cargo Label\Cargo_Label_202406002.pdf
+Tbl_Cargo_Label
+
+LOA
+\\apbiphsh04\B1_BIPHCommon\19_BPS\02_Application\FY2023\OUTBOUND REQUEST\LOA APPLICATION FORMS\
+Tbl_LOA_Application
+
+All 3 reference key = Transnum
+
+Star of the show
+FRM_UPDATE_CARGOREQUEST
+
+Data Source=APBIPHBPSDB02;Initial Catalog=ORS;Integrated Security=False ;User ID = ORS_2; Password = abcde1234;MultipleActiveResultSets=true;"
