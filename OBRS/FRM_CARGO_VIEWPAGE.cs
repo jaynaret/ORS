@@ -945,8 +945,8 @@ namespace OBRS
 
                 //string currentSheet = "Sheet1";
                 //Microsoft.Office.Interop.Excel.Worksheet excelWorksheet =(Microsoft.Office.Interop.Excel.Worksheet)excelSheet.get_Item(currentSheet);
-                oSheet2 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[2];
-                oSheet1 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[1];
+                oSheet2 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[2]; //PL
+                oSheet1 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[1]; //INV
                 //Microsoft.Office.Interop.Excel.Range items = (Microsoft.Office.Interop.Excel.Range)oSheet.Cells[35, 2]; // - DTG PASTE
                 //oSheet.Cells[4, 24] = Home.ratesss;// sum 
 
@@ -1129,8 +1129,8 @@ namespace OBRS
 
                 //string currentSheet = "Sheet1";
                 //Microsoft.Office.Interop.Excel.Worksheet excelWorksheet =(Microsoft.Office.Interop.Excel.Worksheet)excelSheet.get_Item(currentSheet);
-                oSheet2 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[2];
-                oSheet1 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[1];
+                oSheet2 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[2]; //PL
+                oSheet1 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[1]; //INV
                 //Microsoft.Office.Interop.Excel.Range items = (Microsoft.Office.Interop.Excel.Range)oSheet.Cells[35, 2]; // - DTG PASTE
                 //oSheet.Cells[4, 24] = Home.ratesss;// sum 
 
@@ -1176,8 +1176,8 @@ namespace OBRS
                 }
                 oSheet2.Cells[27, 3] = CHILDFRM_REQUESTCARGO.Country;
                 oSheet2.Cells[72, 1] = CHILDFRM_REQUESTCARGO.Incoterms;
-                oSheet2.Cells[65, 8] = "$" + CHILDFRM_REQUESTCARGO.TotalAmount;
-                oSheet2.Cells[65, 5] = CHILDFRM_REQUESTCARGO.TotalQtyPcs;
+                //oSheet1.Cells[57, 8] = "$" + CHILDFRM_REQUESTCARGO.TotalAmount;
+                //oSheet2.Cells[65, 5] = CHILDFRM_REQUESTCARGO.TotalQtyPcs;
                 oSheet2.Cells[71, 3] = country_origin;
                 oSheet2.Cells[73, 1] = txtRemarksinput.Text;
 
