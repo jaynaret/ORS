@@ -27,7 +27,7 @@ namespace OBRS
 
         private void webView21_CoreWebView2InitializationCompleted(object sender, Microsoft.Web.WebView2.Core.CoreWebView2InitializationCompletedEventArgs e)
         {
-            webView21.Source = new Uri("https://localhost:7218/AllFileLinks/Details/" + transactionNumber);
+            webView21.Source = new Uri("http://apbiphbpswb01:6543/AllFileLinks/Details/" + transactionNumber);
         }
     }
 }

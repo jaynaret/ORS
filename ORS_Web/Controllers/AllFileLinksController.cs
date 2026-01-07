@@ -134,26 +134,29 @@ namespace ORS_Web.Controllers
             {
                 try
                 {
-                    if (!System.IO.File.Exists(file.FileLink))
-                        continue;
-
+                    var fileName = Path.GetFileName(file.FileLink);
                     var targetDir = Path.Combine(uploadsRoot, file.Source, transNum);
                     if (!Directory.Exists(targetDir))
                         Directory.CreateDirectory(targetDir);
 
-                    var fileName = Path.GetFileName(file.FileLink);
                     var destPath = Path.Combine(targetDir, fileName);
 
-                    if (!System.IO.File.Exists(destPath))
+                    // Only copy if the UNC path exists
+                    if (System.IO.File.Exists(file.FileLink) && !System.IO.File.Exists(destPath))
                         System.IO.File.Copy(file.FileLink, destPath, true);
 
+                    // ✅ Always rewrite the public path no matter what
                     file.FileLink = $"/uploads/{file.Source}/{transNum}/{fileName}";
                 }
                 catch (Exception ex)
                 {
                     Console.WriteLine($"Error moving file: {ex.Message}");
+                    // still rewrite even if error
+                    var fallbackFileName = Path.GetFileName(file.FileLink);
+                    file.FileLink = $"/uploads/{file.Source}/{transNum}/{fallbackFileName}";
                 }
             }
+
 
             return View(allFileLinks);
         }
