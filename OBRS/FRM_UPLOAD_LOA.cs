@@ -651,8 +651,8 @@ namespace OBRS
 
                 //string currentSheet = "Sheet1";
                 //Microsoft.Office.Interop.Excel.Worksheet excelWorksheet =(Microsoft.Office.Interop.Excel.Worksheet)excelSheet.get_Item(currentSheet);
-                oSheet2 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[2];
-                oSheet1 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[1];
+                oSheet2 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[2]; //PL
+                oSheet1 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[1]; //INV
                 //Microsoft.Office.Interop.Excel.Range items = (Microsoft.Office.Interop.Excel.Range)oSheet.Cells[35, 2]; // - DTG PASTE
                 //oSheet.Cells[4, 24] = Home.ratesss;// sum 
 
@@ -661,13 +661,13 @@ namespace OBRS
                 country_origin = CRUD.dt.Rows[0]["Country of Origin"].ToString();
                 description = CRUD.dt.Rows[0]["Description of Goods"].ToString();
 
-                oSheet2.Cells[3, 6] = FRM_UPDATE_CARGOREQUEST.transanum_to_uploadloa;// 2nd Floor 
-                oSheet2.Cells[3, 7] = DateTime.Now.ToString("dd-MMM-yy");
+                oSheet2.Cells[3, 8] = FRM_UPDATE_CARGOREQUEST.transanum_to_uploadloa;// 2nd Floor 
+                oSheet2.Cells[3, 9] = DateTime.Now.ToString("dd-MMM-yy");
                 oSheet2.Cells[9, 2] = FRM_LOA_APPLICATION_NOTIF.FCompanyName;
                 oSheet2.Cells[10, 2] = FRM_LOA_APPLICATION_NOTIF.FAddress;
                 oSheet2.Cells[11, 2] = FRM_LOA_APPLICATION_NOTIF.FCity;
                 oSheet2.Cells[12, 2] = FRM_LOA_APPLICATION_NOTIF.FCountry;
-                oSheet2.Cells[5, 6] = FRM_LOA_APPLICATION_NOTIF.FTypeOfInvoice;
+                oSheet2.Cells[5, 8] = FRM_LOA_APPLICATION_NOTIF.FTypeOfInvoice;
                 oSheet2.Cells[13, 2] = "Contact no:" + "  " + FRM_LOA_APPLICATION_NOTIF.FContactNumber;
                 oSheet2.Cells[14, 2] = "Attention to:" + "  " + FRM_LOA_APPLICATION_NOTIF.FContactPerson;
                 oSheet2.Cells[24, 1] = FRM_LOA_APPLICATION_NOTIF.FShipmentMode;
@@ -713,30 +713,31 @@ namespace OBRS
                 }
                 oSheet2.Cells[27, 3] = FRM_LOA_APPLICATION_NOTIF.FCountry;
                 oSheet2.Cells[72, 1] = FRM_LOA_APPLICATION_NOTIF.FIncoterms;
-                oSheet2.Cells[65, 8] = "$" + FRM_LOA_APPLICATION_NOTIF.FTotalAmount;
-                oSheet2.Cells[65, 5] = FRM_LOA_APPLICATION_NOTIF.FTotalQtyPcs;
+                //oSheet2.Cells[65, 8] = "$" + FRM_LOA_APPLICATION_NOTIF.FTotalAmount;
+                //oSheet2.Cells[65, 5] = FRM_LOA_APPLICATION_NOTIF.FTotalQtyPcs;
                 oSheet2.Cells[71, 3] = country_origin;
 
 
                 oSheet1.Cells[3, 7] = FRM_UPDATE_CARGOREQUEST.transanum_to_uploadloa;// 2nd Floor 
                 oSheet1.Cells[3, 8] = DateTime.Now.ToString("dd-MMM-yy");
-                oSheet1.Cells[9, 2] = FRM_LOA_APPLICATION_NOTIF.FCompanyName;
-                oSheet1.Cells[10, 2] = FRM_LOA_APPLICATION_NOTIF.FAddress;
-                oSheet1.Cells[11, 2] = FRM_LOA_APPLICATION_NOTIF.FCity;
-                oSheet1.Cells[12, 2] = FRM_LOA_APPLICATION_NOTIF.FCountry;
-                oSheet1.Cells[5, 7] = FRM_LOA_APPLICATION_NOTIF.FTypeOfInvoice;
-                oSheet1.Cells[13, 2] = "Contact no:" + "  " + FRM_LOA_APPLICATION_NOTIF.FContactNumber;
-                oSheet1.Cells[14, 2] = "Attention to:" + "  " + FRM_LOA_APPLICATION_NOTIF.FContactPerson;
+                oSheet1.Cells[8, 2] = FRM_LOA_APPLICATION_NOTIF.FCompanyName;
+                oSheet1.Cells[9, 2] = FRM_LOA_APPLICATION_NOTIF.FAddress;
+                oSheet1.Cells[10, 2] = FRM_LOA_APPLICATION_NOTIF.FCity;
+                oSheet1.Cells[11, 2] = FRM_LOA_APPLICATION_NOTIF.FCountry;
+                oSheet1.Cells[5, 6] = FRM_LOA_APPLICATION_NOTIF.FTypeOfInvoice;
+                oSheet1.Cells[12, 2] = "Contact no:" + "  " + FRM_LOA_APPLICATION_NOTIF.FContactNumber;
+                oSheet1.Cells[13, 2] = "Attention to:" + "  " + FRM_LOA_APPLICATION_NOTIF.FContactPerson;
                 oSheet1.Cells[22, 1] = FRM_LOA_APPLICATION_NOTIF.FShipmentMode;
 
                 oSheet1.Cells[27, 3] = FRM_LOA_APPLICATION_NOTIF.FCountry;
                 //oSheet1.Cells[35, 8] = FRM_LOA_APPLICATION_NOTIF.FTotalWeight;
-                oSheet1.Cells[69, 9] = FRM_LOA_APPLICATION_NOTIF.FTotalQtyPcs;
-                oSheet1.Cells[70, 9] = FRM_LOA_APPLICATION_NOTIF.FTotalWeight;
-                oSheet1.Cells[71, 9] = FRM_LOA_APPLICATION_NOTIF.FTotalNoOfBox;
-                oSheet1.Cells[72, 9] = FRM_LOA_APPLICATION_NOTIF.FTotalVolumem3;
-                oSheet1.Cells[82, 1] = FRM_LOA_APPLICATION_NOTIF.FIncoterms;
-                oSheet1.Cells[81, 3] = country_origin;
+                oSheet2.Cells[68, 3] = FRM_LOA_APPLICATION_NOTIF.FTotalQtyPcs;
+                oSheet2.Cells[69, 3] = FRM_LOA_APPLICATION_NOTIF.FTotalWeight;
+                oSheet2.Cells[70, 3] = FRM_LOA_APPLICATION_NOTIF.FTotalNoOfBox;
+                oSheet2.Cells[71, 3] = FRM_LOA_APPLICATION_NOTIF.FTotalVolumem3;
+                oSheet2.Cells[80, 3] = country_origin;
+                oSheet2.Cells[81, 3] = FRM_LOA_APPLICATION_NOTIF.FIncoterms;
+                
 
                 //items.Select(); // - DTG PASTE
                 //oSheet.PasteSpecial(items, Type.Missing, Type.Missing, Type.Missing, Type.Missing, Type.Missing, true); // - DTG PASTE
@@ -770,10 +771,10 @@ namespace OBRS
 
                 for (int i = 0; dtg_fortransferCargodetails.RowCount > i; i++)
                 {
-                    oSheet1.Cells[68 + i, 2] = dtg_fortransferCargodetails.Rows[i].Cells["No. of Packages"].Value.ToString();
-                    oSheet1.Cells[68 + i, 3] = dtg_fortransferCargodetails.Rows[i].Cells["Length"].Value.ToString();
-                    oSheet1.Cells[68 + i, 4] = dtg_fortransferCargodetails.Rows[i].Cells["Width"].Value.ToString();
-                    oSheet1.Cells[68 + i, 5] = dtg_fortransferCargodetails.Rows[i].Cells["Height"].Value.ToString();
+                    oSheet2.Cells[68 + i, 6] = dtg_fortransferCargodetails.Rows[i].Cells["No. of Packages"].Value.ToString();
+                    oSheet2.Cells[68 + i, 7] = dtg_fortransferCargodetails.Rows[i].Cells["Length"].Value.ToString();
+                    oSheet2.Cells[68 + i, 8] = dtg_fortransferCargodetails.Rows[i].Cells["Width"].Value.ToString();
+                    oSheet2.Cells[68 + i, 9] = dtg_fortransferCargodetails.Rows[i].Cells["Height"].Value.ToString();
                 }
 
                 // Set the page setup to A4
