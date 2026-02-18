@@ -712,7 +712,7 @@ namespace OBRS
                     oSheet1.Cells[28, 6] = "-";
                 }
                 oSheet2.Cells[27, 3] = FRM_LOA_APPLICATION_NOTIF.FCountry;
-                oSheet2.Cells[72, 1] = FRM_LOA_APPLICATION_NOTIF.FIncoterms;
+                oSheet1.Cells[61, 3] = FRM_LOA_APPLICATION_NOTIF.FIncoterms;
                 //oSheet2.Cells[65, 8] = "$" + FRM_LOA_APPLICATION_NOTIF.FTotalAmount;
                 //oSheet2.Cells[65, 5] = FRM_LOA_APPLICATION_NOTIF.FTotalQtyPcs;
                 oSheet2.Cells[71, 3] = country_origin;

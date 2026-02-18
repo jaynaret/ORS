@@ -398,8 +398,8 @@ namespace OBRS
         }
 
         public void insert_targetdate()
-        {
-            string insert_intotbltargetdate = "INSERT INTO [dbo].[Tbl_Additional_Target_Date] ([TargetDate],[TransacNum]) VALUES ('"+CHILDFRM_REQUESTCARGO.targetdate+"','"+transactionnumber+"')";
+        {   
+                string insert_intotbltargetdate = "INSERT INTO [dbo].[Tbl_Additional_Target_Date] ([TargetDate],[TransacNum]) VALUES ('"+CHILDFRM_REQUESTCARGO.targetdate+"','"+transactionnumber+"')";
             CRUD.CUD(insert_intotbltargetdate);
         }
 
