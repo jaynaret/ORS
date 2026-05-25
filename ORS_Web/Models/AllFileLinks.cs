@@ -5,7 +5,8 @@
         public int Id { get; set; }
 
         public string FileLink { get; set; }
-
+        
+        public string? ActualPath { get; set; } 
         public string Source { get; set; }
     }
 }

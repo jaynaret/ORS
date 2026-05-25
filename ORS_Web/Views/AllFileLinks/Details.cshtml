@@ -1,4 +1,5 @@
-﻿@model IEnumerable<ORS_Web.Models.AllFileLinks>
+﻿@using System.Text.Encodings.Web
+@model IEnumerable<ORS_Web.Models.AllFileLinks>
 
 @{
     Layout = null;
@@ -13,6 +14,7 @@
             "CargoLabel" => "Cargo Label Document",
             "InvoicePacking" => "Invoice & Packing List",
             "UploadFileCargo" => "Cargo Documents",
+            "ChecklistUploads" => "Checklist Documents",
             "OtherFiles" => "Other Files",
             _ => src
         };
@@ -36,8 +38,8 @@
         }
 
         .viewer-container {
-            display: flex;
-            flex-wrap: wrap;
+            /* display: flex;
+            flex-wrap: wrap; */
             gap: 1.5rem;
             margin-top: 1rem;
         }
@@ -148,6 +150,7 @@
                                         {
                                             <button class="btn btn-outline-secondary w-100 text-start mb-2 view-pdf view-btn"
                                                     data-pdf="@file.FileLink"
+                                                    data-raw-path="@file.ActualPath"
                                                     data-source="@label">
                                                 <i class="bi bi-file-earmark-pdf"></i>
                                                 @System.IO.Path.GetFileName(file.FileLink)
@@ -165,6 +168,7 @@
                                 <div class="d-grid gap-2 mb-2">
                                     <button class="btn btn-outline-secondary text-start view-pdf view-btn"
                                             data-pdf="@file.FileLink"
+                                            data-raw-path="@file.ActualPath"
                                             data-source="@label">
                                         <i class="bi bi-file-earmark-pdf"></i> @label
                                     </button>
@@ -178,33 +182,50 @@
 
 
             <!-- Right: PDF Viewer -->
-            <div class="pdf-viewer">
+            @* <div class="pdf-viewer">
                 <iframe id="pdfViewer" src=""></iframe>
-            </div>
+            </div> *@
         </div>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script>
         const pdfButtons = document.querySelectorAll(".view-pdf");
-        const pdfViewer = document.getElementById("pdfViewer");
 
         pdfButtons.forEach(btn => {
             btn.addEventListener("click", function () {
                 pdfButtons.forEach(b => b.classList.remove("active-file"));
                 this.classList.add("active-file");
 
-                const pdfUrl = this.getAttribute("data-pdf");
-                pdfViewer.src = pdfUrl;
+                // Use the RAW network path from your model
+                const rawNetworkPath = this.getAttribute("data-raw-path");
+
+                // Send the path to the WinForms container
+                if (window.chrome && window.chrome.webview) {
+                    window.chrome.webview.postMessage(rawNetworkPath);
+                } else {
+                    console.error("Not running inside a WebView2 container.");
+                }
             });
         });
 
         // Auto-load first file
-        const firstBtn = document.querySelector(".view-pdf");
-        if (firstBtn) {
-            firstBtn.classList.add("active-file");
-            pdfViewer.src = firstBtn.getAttribute("data-pdf");
-        }
+        // const firstBtn = document.querySelector(".view-pdf");
+        // if (firstBtn) {
+        //     firstBtn.classList.add("active-file");
+        //     pdfViewer.src = firstBtn.getAttribute("data-pdf");
+        // }
     </script>
+    @if (ViewBag.ErrorLogs != null)
+    {
+        <script>
+            console.group("File Sync Errors");
+            @foreach (var log in ViewBag.ErrorLogs)
+            {
+                    @:console.error("@Html.Raw(JavaScriptEncoder.Default.Encode(log))");
+            }
+            console.groupEnd();
+        </script>
+    }
 </body>
 </html>

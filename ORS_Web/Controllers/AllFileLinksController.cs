@@ -50,6 +50,16 @@ namespace ORS_Web.Controllers
                 }
             )
             .Union(
+
+                from checklist in _context.ChecklistUploads
+                select new AllFileLinks
+                {
+                    Id = (int)checklist.Id,
+                    FileLink = checklist.FileLink,
+                    Source = "ChecklistUploads"
+                }
+            )
+            .Union(
                 from inv in _context.InvoicePacking
                 select new AllFileLinks
                 {
@@ -111,6 +121,16 @@ namespace ORS_Web.Controllers
                 }
             )
             .Union(
+                from checklist in _context.ChecklistUploads
+                where checklist.TransNum == transNum
+                select new AllFileLinks
+                {
+                    Id = (int)checklist.Id,
+                    FileLink = checklist.FileLink,
+                    Source = "ChecklistUploads"
+                }
+            )
+            .Union(
                 from others in _context.OtherFiles
                 where others.TransNum == transNum
                 select new AllFileLinks
@@ -129,41 +149,36 @@ namespace ORS_Web.Controllers
             // Now you’ll get all the “OtherFiles”, not just one
 
             var uploadsRoot = Path.Combine(Directory.GetCurrentDirectory(), "wwwroot", "uploads");
-
+            var errorLogs = new List<string>();
             foreach (var file in allFileLinks)
             {
                 try
                 {
+                    var actual_path = file.FileLink;
                     var fileName = Path.GetFileName(file.FileLink);
-                    var targetDir = Path.Combine(uploadsRoot, file.Source, transNum);
-                    if (!Directory.Exists(targetDir))
-                        Directory.CreateDirectory(targetDir);
+                    //var targetDir = Path.Combine(uploadsRoot, file.Source, transNum);
+                    //if (!Directory.Exists(targetDir))
+                    //    Directory.CreateDirectory(targetDir);
 
-                    var destPath = Path.Combine(targetDir, fileName);
+                    //var destPath = Path.Combine(targetDir, fileName);
 
-                    // Only copy if the UNC path exists
-                    if (System.IO.File.Exists(file.FileLink) && !System.IO.File.Exists(destPath))
-                        System.IO.File.Copy(file.FileLink, destPath, true);
+                    //// Only copy if the UNC path exists
+                    //if (System.IO.File.Exists(file.FileLink) && !System.IO.File.Exists(destPath))
+                    //    System.IO.File.Copy(file.FileLink, destPath, true);
 
                     // ✅ Always rewrite the public path no matter what
                     file.FileLink = $"/uploads/{file.Source}/{transNum}/{fileName}";
+                    file.ActualPath = actual_path;
                 }
                 catch (Exception ex)
                 {
-                    Console.WriteLine($"Error moving file: {ex.Message}");
-                    // still rewrite even if error
-                    var fallbackFileName = Path.GetFileName(file.FileLink);
-                    file.FileLink = $"/uploads/{file.Source}/{transNum}/{fallbackFileName}";
+                    errorLogs.Add($"File {file.Source} ID {file.Id} failed: {ex.Message}");
                 }
             }
 
-
+            ViewBag.ErrorLogs = errorLogs;
             return View(allFileLinks);
         }
-
-
-
-
 
         // GET: AllFileLinks/Create
         public IActionResult Create()

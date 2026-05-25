@@ -20,5 +20,6 @@ namespace ORS_Web.Data
         public DbSet<ORS_Web.Models.AllFileLinks> AllFileLinks { get; set; } = default!;
         public DbSet<ORS_Web.Models.UploadFileCargo> UploadFileCargo { get; set; } = default!;
         public DbSet<ORS_Web.Models.OtherFiles> OtherFiles { get; set; } = default!;
+        public DbSet<ORS_Web.Models.ChecklistUploads> ChecklistUploads { get; set; } = default!;
     }
 }

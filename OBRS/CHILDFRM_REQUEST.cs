@@ -32,7 +32,7 @@ namespace OBRS
             this.Controls.Add(webView);
             webView.Dock = DockStyle.Fill;
             webView.BringToFront();
-            webView.Source = new Uri("file://apbiphsh04/C0_Project/10_system_development/00_IT%20Hashira%20Documents/FY2023/12_Outbound%20Request%20System/Revision%20Request%20FY24/Guidelines%20for%20Pull%20out.pdf");
+            webView.Source = new Uri($@"\\apbiphsh04\C0_Project\10_system_development\00_IT Hashira Documents\FY2023\12_Outbound Request System\03_Revision\Revision Request FY24\Guidelines for Pull out.pdf");
         }
 
         private void DownloadPdfButton_Click(object sender, EventArgs e)
