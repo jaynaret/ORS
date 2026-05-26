@@ -350,7 +350,7 @@ namespace OBRS
             txtRequestorsEmail.Text = BPS_LOGIN.Email;
             txtSection.Text = BPS_LOGIN.SECTION;
             cmbxCostCenter.Text = BPS_LOGIN.COSTCODE;
-
+            loadPurposeOfShipment();
             cmbxContactPerson3rd.SelectedIndex = 0;
             panelPayerDetails.BackColor = Color.Black;
             panelAdditionalInfo.BackColor = Color.Black;
@@ -591,9 +591,58 @@ namespace OBRS
             enabling_button();
         }
         //-----------------------------------------------------------------------------------> Textchanged validation for enabling submit button 
+
+
+        private void loadPurposeOfShipment()
+        {
+            try
+            {
+                cmbxPurposeofShipment.SelectedIndexChanged -= cmbxPurposeofShipment_SelectedIndexChanged;
+
+                string query = @"
+            SELECT purpose 
+            FROM Tbl_purpose 
+            ORDER BY CAST(purpose AS VARCHAR(MAX))
+        ";
+
+                DataTable dt = new DataTable();
+
+                using (SqlConnection con = connection.mysqldb())
+                using (SqlDataAdapter da = new SqlDataAdapter(query, con))
+                {
+                    da.Fill(dt);
+                }
+
+                cmbxPurposeofShipment.DataSource = dt;
+                cmbxPurposeofShipment.DisplayMember = "purpose";
+                cmbxPurposeofShipment.ValueMember = "purpose";
+
+                cmbxPurposeofShipment.SelectedIndex = -1;
+
+                cmbxPurposeofShipment.SelectedIndexChanged += cmbxPurposeofShipment_SelectedIndexChanged;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Combo load error: " + ex.Message);
+            }
+        }
+
+
+
         private void cmbxPurposeofShipment_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if(cmbxPurposeofShipment.Text == "" || txtSpecialInstructions.Text == "Insert Special Instructions.." || cmbxYesorNo.Text == "")
+            if (cmbxPurposeofShipment.SelectedIndex == -1)
+            {
+                panelPuposeShipment.BackColor = Color.DarkRed;
+                lblForEvaluation.Text = "";
+                enabling_button();
+                return;
+            }
+
+            // UI validation only (no business logic here)
+            if (string.IsNullOrWhiteSpace(txtSpecialInstructions.Text) ||
+                txtSpecialInstructions.Text == "Insert Special Instructions.." ||
+                cmbxYesorNo.Text == "")
             {
                 panelPuposeShipment.BackColor = Color.DarkRed;
             }
@@ -602,14 +651,11 @@ namespace OBRS
                 panelPuposeShipment.BackColor = Color.ForestGreen;
             }
 
-            if(cmbxPurposeofShipment.Text == "Sample")
-            {
-                lblForEvaluation.Text = "Evaluation Analysis Testing.";
-            }
-            else if(cmbxPurposeofShipment.Text == "Back to Origin")
-            {
-                lblForEvaluation.Text = "(RTV) Repair Calibration Maintenance.";
-            }
+            // ❌ REMOVE ALL HARDCODED PURPOSE LOGIC
+
+            // Optional: show selected purpose only
+            lblForEvaluation.Text = cmbxPurposeofShipment.Text;
+
             enabling_button();
         }
         //-----------------------------------------------------------------------------------> Textchanged validation for enabling submit button 

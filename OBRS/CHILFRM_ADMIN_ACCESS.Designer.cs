@@ -101,6 +101,7 @@
             this.dtg_adminlist.Size = new System.Drawing.Size(1030, 382);
             this.dtg_adminlist.TabIndex = 132;
             this.dtg_adminlist.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dtg_adminlist_CellClick);
+            this.dtg_adminlist.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dtg_adminlist_CellContentClick);
             // 
             // panel8
             // 

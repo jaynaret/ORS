@@ -120,6 +120,11 @@ namespace OBRS
 
         }
 
+        private void dtg_adminlist_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
         private void dtg_adminlist_CellClick(object sender, DataGridViewCellEventArgs e)
         {
             if (e.RowIndex >= 0 && e.ColumnIndex == dtg_adminlist.Columns["btnAction"].Index)
@@ -135,7 +140,7 @@ namespace OBRS
 
                 if (result == DialogResult.Yes)
                 {
-                    string insert_admin = "DELETE FROM Tbl_Admin_List WHERE ID = '"+ value + "'";
+                    string insert_admin = "DELETE FROM Tbl_Admin_List WHERE ID = '" + value + "'";
                     CRUD.CUD(insert_admin);
 
                     MessageBox.Show("Admin removed", "Remove Admin.", MessageBoxButtons.OK, MessageBoxIcon.Information);

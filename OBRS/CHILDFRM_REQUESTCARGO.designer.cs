@@ -2440,7 +2440,7 @@
             this.textBox31.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBox31.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox31.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.textBox31.Location = new System.Drawing.Point(627, 21266);
+            this.textBox31.Location = new System.Drawing.Point(627, 21298);
             this.textBox31.Name = "textBox31";
             this.textBox31.Size = new System.Drawing.Size(107, 27);
             this.textBox31.TabIndex = 102;
@@ -2450,7 +2450,7 @@
             this.label88.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.label88.AutoSize = true;
             this.label88.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label88.Location = new System.Drawing.Point(468, 21273);
+            this.label88.Location = new System.Drawing.Point(468, 21305);
             this.label88.Name = "label88";
             this.label88.Size = new System.Drawing.Size(157, 13);
             this.label88.TabIndex = 103;
@@ -2462,7 +2462,7 @@
             this.label87.AutoSize = true;
             this.label87.Font = new System.Drawing.Font("Segoe UI Black", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label87.ForeColor = System.Drawing.Color.Blue;
-            this.label87.Location = new System.Drawing.Point(469, 21250);
+            this.label87.Location = new System.Drawing.Point(469, 21282);
             this.label87.Name = "label87";
             this.label87.Size = new System.Drawing.Size(434, 13);
             this.label87.TabIndex = 104;
@@ -2475,7 +2475,7 @@
             this.textBox32.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBox32.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox32.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.textBox32.Location = new System.Drawing.Point(623, 20924);
+            this.textBox32.Location = new System.Drawing.Point(623, 20956);
             this.textBox32.Name = "textBox32";
             this.textBox32.Size = new System.Drawing.Size(107, 27);
             this.textBox32.TabIndex = 105;
@@ -2485,7 +2485,7 @@
             this.label90.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.label90.AutoSize = true;
             this.label90.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label90.Location = new System.Drawing.Point(464, 20931);
+            this.label90.Location = new System.Drawing.Point(464, 20963);
             this.label90.Name = "label90";
             this.label90.Size = new System.Drawing.Size(157, 13);
             this.label90.TabIndex = 106;
@@ -2497,7 +2497,7 @@
             this.label89.AutoSize = true;
             this.label89.Font = new System.Drawing.Font("Segoe UI Black", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label89.ForeColor = System.Drawing.Color.Blue;
-            this.label89.Location = new System.Drawing.Point(465, 20908);
+            this.label89.Location = new System.Drawing.Point(465, 20940);
             this.label89.Name = "label89";
             this.label89.Size = new System.Drawing.Size(434, 13);
             this.label89.TabIndex = 107;
@@ -3058,7 +3058,7 @@
             this.button3.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.button3.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button3.ForeColor = System.Drawing.Color.White;
-            this.button3.Location = new System.Drawing.Point(1324, 20610);
+            this.button3.Location = new System.Drawing.Point(1324, 20642);
             this.button3.Name = "button3";
             this.button3.Size = new System.Drawing.Size(156, 37);
             this.button3.TabIndex = 121;
@@ -3074,7 +3074,7 @@
             this.btnForApprovalNotif.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnForApprovalNotif.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnForApprovalNotif.ForeColor = System.Drawing.Color.White;
-            this.btnForApprovalNotif.Location = new System.Drawing.Point(1324, 20662);
+            this.btnForApprovalNotif.Location = new System.Drawing.Point(1324, 20694);
             this.btnForApprovalNotif.Name = "btnForApprovalNotif";
             this.btnForApprovalNotif.Size = new System.Drawing.Size(156, 37);
             this.btnForApprovalNotif.TabIndex = 118;
@@ -3086,7 +3086,7 @@
             this.label83.AutoSize = true;
             this.label83.Font = new System.Drawing.Font("Segoe UI Black", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label83.ForeColor = System.Drawing.Color.Blue;
-            this.label83.Location = new System.Drawing.Point(478, 20633);
+            this.label83.Location = new System.Drawing.Point(478, 20665);
             this.label83.Name = "label83";
             this.label83.Size = new System.Drawing.Size(434, 13);
             this.label83.TabIndex = 117;
@@ -3099,7 +3099,7 @@
             this.label84.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.label84.AutoSize = true;
             this.label84.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label84.Location = new System.Drawing.Point(477, 20656);
+            this.label84.Location = new System.Drawing.Point(477, 20688);
             this.label84.Name = "label84";
             this.label84.Size = new System.Drawing.Size(157, 13);
             this.label84.TabIndex = 116;
@@ -3112,7 +3112,7 @@
             this.textBox27.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBox27.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox27.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.textBox27.Location = new System.Drawing.Point(636, 20649);
+            this.textBox27.Location = new System.Drawing.Point(636, 20681);
             this.textBox27.Name = "textBox27";
             this.textBox27.Size = new System.Drawing.Size(107, 27);
             this.textBox27.TabIndex = 115;

@@ -2861,5 +2861,28 @@ namespace OBRS
             btnEsignature.ForeColor = Color.White;
             
         }
+
+        private void btnpullout_Click(object sender, EventArgs e)
+        {
+            OpenChildForm(new pullout());
+
+            btnpullout.BackColor = Color.Yellow;
+            btnpullout.ForeColor = Color.Black;
+
+            btnRequestorList.BackColor = Color.FromArgb(0, 135, 122);
+            btnRequestorList.ForeColor = Color.White;
+
+            btnCompanyList.BackColor = Color.FromArgb(0, 135, 122);
+            btnCompanyList.ForeColor = Color.White;
+
+            btnUsersMatrix.BackColor = Color.FromArgb(0, 135, 122);
+            btnUsersMatrix.ForeColor = Color.White;
+
+            btnUsersAccess.BackColor = Color.FromArgb(0, 135, 122);
+            btnUsersAccess.ForeColor = Color.White;
+
+            btnEsignature.BackColor = Color.FromArgb(0, 135, 122);
+            btnEsignature.ForeColor = Color.White;
+        }
     }
 }
