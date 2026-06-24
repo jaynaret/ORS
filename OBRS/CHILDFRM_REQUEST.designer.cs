@@ -33,12 +33,12 @@
             this.panel4 = new System.Windows.Forms.Panel();
             this.panel3 = new System.Windows.Forms.Panel();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.btnDownloadExcel = new System.Windows.Forms.Button();
             this.label2 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.btnRefresh = new System.Windows.Forms.Button();
             this.lblLink = new System.Windows.Forms.Label();
             this.webView = new Microsoft.Web.WebView2.WinForms.WebView2();
-            this.btnDownloadExcel = new System.Windows.Forms.Button();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.webView)).BeginInit();
             this.SuspendLayout();
@@ -93,6 +93,23 @@
             this.panel1.Size = new System.Drawing.Size(1039, 66);
             this.panel1.TabIndex = 29;
             // 
+            // btnDownloadExcel
+            // 
+            this.btnDownloadExcel.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnDownloadExcel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
+            this.btnDownloadExcel.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnDownloadExcel.FlatAppearance.BorderColor = System.Drawing.Color.Gainsboro;
+            this.btnDownloadExcel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnDownloadExcel.Font = new System.Drawing.Font("Segoe UI Semibold", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnDownloadExcel.ForeColor = System.Drawing.Color.White;
+            this.btnDownloadExcel.Location = new System.Drawing.Point(906, 33);
+            this.btnDownloadExcel.Name = "btnDownloadExcel";
+            this.btnDownloadExcel.Size = new System.Drawing.Size(126, 27);
+            this.btnDownloadExcel.TabIndex = 31;
+            this.btnDownloadExcel.Text = "Download PDF";
+            this.btnDownloadExcel.UseVisualStyleBackColor = false;
+            this.btnDownloadExcel.Click += new System.EventHandler(this.btnDownloadExcel_Click);
+            // 
             // label2
             // 
             this.label2.Anchor = System.Windows.Forms.AnchorStyles.None;
@@ -111,7 +128,7 @@
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Leelawadee UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.Black;
-            this.label1.Location = new System.Drawing.Point(320, 41);
+            this.label1.Location = new System.Drawing.Point(7, 40);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(58, 13);
             this.label1.TabIndex = 84;
@@ -135,7 +152,7 @@
             this.lblLink.AutoSize = true;
             this.lblLink.Font = new System.Drawing.Font("Leelawadee UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblLink.ForeColor = System.Drawing.Color.Black;
-            this.lblLink.Location = new System.Drawing.Point(376, 41);
+            this.lblLink.Location = new System.Drawing.Point(63, 40);
             this.lblLink.Name = "lblLink";
             this.lblLink.Size = new System.Drawing.Size(49, 13);
             this.lblLink.TabIndex = 83;
@@ -152,23 +169,6 @@
             this.webView.Size = new System.Drawing.Size(1039, 712);
             this.webView.TabIndex = 30;
             this.webView.ZoomFactor = 1D;
-            // 
-            // btnDownloadExcel
-            // 
-            this.btnDownloadExcel.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnDownloadExcel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(0)))));
-            this.btnDownloadExcel.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnDownloadExcel.FlatAppearance.BorderColor = System.Drawing.Color.Gainsboro;
-            this.btnDownloadExcel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnDownloadExcel.Font = new System.Drawing.Font("Segoe UI Semibold", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnDownloadExcel.ForeColor = System.Drawing.Color.White;
-            this.btnDownloadExcel.Location = new System.Drawing.Point(906, 33);
-            this.btnDownloadExcel.Name = "btnDownloadExcel";
-            this.btnDownloadExcel.Size = new System.Drawing.Size(126, 27);
-            this.btnDownloadExcel.TabIndex = 31;
-            this.btnDownloadExcel.Text = "Download Excel";
-            this.btnDownloadExcel.UseVisualStyleBackColor = false;
-            this.btnDownloadExcel.Click += new System.EventHandler(this.btnDownloadExcel_Click);
             // 
             // CHILDFRM_REQUEST
             // 

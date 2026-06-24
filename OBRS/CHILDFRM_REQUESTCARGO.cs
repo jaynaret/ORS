@@ -350,7 +350,7 @@ namespace OBRS
             txtRequestorsEmail.Text = BPS_LOGIN.Email;
             txtSection.Text = BPS_LOGIN.SECTION;
             cmbxCostCenter.Text = BPS_LOGIN.COSTCODE;
-
+            loadPurposeOfShipment();
             cmbxContactPerson3rd.SelectedIndex = 0;
             panelPayerDetails.BackColor = Color.Black;
             panelAdditionalInfo.BackColor = Color.Black;
@@ -591,9 +591,58 @@ namespace OBRS
             enabling_button();
         }
         //-----------------------------------------------------------------------------------> Textchanged validation for enabling submit button 
+
+
+        private void loadPurposeOfShipment()
+        {
+            try
+            {
+                cmbxPurposeofShipment.SelectedIndexChanged -= cmbxPurposeofShipment_SelectedIndexChanged;
+
+                string query = @"
+            SELECT purpose 
+            FROM Tbl_purpose 
+            ORDER BY CAST(purpose AS VARCHAR(MAX))
+        ";
+
+                DataTable dt = new DataTable();
+
+                using (SqlConnection con = connection.mysqldb())
+                using (SqlDataAdapter da = new SqlDataAdapter(query, con))
+                {
+                    da.Fill(dt);
+                }
+
+                cmbxPurposeofShipment.DataSource = dt;
+                cmbxPurposeofShipment.DisplayMember = "purpose";
+                cmbxPurposeofShipment.ValueMember = "purpose";
+
+                cmbxPurposeofShipment.SelectedIndex = -1;
+
+                cmbxPurposeofShipment.SelectedIndexChanged += cmbxPurposeofShipment_SelectedIndexChanged;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Combo load error: " + ex.Message);
+            }
+        }
+
+
+
         private void cmbxPurposeofShipment_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if(cmbxPurposeofShipment.Text == "" || txtSpecialInstructions.Text == "Insert Special Instructions.." || cmbxYesorNo.Text == "")
+            if (cmbxPurposeofShipment.SelectedIndex == -1)
+            {
+                panelPuposeShipment.BackColor = Color.DarkRed;
+                lblForEvaluation.Text = "";
+                enabling_button();
+                return;
+            }
+
+            // UI validation only (no business logic here)
+            if (string.IsNullOrWhiteSpace(txtSpecialInstructions.Text) ||
+                txtSpecialInstructions.Text == "Insert Special Instructions.." ||
+                cmbxYesorNo.Text == "")
             {
                 panelPuposeShipment.BackColor = Color.DarkRed;
             }
@@ -602,14 +651,11 @@ namespace OBRS
                 panelPuposeShipment.BackColor = Color.ForestGreen;
             }
 
-            if(cmbxPurposeofShipment.Text == "Sample")
-            {
-                lblForEvaluation.Text = "Evaluation Analysis Testing.";
-            }
-            else if(cmbxPurposeofShipment.Text == "Back to Origin")
-            {
-                lblForEvaluation.Text = "(RTV) Repair Calibration Maintenance.";
-            }
+            // ❌ REMOVE ALL HARDCODED PURPOSE LOGIC
+
+            // Optional: show selected purpose only
+            lblForEvaluation.Text = cmbxPurposeofShipment.Text;
+
             enabling_button();
         }
         //-----------------------------------------------------------------------------------> Textchanged validation for enabling submit button 
@@ -2474,12 +2520,12 @@ namespace OBRS
                     MessageBox.Show("Total weight must be at least 0.5", "Invalid", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
                     return;
                 }
-                else if(totalamount < 1)
+                else if (totalamount < 1)
                 {
                     MessageBox.Show("Total amount must be at least 1", "Invalid", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
                     return;
                 }
-                else if(txtPayerAccountNo.Text == "INPUT PAYER ACCOUNT NUMBER")
+                else if (txtPayerAccountNo.Text == "INPUT PAYER ACCOUNT NUMBER")
                 {
                     MessageBox.Show("Please input correct payer account number.", "Invalid", MessageBoxButtons.OK, MessageBoxIcon.Asterisk);
                     return;
@@ -2547,7 +2593,7 @@ namespace OBRS
                     computerno = dtg_itemdescription.Rows[0].Cells[14].Value.ToString(); // Gets value from row 0, column 1
                     uniquecode = dtg_itemdescription.Rows[0].Cells[15].Value.ToString();
 
-                    FRM_CARGO_VIEWPAGE a = new FRM_CARGO_VIEWPAGE();
+                    FRM_CARGO_VIEWPAGE a = new FRM_CARGO_VIEWPAGE(checklistPath.Text, additionalFilesArray);
                     a.ShowDialog();
                     FRM_MOTHERFORM.newrequest = true;
                 }
@@ -2728,6 +2774,106 @@ namespace OBRS
             {
                 e.Handled = true;
             }
+        }
+
+        string additionalFilePath;
+        string additionalFileExt;
+        string[] additionalFilesArray;
+        private void additionalFileUploadSelect_Click(object sender, EventArgs e)
+        {
+            OpenFileDialog file = new OpenFileDialog();
+            file.Multiselect = true;
+            file.Filter = "All Files (*.*)|*.*"; // optional filter
+
+            if (file.ShowDialog() == DialogResult.OK)
+            {
+                // store all selected file paths
+                string[] selectedFiles = file.FileNames;
+
+                // store all selected file names
+                additionalFilesArray = file.FileNames;
+
+                // Example: join them into one display string
+                additionalFilePath = string.Join(", ", selectedFiles);
+
+                // If you want to store extensions of all selected files
+                additionalFileExt = string.Join(", ", selectedFiles.Select(Path.GetExtension));
+
+                // Show them in your textbox (or however you display it)
+                additionalFileUpload.Text = additionalFilePath.Replace(".pdf.pdf", ".pdf");
+            }
+        }
+
+
+        private void additionalFileUpload_TextChanged(object sender, EventArgs e)
+        {
+            if (txtLocalNumber.Text == "" || txtRequestorsEmail.Text == "")
+            {
+                panelAdditionalInfo.BackColor = Color.DarkRed;
+            }
+            else
+            {
+                panelAdditionalInfo.BackColor = Color.ForestGreen;
+            }
+
+            if (additionalFileUpload.Text == "")
+            {
+                additionalFilePanel.BackColor = Color.DarkRed;
+            }
+            else
+            {
+                additionalFilePanel.BackColor = Color.ForestGreen;
+            }
+            enabling_button();
+        }
+
+        private void label97_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        string checklistExt;
+        string checklistFilePath;
+        private void checklistSelect_Click(object sender, EventArgs e)
+        {
+            OpenFileDialog file = new OpenFileDialog();
+            file.Multiselect = false;
+            file.Filter = "All Files (*.*)|*.*"; // optional filter
+
+            if (file.ShowDialog() == DialogResult.OK)
+            {
+                checklistFilePath = file.FileName;//get the path of the file
+                checklistExt = Path.GetExtension(checklistFilePath);//get the file extension
+                checklistPath.Text = checklistFilePath;
+                checklistPath.Text = checklistPath.Text.Replace(".pdf.pdf", ".pdf");
+            }
+        }
+
+        private void checklistPath_TextChanged(object sender, EventArgs e)
+        {
+            if (txtLocalNumber.Text == "" || txtRequestorsEmail.Text == "")
+            {
+                panelAdditionalInfo.BackColor = Color.DarkRed;
+            }
+            else
+            {
+                panelAdditionalInfo.BackColor = Color.ForestGreen;
+            }
+
+            if (checklistSelect.Text == "")
+            {
+                checklistPanel.BackColor = Color.DarkRed;
+            }
+            else
+            {
+                checklistPanel.BackColor = Color.ForestGreen;
+            }
+            enabling_button();
         }
     }
 }

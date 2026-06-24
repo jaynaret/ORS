@@ -16,10 +16,16 @@ namespace OBRS
     public partial class FRM_CARGO_VIEWPAGE : Form
     {
         public static FRM_CARGO_VIEWPAGE _instance;
-        public FRM_CARGO_VIEWPAGE()
+
+        private string checklistPath;
+        private string[] others;
+        public FRM_CARGO_VIEWPAGE(string checklistPath, string[] others)
         {
             _instance = this;
             InitializeComponent();
+
+            this.checklistPath = checklistPath;
+            this.others = others;
         }
         string computername;
         string transactionnumber;
@@ -74,6 +80,8 @@ namespace OBRS
 
             txtUrgentResult.Text = CHILDFRM_REQUESTCARGO.UrgentRequest;
             txtUploadFileLink.Text = CHILDFRM_REQUESTCARGO.UploadFile;
+
+            
 
             if (txtUrgentResult.Text == "YES")
             {
@@ -382,8 +390,7 @@ namespace OBRS
                         FRM_MOTHERFORM._instance.Selectallnotiffromrequest();
                         FRM_MOTHERFORM._instance.update_all_status();
                         MessageBox.Show("Request Cargo Successfully Sent.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                        CHILDFRM_REQUESTCARGO._instance.refresh_cargo_form(); //reload form     
-
+                        CHILDFRM_REQUESTCARGO._instance.refresh_cargo_form();
                         this.Close();
                     }              
                 btnSend.Enabled = false;
@@ -391,8 +398,8 @@ namespace OBRS
         }
 
         public void insert_targetdate()
-        {
-            string insert_intotbltargetdate = "INSERT INTO [dbo].[Tbl_Additional_Target_Date] ([TargetDate],[TransacNum]) VALUES ('"+CHILDFRM_REQUESTCARGO.targetdate+"','"+transactionnumber+"')";
+        {   
+                string insert_intotbltargetdate = "INSERT INTO [dbo].[Tbl_Additional_Target_Date] ([TargetDate],[TransacNum]) VALUES ('"+CHILDFRM_REQUESTCARGO.targetdate+"','"+transactionnumber+"')";
             CRUD.CUD(insert_intotbltargetdate);
         }
 
@@ -451,8 +458,41 @@ namespace OBRS
                     CRUD.CUD(insert_rowcount);
                 }
 
-                    MessageBox.Show("File Uploaded Successfully!", "Notification", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                this.Close();
+                //ADDITIONALS
+                string checklistPath = @"\\apbiphsh04\B1_BIPHCommon\19_BPS\02_Application\FY2023\OUTBOUND REQUEST\CHECKLIST\" + transactionnumber + @"\";
+                //Get file name and file path
+                string checklistFileName = Path.GetFileName(this.checklistPath);
+                string checklistFileExtension = Path.GetExtension(this.checklistPath);
+
+                if (!System.IO.Directory.Exists(checklistPath))
+                    System.IO.Directory.CreateDirectory(checklistPath);
+
+                System.IO.File.Copy(this.checklistPath, checklistPath + checklistFileName.Replace(".pdf", "") + Path.GetExtension(checklistFileExtension), true);
+
+                string insertChecklist = "Insert into ChecklistUploads (Transnum,[UploadBy],FileLink,[Date Uploaded]) values ('" + transactionnumber + "','" + CHILDFRM_REQUESTCARGO.Budgetcontroller + "','" + checklistPath + checklistFileName.Replace(".pdf", "") + Path.GetExtension(checklistFileExtension) + "','" + DateTime.Now.ToString() + "')";
+                CRUD.CUD(insertChecklist);
+
+                string othersPath = @"\\apbiphsh04\B1_BIPHCommon\19_BPS\02_Application\FY2023\OUTBOUND REQUEST\OTHERS\" + transactionnumber + @"\";
+                foreach (string file in this.others)
+                {
+                    string othersFileName = Path.GetFileName(file);
+                    string othersFileExtension = Path.GetExtension(file);
+
+                    //Create a new target folder.
+                    //If the directory already exists, this method does not create a new directory.
+                    if (!System.IO.Directory.Exists(othersPath))
+                        System.IO.Directory.CreateDirectory(othersPath);
+
+                    //To copy a file to another location and
+                    //overwrite the destination file if it already exists.
+                    System.IO.File.Copy(file, othersPath + othersFileName, true);
+
+                    string insertOthers = "Insert into OtherFilesUploads (Transnum,[UploadBy],FileLink,[Date Uploaded]) values ('" + transactionnumber + "','" + CHILDFRM_REQUESTCARGO.Budgetcontroller + "','" + othersPath + othersFileName.Replace(".pdf", "") + Path.GetExtension(othersFileExtension) + "','" + DateTime.Now.ToString() + "')";
+                    CRUD.CUD(insertOthers);
+                }
+
+                //MessageBox.Show("File Uploaded Successfully!", "Notification", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                //this.Close();
             }
         }
 
@@ -905,8 +945,8 @@ namespace OBRS
 
                 //string currentSheet = "Sheet1";
                 //Microsoft.Office.Interop.Excel.Worksheet excelWorksheet =(Microsoft.Office.Interop.Excel.Worksheet)excelSheet.get_Item(currentSheet);
-                oSheet2 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[2];
-                oSheet1 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[1];
+                oSheet2 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[2]; //PL
+                oSheet1 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[1]; //INV
                 //Microsoft.Office.Interop.Excel.Range items = (Microsoft.Office.Interop.Excel.Range)oSheet.Cells[35, 2]; // - DTG PASTE
                 //oSheet.Cells[4, 24] = Home.ratesss;// sum 
 
@@ -1089,8 +1129,8 @@ namespace OBRS
 
                 //string currentSheet = "Sheet1";
                 //Microsoft.Office.Interop.Excel.Worksheet excelWorksheet =(Microsoft.Office.Interop.Excel.Worksheet)excelSheet.get_Item(currentSheet);
-                oSheet2 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[2];
-                oSheet1 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[1];
+                oSheet2 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[2]; //PL
+                oSheet1 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[1]; //INV
                 //Microsoft.Office.Interop.Excel.Range items = (Microsoft.Office.Interop.Excel.Range)oSheet.Cells[35, 2]; // - DTG PASTE
                 //oSheet.Cells[4, 24] = Home.ratesss;// sum 
 
@@ -1136,8 +1176,8 @@ namespace OBRS
                 }
                 oSheet2.Cells[27, 3] = CHILDFRM_REQUESTCARGO.Country;
                 oSheet2.Cells[72, 1] = CHILDFRM_REQUESTCARGO.Incoterms;
-                oSheet2.Cells[65, 8] = "$" + CHILDFRM_REQUESTCARGO.TotalAmount;
-                oSheet2.Cells[65, 5] = CHILDFRM_REQUESTCARGO.TotalQtyPcs;
+                //oSheet1.Cells[57, 8] = "$" + CHILDFRM_REQUESTCARGO.TotalAmount;
+                //oSheet2.Cells[65, 5] = CHILDFRM_REQUESTCARGO.TotalQtyPcs;
                 oSheet2.Cells[71, 3] = country_origin;
                 oSheet2.Cells[73, 1] = txtRemarksinput.Text;
 

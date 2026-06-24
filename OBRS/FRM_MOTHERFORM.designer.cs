@@ -31,6 +31,16 @@
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FRM_MOTHERFORM));
             this.panelSidemenu = new System.Windows.Forms.Panel();
+            this.btnDHLL = new System.Windows.Forms.Button();
+            this.btnFedExx = new System.Windows.Forms.Button();
+            this.btnAdmin = new System.Windows.Forms.Button();
+            this.btnRejectedReq = new System.Windows.Forms.Button();
+            this.btnTransactionLogs = new System.Windows.Forms.Button();
+            this.btnForLoaCostApp = new System.Windows.Forms.Button();
+            this.btnForCostApp = new System.Windows.Forms.Button();
+            this.btnDelivered = new System.Windows.Forms.Button();
+            this.btnForPickup = new System.Windows.Forms.Button();
+            this.btnEndorsetoWH = new System.Windows.Forms.Button();
             this.label17 = new System.Windows.Forms.Label();
             this.lblcostcode = new System.Windows.Forms.Label();
             this.lblemail = new System.Windows.Forms.Label();
@@ -38,8 +48,14 @@
             this.label16 = new System.Windows.Forms.Label();
             this.label15 = new System.Windows.Forms.Label();
             this.lblname = new System.Windows.Forms.Label();
+            this.btnShipmentStatus = new System.Windows.Forms.Button();
+            this.btnRequest = new System.Windows.Forms.Button();
+            this.btnDashboard = new System.Windows.Forms.Button();
             this.panel3 = new System.Windows.Forms.Panel();
             this.panel47 = new System.Windows.Forms.Panel();
+            this.btnHome222 = new System.Windows.Forms.Button();
+            this.pictureBox2 = new System.Windows.Forms.PictureBox();
+            this.btnHome = new System.Windows.Forms.Button();
             this.lblsection = new System.Windows.Forms.Label();
             this.lblcountdown1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
@@ -58,37 +74,48 @@
             this.panel5 = new System.Windows.Forms.Panel();
             this.panel4 = new System.Windows.Forms.Panel();
             this.panelbtnController = new System.Windows.Forms.Panel();
+            this.btnArrowLeft = new System.Windows.Forms.Button();
+            this.btnArrowRight = new System.Windows.Forms.Button();
             this.panelDashboardSubmenu = new System.Windows.Forms.Panel();
+            this.picSlowconnection = new System.Windows.Forms.PictureBox();
+            this.picDisconnected = new System.Windows.Forms.PictureBox();
+            this.picConnected = new System.Windows.Forms.PictureBox();
             this.panel48 = new System.Windows.Forms.Panel();
+            this.btnRefresh = new System.Windows.Forms.Button();
             this.panel45 = new System.Windows.Forms.Panel();
             this.panelNextWorkingday = new System.Windows.Forms.Panel();
             this.panel42 = new System.Windows.Forms.Panel();
             this.panel43 = new System.Windows.Forms.Panel();
             this.lblNxtWD = new System.Windows.Forms.Label();
+            this.pictureBox10 = new System.Windows.Forms.PictureBox();
             this.btnCancelledNotif = new System.Windows.Forms.Button();
             this.panel30 = new System.Windows.Forms.Panel();
             this.panelORSSPVApproval = new System.Windows.Forms.Panel();
             this.panel40 = new System.Windows.Forms.Panel();
             this.panel41 = new System.Windows.Forms.Panel();
             this.lblORSSpvApproval = new System.Windows.Forms.Label();
+            this.pictureBox9 = new System.Windows.Forms.PictureBox();
             this.btnDliveredNotif = new System.Windows.Forms.Button();
             this.panel29 = new System.Windows.Forms.Panel();
             this.btnORSPICApproval = new System.Windows.Forms.Panel();
             this.panel38 = new System.Windows.Forms.Panel();
             this.panel39 = new System.Windows.Forms.Panel();
             this.lblORSPICApproval = new System.Windows.Forms.Label();
+            this.pictureBox8 = new System.Windows.Forms.PictureBox();
             this.btnForPickUpNotif = new System.Windows.Forms.Button();
             this.panel28 = new System.Windows.Forms.Panel();
             this.panelSectionMGRApproval = new System.Windows.Forms.Panel();
             this.panel36 = new System.Windows.Forms.Panel();
             this.panel37 = new System.Windows.Forms.Panel();
             this.lblSectionMgrApproval = new System.Windows.Forms.Label();
+            this.pictureBox6 = new System.Windows.Forms.PictureBox();
             this.btnNextWdNotif = new System.Windows.Forms.Button();
             this.panel27 = new System.Windows.Forms.Panel();
             this.panelSectionSPVApproval = new System.Windows.Forms.Panel();
             this.lblRequestNotif = new System.Windows.Forms.Label();
             this.panel34 = new System.Windows.Forms.Panel();
             this.panel35 = new System.Windows.Forms.Panel();
+            this.pictureBox4 = new System.Windows.Forms.PictureBox();
             this.btnRequestNotif = new System.Windows.Forms.Button();
             this.panel26 = new System.Windows.Forms.Panel();
             this.panelForLOA = new System.Windows.Forms.Panel();
@@ -96,6 +123,7 @@
             this.panel32 = new System.Windows.Forms.Panel();
             this.lblForLoa = new System.Windows.Forms.Label();
             this.panel31 = new System.Windows.Forms.Panel();
+            this.pictureBox5 = new System.Windows.Forms.PictureBox();
             this.btnForApprovalNotif = new System.Windows.Forms.Button();
             this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.panelRequestForm = new System.Windows.Forms.Panel();
@@ -112,6 +140,8 @@
             this.btnDocuments = new System.Windows.Forms.Button();
             this.button1 = new System.Windows.Forms.Button();
             this.panelAdmin = new System.Windows.Forms.Panel();
+            this.panel49 = new System.Windows.Forms.Panel();
+            this.btnAdminAccess = new System.Windows.Forms.Button();
             this.panel17 = new System.Windows.Forms.Panel();
             this.panel44 = new System.Windows.Forms.Panel();
             this.btnEsignature = new System.Windows.Forms.Button();
@@ -130,10 +160,16 @@
             this.toolTip1 = new System.Windows.Forms.ToolTip(this.components);
             this.btnSaveNote = new System.Windows.Forms.Button();
             this.btnAddnewaddress = new System.Windows.Forms.Button();
+            this.btnUpdate = new System.Windows.Forms.Button();
+            this.btnDHL = new System.Windows.Forms.Button();
+            this.btnFEDEX = new System.Windows.Forms.Button();
+            this.btnCAS = new System.Windows.Forms.Button();
             this.panelDesktop = new System.Windows.Forms.Panel();
             this.linkLabel1 = new System.Windows.Forms.LinkLabel();
             this.label8 = new System.Windows.Forms.Label();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.label3 = new System.Windows.Forms.Label();
+            this.pictureBox3 = new System.Windows.Forms.PictureBox();
             this.btnCopyText = new System.Windows.Forms.Button();
             this.txtLink = new System.Windows.Forms.TextBox();
             this.label29 = new System.Windows.Forms.Label();
@@ -152,61 +188,38 @@
             this.panel12 = new System.Windows.Forms.Panel();
             this.label6 = new System.Windows.Forms.Label();
             this.button6 = new System.Windows.Forms.Button();
-            this.btnAdminAccess = new System.Windows.Forms.Button();
-            this.panel49 = new System.Windows.Forms.Panel();
-            this.btnArrowLeft = new System.Windows.Forms.Button();
-            this.btnArrowRight = new System.Windows.Forms.Button();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.btnUpdate = new System.Windows.Forms.Button();
-            this.pictureBox3 = new System.Windows.Forms.PictureBox();
-            this.btnDHL = new System.Windows.Forms.Button();
-            this.btnFEDEX = new System.Windows.Forms.Button();
-            this.btnCAS = new System.Windows.Forms.Button();
-            this.picSlowconnection = new System.Windows.Forms.PictureBox();
-            this.picDisconnected = new System.Windows.Forms.PictureBox();
-            this.picConnected = new System.Windows.Forms.PictureBox();
-            this.btnRefresh = new System.Windows.Forms.Button();
-            this.pictureBox10 = new System.Windows.Forms.PictureBox();
-            this.pictureBox9 = new System.Windows.Forms.PictureBox();
-            this.pictureBox8 = new System.Windows.Forms.PictureBox();
-            this.pictureBox6 = new System.Windows.Forms.PictureBox();
-            this.pictureBox4 = new System.Windows.Forms.PictureBox();
-            this.pictureBox5 = new System.Windows.Forms.PictureBox();
-            this.btnDHLL = new System.Windows.Forms.Button();
-            this.btnFedExx = new System.Windows.Forms.Button();
-            this.btnAdmin = new System.Windows.Forms.Button();
-            this.btnRejectedReq = new System.Windows.Forms.Button();
-            this.btnTransactionLogs = new System.Windows.Forms.Button();
-            this.btnForLoaCostApp = new System.Windows.Forms.Button();
-            this.btnForCostApp = new System.Windows.Forms.Button();
-            this.btnDelivered = new System.Windows.Forms.Button();
-            this.btnForPickup = new System.Windows.Forms.Button();
-            this.btnEndorsetoWH = new System.Windows.Forms.Button();
-            this.btnShipmentStatus = new System.Windows.Forms.Button();
-            this.btnRequest = new System.Windows.Forms.Button();
-            this.btnDashboard = new System.Windows.Forms.Button();
-            this.btnHome222 = new System.Windows.Forms.Button();
-            this.pictureBox2 = new System.Windows.Forms.PictureBox();
-            this.btnHome = new System.Windows.Forms.Button();
+            this.panel50 = new System.Windows.Forms.Panel();
+            this.btnpullout = new System.Windows.Forms.Button();
             this.panelSidemenu.SuspendLayout();
             this.panel3.SuspendLayout();
             this.panel47.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.panel2.SuspendLayout();
             this.panel7.SuspendLayout();
             this.panelbtnController.SuspendLayout();
             this.panelDashboardSubmenu.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.picSlowconnection)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.picDisconnected)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.picConnected)).BeginInit();
             this.panelNextWorkingday.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox10)).BeginInit();
             this.panelORSSPVApproval.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox9)).BeginInit();
             this.btnORSPICApproval.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox8)).BeginInit();
             this.panelSectionMGRApproval.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
             this.panelSectionSPVApproval.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
             this.panelForLOA.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).BeginInit();
             this.panelRequestForm.SuspendLayout();
             this.groupBox1.SuspendLayout();
             this.panel8.SuspendLayout();
             this.panel1.SuspendLayout();
             this.panel18.SuspendLayout();
             this.panelAdmin.SuspendLayout();
+            this.panel49.SuspendLayout();
             this.panel17.SuspendLayout();
             this.panel44.SuspendLayout();
             this.panel25.SuspendLayout();
@@ -214,6 +227,8 @@
             this.panel22.SuspendLayout();
             this.panel23.SuspendLayout();
             this.panelDesktop.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
             this.panel21.SuspendLayout();
             this.panel11.SuspendLayout();
             this.panel46.SuspendLayout();
@@ -222,19 +237,7 @@
             this.panel15.SuspendLayout();
             this.panel16.SuspendLayout();
             this.panel12.SuspendLayout();
-            this.panel49.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.picSlowconnection)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.picDisconnected)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.picConnected)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox10)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox9)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox8)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
+            this.panel50.SuspendLayout();
             this.SuspendLayout();
             // 
             // panelSidemenu
@@ -267,6 +270,212 @@
             this.panelSidemenu.Name = "panelSidemenu";
             this.panelSidemenu.Size = new System.Drawing.Size(225, 681);
             this.panelSidemenu.TabIndex = 1;
+            // 
+            // btnDHLL
+            // 
+            this.btnDHLL.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
+            this.btnDHLL.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnDHLL.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnDHLL.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
+            this.btnDHLL.FlatAppearance.BorderSize = 0;
+            this.btnDHLL.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnDHLL.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnDHLL.ForeColor = System.Drawing.Color.Yellow;
+            this.btnDHLL.Image = global::OBRS.Properties.Resources.icons8_website_401;
+            this.btnDHLL.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnDHLL.Location = new System.Drawing.Point(0, 529);
+            this.btnDHLL.Name = "btnDHLL";
+            this.btnDHLL.Padding = new System.Windows.Forms.Padding(1, 0, 69, 0);
+            this.btnDHLL.Size = new System.Drawing.Size(225, 38);
+            this.btnDHLL.TabIndex = 30;
+            this.btnDHLL.Text = "DHL WEBSITE";
+            this.btnDHLL.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnDHLL.UseVisualStyleBackColor = false;
+            this.btnDHLL.Click += new System.EventHandler(this.btnDHLL_Click);
+            // 
+            // btnFedExx
+            // 
+            this.btnFedExx.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
+            this.btnFedExx.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnFedExx.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnFedExx.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
+            this.btnFedExx.FlatAppearance.BorderSize = 0;
+            this.btnFedExx.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnFedExx.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnFedExx.ForeColor = System.Drawing.Color.DarkOrange;
+            this.btnFedExx.Image = global::OBRS.Properties.Resources.icons8_website_40;
+            this.btnFedExx.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnFedExx.Location = new System.Drawing.Point(0, 491);
+            this.btnFedExx.Name = "btnFedExx";
+            this.btnFedExx.Padding = new System.Windows.Forms.Padding(1, 0, 57, 0);
+            this.btnFedExx.Size = new System.Drawing.Size(225, 38);
+            this.btnFedExx.TabIndex = 29;
+            this.btnFedExx.Text = "FEDEX WEBSITE";
+            this.btnFedExx.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnFedExx.UseVisualStyleBackColor = false;
+            this.btnFedExx.Click += new System.EventHandler(this.btnFedExx_Click);
+            // 
+            // btnAdmin
+            // 
+            this.btnAdmin.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnAdmin.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnAdmin.FlatAppearance.BorderSize = 0;
+            this.btnAdmin.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnAdmin.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnAdmin.ForeColor = System.Drawing.Color.White;
+            this.btnAdmin.Image = global::OBRS.Properties.Resources.icons8_name_40;
+            this.btnAdmin.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnAdmin.Location = new System.Drawing.Point(0, 453);
+            this.btnAdmin.Name = "btnAdmin";
+            this.btnAdmin.Padding = new System.Windows.Forms.Padding(1, 0, 36, 0);
+            this.btnAdmin.Size = new System.Drawing.Size(225, 38);
+            this.btnAdmin.TabIndex = 28;
+            this.btnAdmin.Text = "ADMINISTRATION";
+            this.btnAdmin.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnAdmin.UseVisualStyleBackColor = true;
+            this.btnAdmin.Visible = false;
+            this.btnAdmin.Click += new System.EventHandler(this.btnAdmin_Click_1);
+            // 
+            // btnRejectedReq
+            // 
+            this.btnRejectedReq.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnRejectedReq.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnRejectedReq.FlatAppearance.BorderSize = 0;
+            this.btnRejectedReq.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnRejectedReq.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRejectedReq.ForeColor = System.Drawing.Color.White;
+            this.btnRejectedReq.Image = global::OBRS.Properties.Resources.icons8_not_applicable_40;
+            this.btnRejectedReq.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnRejectedReq.Location = new System.Drawing.Point(0, 415);
+            this.btnRejectedReq.Name = "btnRejectedReq";
+            this.btnRejectedReq.Padding = new System.Windows.Forms.Padding(1, 0, 33, 0);
+            this.btnRejectedReq.Size = new System.Drawing.Size(225, 38);
+            this.btnRejectedReq.TabIndex = 27;
+            this.btnRejectedReq.Text = "REJECTED REQUEST";
+            this.btnRejectedReq.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnRejectedReq.UseVisualStyleBackColor = true;
+            this.btnRejectedReq.Click += new System.EventHandler(this.btnRejectedReq_Click);
+            // 
+            // btnTransactionLogs
+            // 
+            this.btnTransactionLogs.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnTransactionLogs.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnTransactionLogs.FlatAppearance.BorderSize = 0;
+            this.btnTransactionLogs.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnTransactionLogs.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnTransactionLogs.ForeColor = System.Drawing.Color.White;
+            this.btnTransactionLogs.Image = global::OBRS.Properties.Resources.icons8_history_38;
+            this.btnTransactionLogs.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnTransactionLogs.Location = new System.Drawing.Point(0, 377);
+            this.btnTransactionLogs.Name = "btnTransactionLogs";
+            this.btnTransactionLogs.Padding = new System.Windows.Forms.Padding(0, 0, 24, 0);
+            this.btnTransactionLogs.Size = new System.Drawing.Size(225, 38);
+            this.btnTransactionLogs.TabIndex = 26;
+            this.btnTransactionLogs.Text = "TRANSACTION LOGS";
+            this.btnTransactionLogs.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnTransactionLogs.UseVisualStyleBackColor = true;
+            this.btnTransactionLogs.Visible = false;
+            this.btnTransactionLogs.Click += new System.EventHandler(this.btnTransactionLogs_Click);
+            // 
+            // btnForLoaCostApp
+            // 
+            this.btnForLoaCostApp.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnForLoaCostApp.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnForLoaCostApp.FlatAppearance.BorderSize = 0;
+            this.btnForLoaCostApp.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnForLoaCostApp.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnForLoaCostApp.ForeColor = System.Drawing.Color.White;
+            this.btnForLoaCostApp.Image = global::OBRS.Properties.Resources.icons8_done_38;
+            this.btnForLoaCostApp.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnForLoaCostApp.Location = new System.Drawing.Point(0, 339);
+            this.btnForLoaCostApp.Name = "btnForLoaCostApp";
+            this.btnForLoaCostApp.Padding = new System.Windows.Forms.Padding(1, 0, 33, 0);
+            this.btnForLoaCostApp.Size = new System.Drawing.Size(225, 38);
+            this.btnForLoaCostApp.TabIndex = 25;
+            this.btnForLoaCostApp.Text = "FINISHED REQUEST";
+            this.btnForLoaCostApp.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnForLoaCostApp.UseVisualStyleBackColor = true;
+            this.btnForLoaCostApp.Click += new System.EventHandler(this.btnForLoaCostApp_Click_1);
+            // 
+            // btnForCostApp
+            // 
+            this.btnForCostApp.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnForCostApp.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnForCostApp.FlatAppearance.BorderSize = 0;
+            this.btnForCostApp.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnForCostApp.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnForCostApp.ForeColor = System.Drawing.Color.White;
+            this.btnForCostApp.Image = global::OBRS.Properties.Resources.icons8_opened_folder_38;
+            this.btnForCostApp.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnForCostApp.Location = new System.Drawing.Point(0, 301);
+            this.btnForCostApp.Name = "btnForCostApp";
+            this.btnForCostApp.Padding = new System.Windows.Forms.Padding(3, 0, 62, 0);
+            this.btnForCostApp.Size = new System.Drawing.Size(225, 38);
+            this.btnForCostApp.TabIndex = 24;
+            this.btnForCostApp.Text = "FOR COST APP";
+            this.btnForCostApp.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnForCostApp.UseVisualStyleBackColor = true;
+            this.btnForCostApp.Click += new System.EventHandler(this.btnForCostApp_Click);
+            // 
+            // btnDelivered
+            // 
+            this.btnDelivered.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnDelivered.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnDelivered.FlatAppearance.BorderSize = 0;
+            this.btnDelivered.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnDelivered.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnDelivered.ForeColor = System.Drawing.Color.White;
+            this.btnDelivered.Image = global::OBRS.Properties.Resources.icons8_shipment_381;
+            this.btnDelivered.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnDelivered.Location = new System.Drawing.Point(0, 263);
+            this.btnDelivered.Name = "btnDelivered";
+            this.btnDelivered.Padding = new System.Windows.Forms.Padding(3, 0, 86, 0);
+            this.btnDelivered.Size = new System.Drawing.Size(225, 38);
+            this.btnDelivered.TabIndex = 23;
+            this.btnDelivered.Text = "DELIVERED";
+            this.btnDelivered.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnDelivered.UseVisualStyleBackColor = true;
+            this.btnDelivered.Click += new System.EventHandler(this.btnDelivered_Click);
+            // 
+            // btnForPickup
+            // 
+            this.btnForPickup.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnForPickup.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnForPickup.FlatAppearance.BorderSize = 0;
+            this.btnForPickup.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnForPickup.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnForPickup.ForeColor = System.Drawing.Color.White;
+            this.btnForPickup.Image = global::OBRS.Properties.Resources.icons8_handle_with_care_42;
+            this.btnForPickup.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnForPickup.Location = new System.Drawing.Point(0, 225);
+            this.btnForPickup.Name = "btnForPickup";
+            this.btnForPickup.Padding = new System.Windows.Forms.Padding(1, 0, 72, 0);
+            this.btnForPickup.Size = new System.Drawing.Size(225, 38);
+            this.btnForPickup.TabIndex = 22;
+            this.btnForPickup.Text = "FOR PICK-UP";
+            this.btnForPickup.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnForPickup.UseVisualStyleBackColor = true;
+            this.btnForPickup.Click += new System.EventHandler(this.btnForPickup_Click);
+            // 
+            // btnEndorsetoWH
+            // 
+            this.btnEndorsetoWH.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnEndorsetoWH.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnEndorsetoWH.FlatAppearance.BorderSize = 0;
+            this.btnEndorsetoWH.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnEndorsetoWH.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnEndorsetoWH.ForeColor = System.Drawing.Color.White;
+            this.btnEndorsetoWH.Image = global::OBRS.Properties.Resources.icons8_warehouse_38;
+            this.btnEndorsetoWH.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnEndorsetoWH.Location = new System.Drawing.Point(0, 187);
+            this.btnEndorsetoWH.Name = "btnEndorsetoWH";
+            this.btnEndorsetoWH.Padding = new System.Windows.Forms.Padding(3, 0, 46, 0);
+            this.btnEndorsetoWH.Size = new System.Drawing.Size(225, 38);
+            this.btnEndorsetoWH.TabIndex = 21;
+            this.btnEndorsetoWH.Text = "ENDORSE TO WH";
+            this.btnEndorsetoWH.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnEndorsetoWH.UseVisualStyleBackColor = true;
+            this.btnEndorsetoWH.Click += new System.EventHandler(this.btnEndorsetoWH_Click);
             // 
             // label17
             // 
@@ -352,6 +561,67 @@
             this.lblname.TabIndex = 3;
             this.lblname.Text = "name";
             // 
+            // btnShipmentStatus
+            // 
+            this.btnShipmentStatus.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnShipmentStatus.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnShipmentStatus.FlatAppearance.BorderSize = 0;
+            this.btnShipmentStatus.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnShipmentStatus.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnShipmentStatus.ForeColor = System.Drawing.Color.White;
+            this.btnShipmentStatus.Image = global::OBRS.Properties.Resources.icons8_deliver_food_38;
+            this.btnShipmentStatus.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnShipmentStatus.Location = new System.Drawing.Point(0, 149);
+            this.btnShipmentStatus.Name = "btnShipmentStatus";
+            this.btnShipmentStatus.Padding = new System.Windows.Forms.Padding(3, 0, 33, 0);
+            this.btnShipmentStatus.Size = new System.Drawing.Size(225, 38);
+            this.btnShipmentStatus.TabIndex = 3;
+            this.btnShipmentStatus.Text = "SHIPMENT STATUS";
+            this.btnShipmentStatus.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnShipmentStatus.UseVisualStyleBackColor = true;
+            this.btnShipmentStatus.Click += new System.EventHandler(this.btnShipmentStatus_Click);
+            // 
+            // btnRequest
+            // 
+            this.btnRequest.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnRequest.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnRequest.FlatAppearance.BorderSize = 0;
+            this.btnRequest.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnRequest.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRequest.ForeColor = System.Drawing.Color.White;
+            this.btnRequest.Image = global::OBRS.Properties.Resources.icons8_create_document_38;
+            this.btnRequest.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnRequest.Location = new System.Drawing.Point(0, 111);
+            this.btnRequest.Name = "btnRequest";
+            this.btnRequest.Padding = new System.Windows.Forms.Padding(2, 0, 57, 0);
+            this.btnRequest.Size = new System.Drawing.Size(225, 38);
+            this.btnRequest.TabIndex = 2;
+            this.btnRequest.Text = "REQUEST FORM";
+            this.btnRequest.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnRequest.UseVisualStyleBackColor = true;
+            this.btnRequest.Click += new System.EventHandler(this.btnRequest_Click);
+            // 
+            // btnDashboard
+            // 
+            this.btnDashboard.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnDashboard.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btnDashboard.FlatAppearance.BorderSize = 0;
+            this.btnDashboard.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnDashboard.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnDashboard.ForeColor = System.Drawing.Color.White;
+            this.btnDashboard.Image = global::OBRS.Properties.Resources.monitor_32__1_;
+            this.btnDashboard.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnDashboard.Location = new System.Drawing.Point(0, 62);
+            this.btnDashboard.Name = "btnDashboard";
+            this.btnDashboard.Padding = new System.Windows.Forms.Padding(6, 0, 74, 0);
+            this.btnDashboard.Size = new System.Drawing.Size(225, 49);
+            this.btnDashboard.TabIndex = 1;
+            this.btnDashboard.Text = "DASHBOARD";
+            this.btnDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btnDashboard.UseVisualStyleBackColor = true;
+            this.btnDashboard.Visible = false;
+            this.btnDashboard.Click += new System.EventHandler(this.btnDashboard_Click);
+            // 
             // panel3
             // 
             this.panel3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
@@ -372,6 +642,53 @@
             this.panel47.Name = "panel47";
             this.panel47.Size = new System.Drawing.Size(45, 38);
             this.panel47.TabIndex = 30;
+            // 
+            // btnHome222
+            // 
+            this.btnHome222.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(135)))), ((int)(((byte)(122)))));
+            this.btnHome222.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnHome222.FlatAppearance.BorderSize = 0;
+            this.btnHome222.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.btnHome222.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnHome222.ForeColor = System.Drawing.Color.White;
+            this.btnHome222.Image = global::OBRS.Properties.Resources.home_4_24__1_;
+            this.btnHome222.ImageAlign = System.Drawing.ContentAlignment.BottomCenter;
+            this.btnHome222.Location = new System.Drawing.Point(3, 3);
+            this.btnHome222.Name = "btnHome222";
+            this.btnHome222.Size = new System.Drawing.Size(39, 32);
+            this.btnHome222.TabIndex = 0;
+            this.toolTip1.SetToolTip(this.btnHome222, "HOME");
+            this.btnHome222.UseVisualStyleBackColor = false;
+            this.btnHome222.Click += new System.EventHandler(this.btnHome222_Click);
+            // 
+            // pictureBox2
+            // 
+            this.pictureBox2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
+            this.pictureBox2.BackgroundImage = global::OBRS.Properties.Resources.New_Project__24_;
+            this.pictureBox2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.pictureBox2.Location = new System.Drawing.Point(59, 8);
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.Size = new System.Drawing.Size(81, 48);
+            this.pictureBox2.TabIndex = 1;
+            this.pictureBox2.TabStop = false;
+            // 
+            // btnHome
+            // 
+            this.btnHome.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
+            this.btnHome.BackgroundImage = global::OBRS.Properties.Resources.image__7_1;
+            this.btnHome.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.btnHome.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnHome.Dock = System.Windows.Forms.DockStyle.Left;
+            this.btnHome.Enabled = false;
+            this.btnHome.FlatAppearance.BorderSize = 0;
+            this.btnHome.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnHome.Location = new System.Drawing.Point(0, 0);
+            this.btnHome.Name = "btnHome";
+            this.btnHome.Size = new System.Drawing.Size(53, 62);
+            this.btnHome.TabIndex = 0;
+            this.toolTip1.SetToolTip(this.btnHome, "HOME");
+            this.btnHome.UseVisualStyleBackColor = false;
+            this.btnHome.Click += new System.EventHandler(this.btnHome_Click);
             // 
             // lblsection
             // 
@@ -591,6 +908,39 @@
             this.panelbtnController.Size = new System.Drawing.Size(56, 46);
             this.panelbtnController.TabIndex = 20;
             // 
+            // btnArrowLeft
+            // 
+            this.btnArrowLeft.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(58)))), ((int)(((byte)(165)))), ((int)(((byte)(158)))));
+            this.btnArrowLeft.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.btnArrowLeft.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnArrowLeft.FlatAppearance.BorderSize = 0;
+            this.btnArrowLeft.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnArrowLeft.Image = global::OBRS.Properties.Resources.arrow_91_32__1_;
+            this.btnArrowLeft.Location = new System.Drawing.Point(3, 3);
+            this.btnArrowLeft.Name = "btnArrowLeft";
+            this.btnArrowLeft.Size = new System.Drawing.Size(50, 40);
+            this.btnArrowLeft.TabIndex = 6;
+            this.toolTip1.SetToolTip(this.btnArrowLeft, "HIDE");
+            this.btnArrowLeft.UseVisualStyleBackColor = false;
+            this.btnArrowLeft.Click += new System.EventHandler(this.btnArrowLeft_Click);
+            // 
+            // btnArrowRight
+            // 
+            this.btnArrowRight.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(58)))), ((int)(((byte)(165)))), ((int)(((byte)(158)))));
+            this.btnArrowRight.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            this.btnArrowRight.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnArrowRight.FlatAppearance.BorderSize = 0;
+            this.btnArrowRight.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnArrowRight.Image = global::OBRS.Properties.Resources.arrow_27_32__1_;
+            this.btnArrowRight.Location = new System.Drawing.Point(3, 3);
+            this.btnArrowRight.Name = "btnArrowRight";
+            this.btnArrowRight.Size = new System.Drawing.Size(50, 40);
+            this.btnArrowRight.TabIndex = 5;
+            this.toolTip1.SetToolTip(this.btnArrowRight, "SHOW");
+            this.btnArrowRight.UseVisualStyleBackColor = false;
+            this.btnArrowRight.Visible = false;
+            this.btnArrowRight.Click += new System.EventHandler(this.btnArrowRight_Click);
+            // 
             // panelDashboardSubmenu
             // 
             this.panelDashboardSubmenu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
@@ -617,6 +967,48 @@
             this.panelDashboardSubmenu.Size = new System.Drawing.Size(1049, 34);
             this.panelDashboardSubmenu.TabIndex = 21;
             // 
+            // picSlowconnection
+            // 
+            this.picSlowconnection.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.picSlowconnection.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
+            this.picSlowconnection.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.picSlowconnection.Image = global::OBRS.Properties.Resources.Animation___1746585319291;
+            this.picSlowconnection.Location = new System.Drawing.Point(1004, -1);
+            this.picSlowconnection.Name = "picSlowconnection";
+            this.picSlowconnection.Size = new System.Drawing.Size(44, 37);
+            this.picSlowconnection.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.picSlowconnection.TabIndex = 76;
+            this.picSlowconnection.TabStop = false;
+            this.picSlowconnection.Visible = false;
+            // 
+            // picDisconnected
+            // 
+            this.picDisconnected.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.picDisconnected.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
+            this.picDisconnected.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.picDisconnected.Image = global::OBRS.Properties.Resources.Animation___1746585256279;
+            this.picDisconnected.Location = new System.Drawing.Point(1003, -1);
+            this.picDisconnected.Name = "picDisconnected";
+            this.picDisconnected.Size = new System.Drawing.Size(44, 37);
+            this.picDisconnected.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.picDisconnected.TabIndex = 75;
+            this.picDisconnected.TabStop = false;
+            this.picDisconnected.Visible = false;
+            // 
+            // picConnected
+            // 
+            this.picConnected.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.picConnected.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
+            this.picConnected.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.picConnected.Image = global::OBRS.Properties.Resources.Animation___1746585204232__1_;
+            this.picConnected.Location = new System.Drawing.Point(1003, -1);
+            this.picConnected.Name = "picConnected";
+            this.picConnected.Size = new System.Drawing.Size(44, 37);
+            this.picConnected.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.picConnected.TabIndex = 74;
+            this.picConnected.TabStop = false;
+            this.picConnected.Visible = false;
+            // 
             // panel48
             // 
             this.panel48.Dock = System.Windows.Forms.DockStyle.Left;
@@ -624,6 +1016,24 @@
             this.panel48.Name = "panel48";
             this.panel48.Size = new System.Drawing.Size(3, 34);
             this.panel48.TabIndex = 20;
+            // 
+            // btnRefresh
+            // 
+            this.btnRefresh.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(48)))), ((int)(((byte)(137)))), ((int)(((byte)(187)))));
+            this.btnRefresh.Dock = System.Windows.Forms.DockStyle.Left;
+            this.btnRefresh.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
+            this.btnRefresh.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnRefresh.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRefresh.ForeColor = System.Drawing.Color.MediumSeaGreen;
+            this.btnRefresh.Image = global::OBRS.Properties.Resources.sinchronize_242;
+            this.btnRefresh.Location = new System.Drawing.Point(988, 0);
+            this.btnRefresh.Name = "btnRefresh";
+            this.btnRefresh.Padding = new System.Windows.Forms.Padding(1, 0, 0, 2);
+            this.btnRefresh.Size = new System.Drawing.Size(41, 34);
+            this.btnRefresh.TabIndex = 19;
+            this.btnRefresh.TextAlign = System.Drawing.ContentAlignment.TopCenter;
+            this.btnRefresh.UseVisualStyleBackColor = false;
+            this.btnRefresh.Click += new System.EventHandler(this.btnRefresh_Click_1);
             // 
             // panel45
             // 
@@ -677,6 +1087,16 @@
             this.lblNxtWD.Size = new System.Drawing.Size(14, 13);
             this.lblNxtWD.TabIndex = 3;
             this.lblNxtWD.Text = "0";
+            // 
+            // pictureBox10
+            // 
+            this.pictureBox10.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox10.BackgroundImage")));
+            this.pictureBox10.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pictureBox10.Location = new System.Drawing.Point(94, 6);
+            this.pictureBox10.Name = "pictureBox10";
+            this.pictureBox10.Size = new System.Drawing.Size(22, 21);
+            this.pictureBox10.TabIndex = 2;
+            this.pictureBox10.TabStop = false;
             // 
             // btnCancelledNotif
             // 
@@ -746,6 +1166,16 @@
             this.lblORSSpvApproval.TabIndex = 3;
             this.lblORSSpvApproval.Text = "0";
             // 
+            // pictureBox9
+            // 
+            this.pictureBox9.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox9.BackgroundImage")));
+            this.pictureBox9.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pictureBox9.Location = new System.Drawing.Point(117, 6);
+            this.pictureBox9.Name = "pictureBox9";
+            this.pictureBox9.Size = new System.Drawing.Size(22, 21);
+            this.pictureBox9.TabIndex = 2;
+            this.pictureBox9.TabStop = false;
+            // 
             // btnDliveredNotif
             // 
             this.btnDliveredNotif.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(114)))), ((int)(((byte)(155)))));
@@ -813,6 +1243,16 @@
             this.lblORSPICApproval.Size = new System.Drawing.Size(14, 13);
             this.lblORSPICApproval.TabIndex = 3;
             this.lblORSPICApproval.Text = "0";
+            // 
+            // pictureBox8
+            // 
+            this.pictureBox8.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox8.BackgroundImage")));
+            this.pictureBox8.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pictureBox8.Location = new System.Drawing.Point(116, 6);
+            this.pictureBox8.Name = "pictureBox8";
+            this.pictureBox8.Size = new System.Drawing.Size(22, 21);
+            this.pictureBox8.TabIndex = 2;
+            this.pictureBox8.TabStop = false;
             // 
             // btnForPickUpNotif
             // 
@@ -882,6 +1322,16 @@
             this.lblSectionMgrApproval.TabIndex = 3;
             this.lblSectionMgrApproval.Text = "0";
             // 
+            // pictureBox6
+            // 
+            this.pictureBox6.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox6.BackgroundImage")));
+            this.pictureBox6.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pictureBox6.Location = new System.Drawing.Point(165, 6);
+            this.pictureBox6.Name = "pictureBox6";
+            this.pictureBox6.Size = new System.Drawing.Size(22, 21);
+            this.pictureBox6.TabIndex = 2;
+            this.pictureBox6.TabStop = false;
+            // 
             // btnNextWdNotif
             // 
             this.btnNextWdNotif.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(114)))), ((int)(((byte)(155)))));
@@ -949,6 +1399,16 @@
             this.panel35.Name = "panel35";
             this.panel35.Size = new System.Drawing.Size(170, 3);
             this.panel35.TabIndex = 10;
+            // 
+            // pictureBox4
+            // 
+            this.pictureBox4.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox4.BackgroundImage")));
+            this.pictureBox4.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pictureBox4.Location = new System.Drawing.Point(132, 6);
+            this.pictureBox4.Name = "pictureBox4";
+            this.pictureBox4.Size = new System.Drawing.Size(22, 21);
+            this.pictureBox4.TabIndex = 2;
+            this.pictureBox4.TabStop = false;
             // 
             // btnRequestNotif
             // 
@@ -1027,6 +1487,16 @@
             this.panel31.Name = "panel31";
             this.panel31.Size = new System.Drawing.Size(172, 3);
             this.panel31.TabIndex = 8;
+            // 
+            // pictureBox5
+            // 
+            this.pictureBox5.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox5.BackgroundImage")));
+            this.pictureBox5.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pictureBox5.Location = new System.Drawing.Point(134, 6);
+            this.pictureBox5.Name = "pictureBox5";
+            this.pictureBox5.Size = new System.Drawing.Size(22, 21);
+            this.pictureBox5.TabIndex = 2;
+            this.pictureBox5.TabStop = false;
             // 
             // btnForApprovalNotif
             // 
@@ -1212,7 +1682,6 @@
             // panelAdmin
             // 
             this.panelAdmin.BackColor = System.Drawing.Color.Black;
-            this.panelAdmin.Controls.Add(this.panel49);
             this.panelAdmin.Controls.Add(this.panel17);
             this.panelAdmin.Dock = System.Windows.Forms.DockStyle.Top;
             this.panelAdmin.Location = new System.Drawing.Point(230, 96);
@@ -1221,9 +1690,36 @@
             this.panelAdmin.TabIndex = 23;
             this.panelAdmin.Visible = false;
             // 
+            // panel49
+            // 
+            this.panel49.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(207)))), ((int)(((byte)(201)))));
+            this.panel49.Controls.Add(this.btnAdminAccess);
+            this.panel49.Location = new System.Drawing.Point(687, 1);
+            this.panel49.Name = "panel49";
+            this.panel49.Size = new System.Drawing.Size(94, 28);
+            this.panel49.TabIndex = 31;
+            // 
+            // btnAdminAccess
+            // 
+            this.btnAdminAccess.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(135)))), ((int)(((byte)(122)))));
+            this.btnAdminAccess.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnAdminAccess.FlatAppearance.BorderSize = 0;
+            this.btnAdminAccess.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.btnAdminAccess.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnAdminAccess.ForeColor = System.Drawing.Color.White;
+            this.btnAdminAccess.Location = new System.Drawing.Point(3, 2);
+            this.btnAdminAccess.Name = "btnAdminAccess";
+            this.btnAdminAccess.Size = new System.Drawing.Size(88, 24);
+            this.btnAdminAccess.TabIndex = 1;
+            this.btnAdminAccess.Text = "ADMIN USERS";
+            this.btnAdminAccess.UseVisualStyleBackColor = false;
+            this.btnAdminAccess.Click += new System.EventHandler(this.btnAdminAccess_Click);
+            // 
             // panel17
             // 
             this.panel17.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(199)))), ((int)(((byte)(226)))), ((int)(((byte)(224)))));
+            this.panel17.Controls.Add(this.panel50);
+            this.panel17.Controls.Add(this.panel49);
             this.panel17.Controls.Add(this.panel44);
             this.panel17.Controls.Add(this.panel25);
             this.panel17.Controls.Add(this.panel24);
@@ -1233,16 +1729,16 @@
             this.panel17.Controls.Add(this.button4);
             this.panel17.Location = new System.Drawing.Point(2, 2);
             this.panel17.Name = "panel17";
-            this.panel17.Size = new System.Drawing.Size(828, 30);
+            this.panel17.Size = new System.Drawing.Size(928, 30);
             this.panel17.TabIndex = 26;
             // 
             // panel44
             // 
             this.panel44.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(207)))), ((int)(((byte)(201)))));
             this.panel44.Controls.Add(this.btnEsignature);
-            this.panel44.Location = new System.Drawing.Point(688, 1);
+            this.panel44.Location = new System.Drawing.Point(577, 1);
             this.panel44.Name = "panel44";
-            this.panel44.Size = new System.Drawing.Size(138, 28);
+            this.panel44.Size = new System.Drawing.Size(111, 28);
             this.panel44.TabIndex = 30;
             // 
             // btnEsignature
@@ -1255,7 +1751,7 @@
             this.btnEsignature.ForeColor = System.Drawing.Color.White;
             this.btnEsignature.Location = new System.Drawing.Point(3, 2);
             this.btnEsignature.Name = "btnEsignature";
-            this.btnEsignature.Size = new System.Drawing.Size(132, 24);
+            this.btnEsignature.Size = new System.Drawing.Size(101, 24);
             this.btnEsignature.TabIndex = 0;
             this.btnEsignature.Text = "E-SIGNATURE";
             this.btnEsignature.UseVisualStyleBackColor = false;
@@ -1265,9 +1761,9 @@
             // 
             this.panel25.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(207)))), ((int)(((byte)(201)))));
             this.panel25.Controls.Add(this.btnUsersAccess);
-            this.panel25.Location = new System.Drawing.Point(549, 1);
+            this.panel25.Location = new System.Drawing.Point(476, 1);
             this.panel25.Name = "panel25";
-            this.panel25.Size = new System.Drawing.Size(138, 28);
+            this.panel25.Size = new System.Drawing.Size(101, 28);
             this.panel25.TabIndex = 29;
             // 
             // btnUsersAccess
@@ -1280,7 +1776,7 @@
             this.btnUsersAccess.ForeColor = System.Drawing.Color.White;
             this.btnUsersAccess.Location = new System.Drawing.Point(3, 2);
             this.btnUsersAccess.Name = "btnUsersAccess";
-            this.btnUsersAccess.Size = new System.Drawing.Size(132, 24);
+            this.btnUsersAccess.Size = new System.Drawing.Size(95, 24);
             this.btnUsersAccess.TabIndex = 0;
             this.btnUsersAccess.Text = "USER\'S ACCESS";
             this.btnUsersAccess.UseVisualStyleBackColor = false;
@@ -1290,9 +1786,9 @@
             // 
             this.panel24.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(207)))), ((int)(((byte)(201)))));
             this.panel24.Controls.Add(this.btnUsersMatrix);
-            this.panel24.Location = new System.Drawing.Point(410, 1);
+            this.panel24.Location = new System.Drawing.Point(375, 1);
             this.panel24.Name = "panel24";
-            this.panel24.Size = new System.Drawing.Size(138, 28);
+            this.panel24.Size = new System.Drawing.Size(101, 28);
             this.panel24.TabIndex = 28;
             // 
             // btnUsersMatrix
@@ -1305,7 +1801,7 @@
             this.btnUsersMatrix.ForeColor = System.Drawing.Color.White;
             this.btnUsersMatrix.Location = new System.Drawing.Point(3, 2);
             this.btnUsersMatrix.Name = "btnUsersMatrix";
-            this.btnUsersMatrix.Size = new System.Drawing.Size(132, 24);
+            this.btnUsersMatrix.Size = new System.Drawing.Size(95, 24);
             this.btnUsersMatrix.TabIndex = 0;
             this.btnUsersMatrix.Text = "USER\'S MATRIX";
             this.btnUsersMatrix.UseVisualStyleBackColor = false;
@@ -1315,9 +1811,9 @@
             // 
             this.panel22.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(207)))), ((int)(((byte)(201)))));
             this.panel22.Controls.Add(this.btnCompanyList);
-            this.panel22.Location = new System.Drawing.Point(271, 1);
+            this.panel22.Location = new System.Drawing.Point(246, 1);
             this.panel22.Name = "panel22";
-            this.panel22.Size = new System.Drawing.Size(138, 28);
+            this.panel22.Size = new System.Drawing.Size(129, 28);
             this.panel22.TabIndex = 27;
             // 
             // btnCompanyList
@@ -1330,7 +1826,7 @@
             this.btnCompanyList.ForeColor = System.Drawing.Color.White;
             this.btnCompanyList.Location = new System.Drawing.Point(3, 2);
             this.btnCompanyList.Name = "btnCompanyList";
-            this.btnCompanyList.Size = new System.Drawing.Size(132, 24);
+            this.btnCompanyList.Size = new System.Drawing.Size(123, 24);
             this.btnCompanyList.TabIndex = 0;
             this.btnCompanyList.Text = "COMPANY NAME LIST";
             this.btnCompanyList.UseVisualStyleBackColor = false;
@@ -1354,7 +1850,7 @@
             this.panel23.Controls.Add(this.btnRequestorList);
             this.panel23.Location = new System.Drawing.Point(132, 1);
             this.panel23.Name = "panel23";
-            this.panel23.Size = new System.Drawing.Size(138, 28);
+            this.panel23.Size = new System.Drawing.Size(114, 28);
             this.panel23.TabIndex = 26;
             // 
             // btnRequestorList
@@ -1367,7 +1863,7 @@
             this.btnRequestorList.ForeColor = System.Drawing.Color.White;
             this.btnRequestorList.Location = new System.Drawing.Point(3, 2);
             this.btnRequestorList.Name = "btnRequestorList";
-            this.btnRequestorList.Size = new System.Drawing.Size(132, 24);
+            this.btnRequestorList.Size = new System.Drawing.Size(108, 24);
             this.btnRequestorList.TabIndex = 0;
             this.btnRequestorList.Text = "REQUESTORS LIST";
             this.btnRequestorList.UseVisualStyleBackColor = false;
@@ -1432,6 +1928,71 @@
             this.btnAddnewaddress.UseVisualStyleBackColor = false;
             this.btnAddnewaddress.Click += new System.EventHandler(this.btnAddnewaddress_Click);
             // 
+            // btnUpdate
+            // 
+            this.btnUpdate.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.btnUpdate.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnUpdate.FlatAppearance.BorderColor = System.Drawing.Color.DimGray;
+            this.btnUpdate.FlatAppearance.BorderSize = 0;
+            this.btnUpdate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnUpdate.Image = global::OBRS.Properties.Resources.icons8_update1;
+            this.btnUpdate.Location = new System.Drawing.Point(1, 45);
+            this.btnUpdate.Name = "btnUpdate";
+            this.btnUpdate.Size = new System.Drawing.Size(82, 76);
+            this.btnUpdate.TabIndex = 6;
+            this.toolTip1.SetToolTip(this.btnUpdate, "UPDATE SYSTEM");
+            this.btnUpdate.UseVisualStyleBackColor = true;
+            this.btnUpdate.Visible = false;
+            this.btnUpdate.Click += new System.EventHandler(this.btnUpdate_Click);
+            // 
+            // btnDHL
+            // 
+            this.btnDHL.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnDHL.BackgroundImage = global::OBRS.Properties.Resources.MicrosoftTeams_image__9_;
+            this.btnDHL.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.btnDHL.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnDHL.FlatAppearance.BorderColor = System.Drawing.Color.Goldenrod;
+            this.btnDHL.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnDHL.Location = new System.Drawing.Point(4, 4);
+            this.btnDHL.Name = "btnDHL";
+            this.btnDHL.Size = new System.Drawing.Size(130, 51);
+            this.btnDHL.TabIndex = 3;
+            this.toolTip1.SetToolTip(this.btnDHL, "LINK");
+            this.btnDHL.UseVisualStyleBackColor = true;
+            this.btnDHL.Click += new System.EventHandler(this.btnDHL_Click);
+            // 
+            // btnFEDEX
+            // 
+            this.btnFEDEX.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnFEDEX.BackgroundImage = global::OBRS.Properties.Resources.MicrosoftTeams_image__10_;
+            this.btnFEDEX.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.btnFEDEX.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnFEDEX.FlatAppearance.BorderColor = System.Drawing.Color.DimGray;
+            this.btnFEDEX.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnFEDEX.Location = new System.Drawing.Point(4, 5);
+            this.btnFEDEX.Name = "btnFEDEX";
+            this.btnFEDEX.Size = new System.Drawing.Size(130, 51);
+            this.btnFEDEX.TabIndex = 4;
+            this.toolTip1.SetToolTip(this.btnFEDEX, "LINK");
+            this.btnFEDEX.UseVisualStyleBackColor = true;
+            this.btnFEDEX.Click += new System.EventHandler(this.btnFEDEX_Click);
+            // 
+            // btnCAS
+            // 
+            this.btnCAS.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnCAS.BackgroundImage = global::OBRS.Properties.Resources.image__25_;
+            this.btnCAS.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.btnCAS.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnCAS.FlatAppearance.BorderColor = System.Drawing.Color.DimGray;
+            this.btnCAS.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnCAS.Location = new System.Drawing.Point(4, 5);
+            this.btnCAS.Name = "btnCAS";
+            this.btnCAS.Size = new System.Drawing.Size(130, 51);
+            this.btnCAS.TabIndex = 5;
+            this.toolTip1.SetToolTip(this.btnCAS, "LINK");
+            this.btnCAS.UseVisualStyleBackColor = true;
+            this.btnCAS.Click += new System.EventHandler(this.btnCAS_Click);
+            // 
             // panelDesktop
             // 
             this.panelDesktop.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(199)))), ((int)(((byte)(226)))), ((int)(((byte)(224)))));
@@ -1476,9 +2037,20 @@
             this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(91)))), ((int)(((byte)(124)))));
             this.label8.Location = new System.Drawing.Point(114, 268);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(286, 32);
+            this.label8.Size = new System.Drawing.Size(285, 32);
             this.label8.TabIndex = 0;
             this.label8.Text = "IMPORTANT REMINDER :";
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pictureBox1.BackgroundImage = global::OBRS.Properties.Resources.New_Project__23_1;
+            this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pictureBox1.Location = new System.Drawing.Point(247, 35);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(560, 193);
+            this.pictureBox1.TabIndex = 0;
+            this.pictureBox1.TabStop = false;
             // 
             // label3
             // 
@@ -1492,6 +2064,16 @@
             this.label3.Text = "Click to update \r\nthe system!";
             this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.label3.Visible = false;
+            // 
+            // pictureBox3
+            // 
+            this.pictureBox3.BackgroundImage = global::OBRS.Properties.Resources.New_Project__29___1_1;
+            this.pictureBox3.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pictureBox3.Location = new System.Drawing.Point(12, 6);
+            this.pictureBox3.Name = "pictureBox3";
+            this.pictureBox3.Size = new System.Drawing.Size(93, 43);
+            this.pictureBox3.TabIndex = 1;
+            this.pictureBox3.TabStop = false;
             // 
             // btnCopyText
             // 
@@ -1705,583 +2287,30 @@
             this.button6.TabIndex = 0;
             this.button6.UseVisualStyleBackColor = false;
             // 
-            // btnAdminAccess
-            // 
-            this.btnAdminAccess.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(135)))), ((int)(((byte)(122)))));
-            this.btnAdminAccess.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnAdminAccess.FlatAppearance.BorderSize = 0;
-            this.btnAdminAccess.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btnAdminAccess.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnAdminAccess.ForeColor = System.Drawing.Color.White;
-            this.btnAdminAccess.Location = new System.Drawing.Point(3, 2);
-            this.btnAdminAccess.Name = "btnAdminAccess";
-            this.btnAdminAccess.Size = new System.Drawing.Size(132, 24);
-            this.btnAdminAccess.TabIndex = 1;
-            this.btnAdminAccess.Text = "ADMIN USERS";
-            this.btnAdminAccess.UseVisualStyleBackColor = false;
-            this.btnAdminAccess.Click += new System.EventHandler(this.btnAdminAccess_Click);
-            // 
-            // panel49
-            // 
-            this.panel49.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(207)))), ((int)(((byte)(201)))));
-            this.panel49.Controls.Add(this.btnAdminAccess);
-            this.panel49.Location = new System.Drawing.Point(830, 3);
-            this.panel49.Name = "panel49";
-            this.panel49.Size = new System.Drawing.Size(138, 28);
-            this.panel49.TabIndex = 31;
-            // 
-            // btnArrowLeft
-            // 
-            this.btnArrowLeft.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(58)))), ((int)(((byte)(165)))), ((int)(((byte)(158)))));
-            this.btnArrowLeft.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.btnArrowLeft.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnArrowLeft.FlatAppearance.BorderSize = 0;
-            this.btnArrowLeft.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnArrowLeft.Image = global::OBRS.Properties.Resources.arrow_91_32__1_;
-            this.btnArrowLeft.Location = new System.Drawing.Point(3, 3);
-            this.btnArrowLeft.Name = "btnArrowLeft";
-            this.btnArrowLeft.Size = new System.Drawing.Size(50, 40);
-            this.btnArrowLeft.TabIndex = 6;
-            this.toolTip1.SetToolTip(this.btnArrowLeft, "HIDE");
-            this.btnArrowLeft.UseVisualStyleBackColor = false;
-            this.btnArrowLeft.Click += new System.EventHandler(this.btnArrowLeft_Click);
-            // 
-            // btnArrowRight
-            // 
-            this.btnArrowRight.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(58)))), ((int)(((byte)(165)))), ((int)(((byte)(158)))));
-            this.btnArrowRight.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
-            this.btnArrowRight.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnArrowRight.FlatAppearance.BorderSize = 0;
-            this.btnArrowRight.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnArrowRight.Image = global::OBRS.Properties.Resources.arrow_27_32__1_;
-            this.btnArrowRight.Location = new System.Drawing.Point(3, 3);
-            this.btnArrowRight.Name = "btnArrowRight";
-            this.btnArrowRight.Size = new System.Drawing.Size(50, 40);
-            this.btnArrowRight.TabIndex = 5;
-            this.toolTip1.SetToolTip(this.btnArrowRight, "SHOW");
-            this.btnArrowRight.UseVisualStyleBackColor = false;
-            this.btnArrowRight.Visible = false;
-            this.btnArrowRight.Click += new System.EventHandler(this.btnArrowRight_Click);
-            // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.pictureBox1.BackgroundImage = global::OBRS.Properties.Resources.New_Project__23_1;
-            this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.pictureBox1.Location = new System.Drawing.Point(247, 35);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(560, 193);
-            this.pictureBox1.TabIndex = 0;
-            this.pictureBox1.TabStop = false;
-            // 
-            // btnUpdate
-            // 
-            this.btnUpdate.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.btnUpdate.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnUpdate.FlatAppearance.BorderColor = System.Drawing.Color.DimGray;
-            this.btnUpdate.FlatAppearance.BorderSize = 0;
-            this.btnUpdate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnUpdate.Image = global::OBRS.Properties.Resources.icons8_update1;
-            this.btnUpdate.Location = new System.Drawing.Point(1, 45);
-            this.btnUpdate.Name = "btnUpdate";
-            this.btnUpdate.Size = new System.Drawing.Size(82, 76);
-            this.btnUpdate.TabIndex = 6;
-            this.toolTip1.SetToolTip(this.btnUpdate, "UPDATE SYSTEM");
-            this.btnUpdate.UseVisualStyleBackColor = true;
-            this.btnUpdate.Visible = false;
-            this.btnUpdate.Click += new System.EventHandler(this.btnUpdate_Click);
-            // 
-            // pictureBox3
-            // 
-            this.pictureBox3.BackgroundImage = global::OBRS.Properties.Resources.New_Project__29___1_1;
-            this.pictureBox3.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.pictureBox3.Location = new System.Drawing.Point(12, 6);
-            this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(93, 43);
-            this.pictureBox3.TabIndex = 1;
-            this.pictureBox3.TabStop = false;
-            // 
-            // btnDHL
-            // 
-            this.btnDHL.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnDHL.BackgroundImage = global::OBRS.Properties.Resources.MicrosoftTeams_image__9_;
-            this.btnDHL.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.btnDHL.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnDHL.FlatAppearance.BorderColor = System.Drawing.Color.Goldenrod;
-            this.btnDHL.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnDHL.Location = new System.Drawing.Point(4, 4);
-            this.btnDHL.Name = "btnDHL";
-            this.btnDHL.Size = new System.Drawing.Size(130, 51);
-            this.btnDHL.TabIndex = 3;
-            this.toolTip1.SetToolTip(this.btnDHL, "LINK");
-            this.btnDHL.UseVisualStyleBackColor = true;
-            this.btnDHL.Click += new System.EventHandler(this.btnDHL_Click);
-            // 
-            // btnFEDEX
-            // 
-            this.btnFEDEX.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnFEDEX.BackgroundImage = global::OBRS.Properties.Resources.MicrosoftTeams_image__10_;
-            this.btnFEDEX.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.btnFEDEX.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnFEDEX.FlatAppearance.BorderColor = System.Drawing.Color.DimGray;
-            this.btnFEDEX.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnFEDEX.Location = new System.Drawing.Point(4, 5);
-            this.btnFEDEX.Name = "btnFEDEX";
-            this.btnFEDEX.Size = new System.Drawing.Size(130, 51);
-            this.btnFEDEX.TabIndex = 4;
-            this.toolTip1.SetToolTip(this.btnFEDEX, "LINK");
-            this.btnFEDEX.UseVisualStyleBackColor = true;
-            this.btnFEDEX.Click += new System.EventHandler(this.btnFEDEX_Click);
-            // 
-            // btnCAS
-            // 
-            this.btnCAS.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnCAS.BackgroundImage = global::OBRS.Properties.Resources.image__25_;
-            this.btnCAS.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.btnCAS.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnCAS.FlatAppearance.BorderColor = System.Drawing.Color.DimGray;
-            this.btnCAS.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnCAS.Location = new System.Drawing.Point(4, 5);
-            this.btnCAS.Name = "btnCAS";
-            this.btnCAS.Size = new System.Drawing.Size(130, 51);
-            this.btnCAS.TabIndex = 5;
-            this.toolTip1.SetToolTip(this.btnCAS, "LINK");
-            this.btnCAS.UseVisualStyleBackColor = true;
-            this.btnCAS.Click += new System.EventHandler(this.btnCAS_Click);
-            // 
-            // picSlowconnection
-            // 
-            this.picSlowconnection.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.picSlowconnection.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
-            this.picSlowconnection.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.picSlowconnection.Image = global::OBRS.Properties.Resources.Animation___1746585319291;
-            this.picSlowconnection.Location = new System.Drawing.Point(1004, -1);
-            this.picSlowconnection.Name = "picSlowconnection";
-            this.picSlowconnection.Size = new System.Drawing.Size(44, 37);
-            this.picSlowconnection.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.picSlowconnection.TabIndex = 76;
-            this.picSlowconnection.TabStop = false;
-            this.picSlowconnection.Visible = false;
-            // 
-            // picDisconnected
-            // 
-            this.picDisconnected.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.picDisconnected.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
-            this.picDisconnected.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.picDisconnected.Image = global::OBRS.Properties.Resources.Animation___1746585256279;
-            this.picDisconnected.Location = new System.Drawing.Point(1003, -1);
-            this.picDisconnected.Name = "picDisconnected";
-            this.picDisconnected.Size = new System.Drawing.Size(44, 37);
-            this.picDisconnected.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.picDisconnected.TabIndex = 75;
-            this.picDisconnected.TabStop = false;
-            this.picDisconnected.Visible = false;
-            // 
-            // picConnected
-            // 
-            this.picConnected.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.picConnected.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
-            this.picConnected.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.picConnected.Image = global::OBRS.Properties.Resources.Animation___1746585204232__1_;
-            this.picConnected.Location = new System.Drawing.Point(1003, -1);
-            this.picConnected.Name = "picConnected";
-            this.picConnected.Size = new System.Drawing.Size(44, 37);
-            this.picConnected.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.picConnected.TabIndex = 74;
-            this.picConnected.TabStop = false;
-            this.picConnected.Visible = false;
-            // 
-            // btnRefresh
-            // 
-            this.btnRefresh.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(48)))), ((int)(((byte)(137)))), ((int)(((byte)(187)))));
-            this.btnRefresh.Dock = System.Windows.Forms.DockStyle.Left;
-            this.btnRefresh.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
-            this.btnRefresh.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnRefresh.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnRefresh.ForeColor = System.Drawing.Color.MediumSeaGreen;
-            this.btnRefresh.Image = global::OBRS.Properties.Resources.sinchronize_242;
-            this.btnRefresh.Location = new System.Drawing.Point(988, 0);
-            this.btnRefresh.Name = "btnRefresh";
-            this.btnRefresh.Padding = new System.Windows.Forms.Padding(1, 0, 0, 2);
-            this.btnRefresh.Size = new System.Drawing.Size(41, 34);
-            this.btnRefresh.TabIndex = 19;
-            this.btnRefresh.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.btnRefresh.UseVisualStyleBackColor = false;
-            this.btnRefresh.Click += new System.EventHandler(this.btnRefresh_Click_1);
-            // 
-            // pictureBox10
-            // 
-            this.pictureBox10.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox10.BackgroundImage")));
-            this.pictureBox10.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.pictureBox10.Location = new System.Drawing.Point(94, 6);
-            this.pictureBox10.Name = "pictureBox10";
-            this.pictureBox10.Size = new System.Drawing.Size(22, 21);
-            this.pictureBox10.TabIndex = 2;
-            this.pictureBox10.TabStop = false;
-            // 
-            // pictureBox9
-            // 
-            this.pictureBox9.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox9.BackgroundImage")));
-            this.pictureBox9.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.pictureBox9.Location = new System.Drawing.Point(117, 6);
-            this.pictureBox9.Name = "pictureBox9";
-            this.pictureBox9.Size = new System.Drawing.Size(22, 21);
-            this.pictureBox9.TabIndex = 2;
-            this.pictureBox9.TabStop = false;
-            // 
-            // pictureBox8
-            // 
-            this.pictureBox8.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox8.BackgroundImage")));
-            this.pictureBox8.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.pictureBox8.Location = new System.Drawing.Point(116, 6);
-            this.pictureBox8.Name = "pictureBox8";
-            this.pictureBox8.Size = new System.Drawing.Size(22, 21);
-            this.pictureBox8.TabIndex = 2;
-            this.pictureBox8.TabStop = false;
-            // 
-            // pictureBox6
-            // 
-            this.pictureBox6.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox6.BackgroundImage")));
-            this.pictureBox6.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.pictureBox6.Location = new System.Drawing.Point(165, 6);
-            this.pictureBox6.Name = "pictureBox6";
-            this.pictureBox6.Size = new System.Drawing.Size(22, 21);
-            this.pictureBox6.TabIndex = 2;
-            this.pictureBox6.TabStop = false;
-            // 
-            // pictureBox4
-            // 
-            this.pictureBox4.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox4.BackgroundImage")));
-            this.pictureBox4.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.pictureBox4.Location = new System.Drawing.Point(132, 6);
-            this.pictureBox4.Name = "pictureBox4";
-            this.pictureBox4.Size = new System.Drawing.Size(22, 21);
-            this.pictureBox4.TabIndex = 2;
-            this.pictureBox4.TabStop = false;
-            // 
-            // pictureBox5
-            // 
-            this.pictureBox5.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox5.BackgroundImage")));
-            this.pictureBox5.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.pictureBox5.Location = new System.Drawing.Point(134, 6);
-            this.pictureBox5.Name = "pictureBox5";
-            this.pictureBox5.Size = new System.Drawing.Size(22, 21);
-            this.pictureBox5.TabIndex = 2;
-            this.pictureBox5.TabStop = false;
-            // 
-            // btnDHLL
-            // 
-            this.btnDHLL.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
-            this.btnDHLL.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnDHLL.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnDHLL.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
-            this.btnDHLL.FlatAppearance.BorderSize = 0;
-            this.btnDHLL.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnDHLL.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnDHLL.ForeColor = System.Drawing.Color.Yellow;
-            this.btnDHLL.Image = global::OBRS.Properties.Resources.icons8_website_401;
-            this.btnDHLL.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnDHLL.Location = new System.Drawing.Point(0, 529);
-            this.btnDHLL.Name = "btnDHLL";
-            this.btnDHLL.Padding = new System.Windows.Forms.Padding(1, 0, 69, 0);
-            this.btnDHLL.Size = new System.Drawing.Size(225, 38);
-            this.btnDHLL.TabIndex = 30;
-            this.btnDHLL.Text = "DHL WEBSITE";
-            this.btnDHLL.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnDHLL.UseVisualStyleBackColor = false;
-            this.btnDHLL.Click += new System.EventHandler(this.btnDHLL_Click);
-            // 
-            // btnFedExx
-            // 
-            this.btnFedExx.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
-            this.btnFedExx.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnFedExx.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnFedExx.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
-            this.btnFedExx.FlatAppearance.BorderSize = 0;
-            this.btnFedExx.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnFedExx.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnFedExx.ForeColor = System.Drawing.Color.DarkOrange;
-            this.btnFedExx.Image = global::OBRS.Properties.Resources.icons8_website_40;
-            this.btnFedExx.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnFedExx.Location = new System.Drawing.Point(0, 491);
-            this.btnFedExx.Name = "btnFedExx";
-            this.btnFedExx.Padding = new System.Windows.Forms.Padding(1, 0, 57, 0);
-            this.btnFedExx.Size = new System.Drawing.Size(225, 38);
-            this.btnFedExx.TabIndex = 29;
-            this.btnFedExx.Text = "FEDEX WEBSITE";
-            this.btnFedExx.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnFedExx.UseVisualStyleBackColor = false;
-            this.btnFedExx.Click += new System.EventHandler(this.btnFedExx_Click);
-            // 
-            // btnAdmin
-            // 
-            this.btnAdmin.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnAdmin.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnAdmin.FlatAppearance.BorderSize = 0;
-            this.btnAdmin.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnAdmin.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnAdmin.ForeColor = System.Drawing.Color.White;
-            this.btnAdmin.Image = global::OBRS.Properties.Resources.icons8_name_40;
-            this.btnAdmin.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnAdmin.Location = new System.Drawing.Point(0, 453);
-            this.btnAdmin.Name = "btnAdmin";
-            this.btnAdmin.Padding = new System.Windows.Forms.Padding(1, 0, 36, 0);
-            this.btnAdmin.Size = new System.Drawing.Size(225, 38);
-            this.btnAdmin.TabIndex = 28;
-            this.btnAdmin.Text = "ADMINISTRATION";
-            this.btnAdmin.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnAdmin.UseVisualStyleBackColor = true;
-            this.btnAdmin.Visible = false;
-            this.btnAdmin.Click += new System.EventHandler(this.btnAdmin_Click_1);
-            // 
-            // btnRejectedReq
-            // 
-            this.btnRejectedReq.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnRejectedReq.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnRejectedReq.FlatAppearance.BorderSize = 0;
-            this.btnRejectedReq.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnRejectedReq.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnRejectedReq.ForeColor = System.Drawing.Color.White;
-            this.btnRejectedReq.Image = global::OBRS.Properties.Resources.icons8_not_applicable_40;
-            this.btnRejectedReq.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnRejectedReq.Location = new System.Drawing.Point(0, 415);
-            this.btnRejectedReq.Name = "btnRejectedReq";
-            this.btnRejectedReq.Padding = new System.Windows.Forms.Padding(1, 0, 33, 0);
-            this.btnRejectedReq.Size = new System.Drawing.Size(225, 38);
-            this.btnRejectedReq.TabIndex = 27;
-            this.btnRejectedReq.Text = "REJECTED REQUEST";
-            this.btnRejectedReq.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnRejectedReq.UseVisualStyleBackColor = true;
-            this.btnRejectedReq.Click += new System.EventHandler(this.btnRejectedReq_Click);
-            // 
-            // btnTransactionLogs
-            // 
-            this.btnTransactionLogs.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnTransactionLogs.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnTransactionLogs.FlatAppearance.BorderSize = 0;
-            this.btnTransactionLogs.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnTransactionLogs.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnTransactionLogs.ForeColor = System.Drawing.Color.White;
-            this.btnTransactionLogs.Image = global::OBRS.Properties.Resources.icons8_history_38;
-            this.btnTransactionLogs.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnTransactionLogs.Location = new System.Drawing.Point(0, 377);
-            this.btnTransactionLogs.Name = "btnTransactionLogs";
-            this.btnTransactionLogs.Padding = new System.Windows.Forms.Padding(0, 0, 24, 0);
-            this.btnTransactionLogs.Size = new System.Drawing.Size(225, 38);
-            this.btnTransactionLogs.TabIndex = 26;
-            this.btnTransactionLogs.Text = "TRANSACTION LOGS";
-            this.btnTransactionLogs.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnTransactionLogs.UseVisualStyleBackColor = true;
-            this.btnTransactionLogs.Visible = false;
-            this.btnTransactionLogs.Click += new System.EventHandler(this.btnTransactionLogs_Click);
-            // 
-            // btnForLoaCostApp
-            // 
-            this.btnForLoaCostApp.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnForLoaCostApp.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnForLoaCostApp.FlatAppearance.BorderSize = 0;
-            this.btnForLoaCostApp.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnForLoaCostApp.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnForLoaCostApp.ForeColor = System.Drawing.Color.White;
-            this.btnForLoaCostApp.Image = global::OBRS.Properties.Resources.icons8_done_38;
-            this.btnForLoaCostApp.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnForLoaCostApp.Location = new System.Drawing.Point(0, 339);
-            this.btnForLoaCostApp.Name = "btnForLoaCostApp";
-            this.btnForLoaCostApp.Padding = new System.Windows.Forms.Padding(1, 0, 33, 0);
-            this.btnForLoaCostApp.Size = new System.Drawing.Size(225, 38);
-            this.btnForLoaCostApp.TabIndex = 25;
-            this.btnForLoaCostApp.Text = "FINISHED REQUEST";
-            this.btnForLoaCostApp.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnForLoaCostApp.UseVisualStyleBackColor = true;
-            this.btnForLoaCostApp.Click += new System.EventHandler(this.btnForLoaCostApp_Click_1);
-            // 
-            // btnForCostApp
-            // 
-            this.btnForCostApp.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnForCostApp.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnForCostApp.FlatAppearance.BorderSize = 0;
-            this.btnForCostApp.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnForCostApp.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnForCostApp.ForeColor = System.Drawing.Color.White;
-            this.btnForCostApp.Image = global::OBRS.Properties.Resources.icons8_opened_folder_38;
-            this.btnForCostApp.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnForCostApp.Location = new System.Drawing.Point(0, 301);
-            this.btnForCostApp.Name = "btnForCostApp";
-            this.btnForCostApp.Padding = new System.Windows.Forms.Padding(3, 0, 62, 0);
-            this.btnForCostApp.Size = new System.Drawing.Size(225, 38);
-            this.btnForCostApp.TabIndex = 24;
-            this.btnForCostApp.Text = "FOR COST APP";
-            this.btnForCostApp.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnForCostApp.UseVisualStyleBackColor = true;
-            this.btnForCostApp.Click += new System.EventHandler(this.btnForCostApp_Click);
-            // 
-            // btnDelivered
-            // 
-            this.btnDelivered.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnDelivered.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnDelivered.FlatAppearance.BorderSize = 0;
-            this.btnDelivered.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnDelivered.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnDelivered.ForeColor = System.Drawing.Color.White;
-            this.btnDelivered.Image = global::OBRS.Properties.Resources.icons8_shipment_381;
-            this.btnDelivered.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnDelivered.Location = new System.Drawing.Point(0, 263);
-            this.btnDelivered.Name = "btnDelivered";
-            this.btnDelivered.Padding = new System.Windows.Forms.Padding(3, 0, 86, 0);
-            this.btnDelivered.Size = new System.Drawing.Size(225, 38);
-            this.btnDelivered.TabIndex = 23;
-            this.btnDelivered.Text = "DELIVERED";
-            this.btnDelivered.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnDelivered.UseVisualStyleBackColor = true;
-            this.btnDelivered.Click += new System.EventHandler(this.btnDelivered_Click);
-            // 
-            // btnForPickup
-            // 
-            this.btnForPickup.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnForPickup.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnForPickup.FlatAppearance.BorderSize = 0;
-            this.btnForPickup.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnForPickup.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnForPickup.ForeColor = System.Drawing.Color.White;
-            this.btnForPickup.Image = global::OBRS.Properties.Resources.icons8_handle_with_care_42;
-            this.btnForPickup.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnForPickup.Location = new System.Drawing.Point(0, 225);
-            this.btnForPickup.Name = "btnForPickup";
-            this.btnForPickup.Padding = new System.Windows.Forms.Padding(1, 0, 72, 0);
-            this.btnForPickup.Size = new System.Drawing.Size(225, 38);
-            this.btnForPickup.TabIndex = 22;
-            this.btnForPickup.Text = "FOR PICK-UP";
-            this.btnForPickup.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnForPickup.UseVisualStyleBackColor = true;
-            this.btnForPickup.Click += new System.EventHandler(this.btnForPickup_Click);
-            // 
-            // btnEndorsetoWH
-            // 
-            this.btnEndorsetoWH.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnEndorsetoWH.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnEndorsetoWH.FlatAppearance.BorderSize = 0;
-            this.btnEndorsetoWH.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnEndorsetoWH.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnEndorsetoWH.ForeColor = System.Drawing.Color.White;
-            this.btnEndorsetoWH.Image = global::OBRS.Properties.Resources.icons8_warehouse_38;
-            this.btnEndorsetoWH.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnEndorsetoWH.Location = new System.Drawing.Point(0, 187);
-            this.btnEndorsetoWH.Name = "btnEndorsetoWH";
-            this.btnEndorsetoWH.Padding = new System.Windows.Forms.Padding(3, 0, 46, 0);
-            this.btnEndorsetoWH.Size = new System.Drawing.Size(225, 38);
-            this.btnEndorsetoWH.TabIndex = 21;
-            this.btnEndorsetoWH.Text = "ENDORSE TO WH";
-            this.btnEndorsetoWH.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnEndorsetoWH.UseVisualStyleBackColor = true;
-            this.btnEndorsetoWH.Click += new System.EventHandler(this.btnEndorsetoWH_Click);
-            // 
-            // btnShipmentStatus
-            // 
-            this.btnShipmentStatus.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnShipmentStatus.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnShipmentStatus.FlatAppearance.BorderSize = 0;
-            this.btnShipmentStatus.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnShipmentStatus.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnShipmentStatus.ForeColor = System.Drawing.Color.White;
-            this.btnShipmentStatus.Image = global::OBRS.Properties.Resources.icons8_deliver_food_38;
-            this.btnShipmentStatus.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnShipmentStatus.Location = new System.Drawing.Point(0, 149);
-            this.btnShipmentStatus.Name = "btnShipmentStatus";
-            this.btnShipmentStatus.Padding = new System.Windows.Forms.Padding(3, 0, 33, 0);
-            this.btnShipmentStatus.Size = new System.Drawing.Size(225, 38);
-            this.btnShipmentStatus.TabIndex = 3;
-            this.btnShipmentStatus.Text = "SHIPMENT STATUS";
-            this.btnShipmentStatus.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnShipmentStatus.UseVisualStyleBackColor = true;
-            this.btnShipmentStatus.Click += new System.EventHandler(this.btnShipmentStatus_Click);
-            // 
-            // btnRequest
-            // 
-            this.btnRequest.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnRequest.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnRequest.FlatAppearance.BorderSize = 0;
-            this.btnRequest.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnRequest.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnRequest.ForeColor = System.Drawing.Color.White;
-            this.btnRequest.Image = global::OBRS.Properties.Resources.icons8_create_document_38;
-            this.btnRequest.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnRequest.Location = new System.Drawing.Point(0, 111);
-            this.btnRequest.Name = "btnRequest";
-            this.btnRequest.Padding = new System.Windows.Forms.Padding(2, 0, 57, 0);
-            this.btnRequest.Size = new System.Drawing.Size(225, 38);
-            this.btnRequest.TabIndex = 2;
-            this.btnRequest.Text = "REQUEST FORM";
-            this.btnRequest.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnRequest.UseVisualStyleBackColor = true;
-            this.btnRequest.Click += new System.EventHandler(this.btnRequest_Click);
-            // 
-            // btnDashboard
-            // 
-            this.btnDashboard.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnDashboard.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnDashboard.FlatAppearance.BorderSize = 0;
-            this.btnDashboard.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnDashboard.Font = new System.Drawing.Font("Segoe UI Black", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnDashboard.ForeColor = System.Drawing.Color.White;
-            this.btnDashboard.Image = global::OBRS.Properties.Resources.monitor_32__1_;
-            this.btnDashboard.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnDashboard.Location = new System.Drawing.Point(0, 62);
-            this.btnDashboard.Name = "btnDashboard";
-            this.btnDashboard.Padding = new System.Windows.Forms.Padding(6, 0, 74, 0);
-            this.btnDashboard.Size = new System.Drawing.Size(225, 49);
-            this.btnDashboard.TabIndex = 1;
-            this.btnDashboard.Text = "DASHBOARD";
-            this.btnDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.btnDashboard.UseVisualStyleBackColor = true;
-            this.btnDashboard.Visible = false;
-            this.btnDashboard.Click += new System.EventHandler(this.btnDashboard_Click);
-            // 
-            // btnHome222
-            // 
-            this.btnHome222.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(135)))), ((int)(((byte)(122)))));
-            this.btnHome222.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnHome222.FlatAppearance.BorderSize = 0;
-            this.btnHome222.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btnHome222.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnHome222.ForeColor = System.Drawing.Color.White;
-            this.btnHome222.Image = global::OBRS.Properties.Resources.home_4_24__1_;
-            this.btnHome222.ImageAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.btnHome222.Location = new System.Drawing.Point(3, 3);
-            this.btnHome222.Name = "btnHome222";
-            this.btnHome222.Size = new System.Drawing.Size(39, 32);
-            this.btnHome222.TabIndex = 0;
-            this.toolTip1.SetToolTip(this.btnHome222, "HOME");
-            this.btnHome222.UseVisualStyleBackColor = false;
-            this.btnHome222.Click += new System.EventHandler(this.btnHome222_Click);
-            // 
-            // pictureBox2
-            // 
-            this.pictureBox2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
-            this.pictureBox2.BackgroundImage = global::OBRS.Properties.Resources.New_Project__24_;
-            this.pictureBox2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pictureBox2.Location = new System.Drawing.Point(59, 8);
-            this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(81, 48);
-            this.pictureBox2.TabIndex = 1;
-            this.pictureBox2.TabStop = false;
-            // 
-            // btnHome
-            // 
-            this.btnHome.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(68)))), ((int)(((byte)(93)))));
-            this.btnHome.BackgroundImage = global::OBRS.Properties.Resources.image__7_1;
-            this.btnHome.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.btnHome.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnHome.Dock = System.Windows.Forms.DockStyle.Left;
-            this.btnHome.Enabled = false;
-            this.btnHome.FlatAppearance.BorderSize = 0;
-            this.btnHome.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnHome.Location = new System.Drawing.Point(0, 0);
-            this.btnHome.Name = "btnHome";
-            this.btnHome.Size = new System.Drawing.Size(53, 62);
-            this.btnHome.TabIndex = 0;
-            this.toolTip1.SetToolTip(this.btnHome, "HOME");
-            this.btnHome.UseVisualStyleBackColor = false;
-            this.btnHome.Click += new System.EventHandler(this.btnHome_Click);
+            // panel50
+            // 
+            this.panel50.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(119)))), ((int)(((byte)(207)))), ((int)(((byte)(201)))));
+            this.panel50.Controls.Add(this.btnpullout);
+            this.panel50.Location = new System.Drawing.Point(781, 1);
+            this.panel50.Name = "panel50";
+            this.panel50.Size = new System.Drawing.Size(147, 28);
+            this.panel50.TabIndex = 32;
+            // 
+            // btnpullout
+            // 
+            this.btnpullout.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(135)))), ((int)(((byte)(122)))));
+            this.btnpullout.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnpullout.FlatAppearance.BorderSize = 0;
+            this.btnpullout.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.btnpullout.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnpullout.ForeColor = System.Drawing.Color.White;
+            this.btnpullout.Location = new System.Drawing.Point(6, 2);
+            this.btnpullout.Name = "btnpullout";
+            this.btnpullout.Size = new System.Drawing.Size(134, 24);
+            this.btnpullout.TabIndex = 1;
+            this.btnpullout.Text = "PURPOSE OF PULL OUT";
+            this.btnpullout.UseVisualStyleBackColor = false;
+            this.btnpullout.Click += new System.EventHandler(this.btnpullout_Click);
             // 
             // FRM_MOTHERFORM
             // 
@@ -2310,22 +2339,32 @@
             this.panelSidemenu.PerformLayout();
             this.panel3.ResumeLayout(false);
             this.panel47.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.panel2.ResumeLayout(false);
             this.panel7.ResumeLayout(false);
             this.panelbtnController.ResumeLayout(false);
             this.panelDashboardSubmenu.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.picSlowconnection)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.picDisconnected)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.picConnected)).EndInit();
             this.panelNextWorkingday.ResumeLayout(false);
             this.panelNextWorkingday.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox10)).EndInit();
             this.panelORSSPVApproval.ResumeLayout(false);
             this.panelORSSPVApproval.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox9)).EndInit();
             this.btnORSPICApproval.ResumeLayout(false);
             this.btnORSPICApproval.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox8)).EndInit();
             this.panelSectionMGRApproval.ResumeLayout(false);
             this.panelSectionMGRApproval.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).EndInit();
             this.panelSectionSPVApproval.ResumeLayout(false);
             this.panelSectionSPVApproval.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
             this.panelForLOA.ResumeLayout(false);
             this.panelForLOA.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).EndInit();
             this.panelRequestForm.ResumeLayout(false);
             this.panelRequestForm.PerformLayout();
             this.groupBox1.ResumeLayout(false);
@@ -2335,6 +2374,7 @@
             this.panel1.ResumeLayout(false);
             this.panel18.ResumeLayout(false);
             this.panelAdmin.ResumeLayout(false);
+            this.panel49.ResumeLayout(false);
             this.panel17.ResumeLayout(false);
             this.panel17.PerformLayout();
             this.panel44.ResumeLayout(false);
@@ -2344,6 +2384,8 @@
             this.panel23.ResumeLayout(false);
             this.panelDesktop.ResumeLayout(false);
             this.panelDesktop.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
             this.panel21.ResumeLayout(false);
             this.panel11.ResumeLayout(false);
             this.panel11.PerformLayout();
@@ -2354,19 +2396,7 @@
             this.panel16.ResumeLayout(false);
             this.panel12.ResumeLayout(false);
             this.panel12.PerformLayout();
-            this.panel49.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.picSlowconnection)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.picDisconnected)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.picConnected)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox10)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox9)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox8)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
+            this.panel50.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -2531,5 +2561,7 @@
         private System.Windows.Forms.PictureBox picSlowconnection;
         private System.Windows.Forms.Panel panel49;
         public System.Windows.Forms.Button btnAdminAccess;
+        private System.Windows.Forms.Panel panel50;
+        public System.Windows.Forms.Button btnpullout;
     }
 }

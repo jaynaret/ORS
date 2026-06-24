@@ -15,7 +15,3 @@ public static SqlConnection mysqldb()
 
 public static SqlConnection con = mysqldb();
 }
-
-
-
-

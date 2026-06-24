@@ -2333,7 +2333,7 @@ namespace OBRS
                 oXL = new Microsoft.Office.Interop.Excel.Application();
                 oXL.Visible = false;
 
-                oWB = oXL.Workbooks.Open(@"\\apbiphsh04\B1_BIPHCommon\13_Ship\00. OUTBOUND REQUEST SYSTEM\Cargo_1to30.xlsx");
+                oWB = oXL.Workbooks.Open(@"\\apbiphsh04\B1_BIPHCommon\13_Ship\00. OUTBOUND REQUEST SYSTEM\ORS_Template_30.xlsx");
 
                
                 oSheet2 = (Microsoft.Office.Interop.Excel._Worksheet)oWB.Sheets[2];
@@ -3845,6 +3845,12 @@ namespace OBRS
         private void txtTotalWeight_TextChanged(object sender, EventArgs e)
         {
 
+        }
+
+        private void WebViewFileDisplay_Click(object sender, EventArgs e)
+        {
+            FilesDisplay filesDisplay = new FilesDisplay(txtTransacNum.Text);
+            filesDisplay.Show();
         }
     }
 }

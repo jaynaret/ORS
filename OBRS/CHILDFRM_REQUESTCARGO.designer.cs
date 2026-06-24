@@ -216,6 +216,18 @@
             this.label90 = new System.Windows.Forms.Label();
             this.label89 = new System.Windows.Forms.Label();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.checklistPanel = new System.Windows.Forms.Panel();
+            this.panel31 = new System.Windows.Forms.Panel();
+            this.label97 = new System.Windows.Forms.Label();
+            this.label98 = new System.Windows.Forms.Label();
+            this.checklistPath = new System.Windows.Forms.RichTextBox();
+            this.checklistSelect = new System.Windows.Forms.Button();
+            this.additionalFilePanel = new System.Windows.Forms.Panel();
+            this.panel29 = new System.Windows.Forms.Panel();
+            this.label95 = new System.Windows.Forms.Label();
+            this.label96 = new System.Windows.Forms.Label();
+            this.additionalFileUpload = new System.Windows.Forms.RichTextBox();
+            this.additionalFileUploadSelect = new System.Windows.Forms.Button();
             this.datetimeTarget = new System.Windows.Forms.DateTimePicker();
             this.panel25 = new System.Windows.Forms.Panel();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
@@ -289,6 +301,10 @@
             this.panel18.SuspendLayout();
             this.panel9.SuspendLayout();
             this.panel2.SuspendLayout();
+            this.checklistPanel.SuspendLayout();
+            this.panel31.SuspendLayout();
+            this.additionalFilePanel.SuspendLayout();
+            this.panel29.SuspendLayout();
             this.panel25.SuspendLayout();
             this.groupBox1.SuspendLayout();
             this.panelUploadFile.SuspendLayout();
@@ -2424,7 +2440,7 @@
             this.textBox31.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBox31.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox31.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.textBox31.Location = new System.Drawing.Point(627, 21138);
+            this.textBox31.Location = new System.Drawing.Point(627, 21298);
             this.textBox31.Name = "textBox31";
             this.textBox31.Size = new System.Drawing.Size(107, 27);
             this.textBox31.TabIndex = 102;
@@ -2434,7 +2450,7 @@
             this.label88.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.label88.AutoSize = true;
             this.label88.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label88.Location = new System.Drawing.Point(468, 21145);
+            this.label88.Location = new System.Drawing.Point(468, 21305);
             this.label88.Name = "label88";
             this.label88.Size = new System.Drawing.Size(157, 13);
             this.label88.TabIndex = 103;
@@ -2446,7 +2462,7 @@
             this.label87.AutoSize = true;
             this.label87.Font = new System.Drawing.Font("Segoe UI Black", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label87.ForeColor = System.Drawing.Color.Blue;
-            this.label87.Location = new System.Drawing.Point(469, 21122);
+            this.label87.Location = new System.Drawing.Point(469, 21282);
             this.label87.Name = "label87";
             this.label87.Size = new System.Drawing.Size(434, 13);
             this.label87.TabIndex = 104;
@@ -2459,7 +2475,7 @@
             this.textBox32.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBox32.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox32.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.textBox32.Location = new System.Drawing.Point(623, 20796);
+            this.textBox32.Location = new System.Drawing.Point(623, 20956);
             this.textBox32.Name = "textBox32";
             this.textBox32.Size = new System.Drawing.Size(107, 27);
             this.textBox32.TabIndex = 105;
@@ -2469,7 +2485,7 @@
             this.label90.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.label90.AutoSize = true;
             this.label90.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label90.Location = new System.Drawing.Point(464, 20803);
+            this.label90.Location = new System.Drawing.Point(464, 20963);
             this.label90.Name = "label90";
             this.label90.Size = new System.Drawing.Size(157, 13);
             this.label90.TabIndex = 106;
@@ -2481,7 +2497,7 @@
             this.label89.AutoSize = true;
             this.label89.Font = new System.Drawing.Font("Segoe UI Black", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label89.ForeColor = System.Drawing.Color.Blue;
-            this.label89.Location = new System.Drawing.Point(465, 20780);
+            this.label89.Location = new System.Drawing.Point(465, 20940);
             this.label89.Name = "label89";
             this.label89.Size = new System.Drawing.Size(434, 13);
             this.label89.TabIndex = 107;
@@ -2491,6 +2507,8 @@
             // panel2
             // 
             this.panel2.AutoScroll = true;
+            this.panel2.Controls.Add(this.checklistPanel);
+            this.panel2.Controls.Add(this.additionalFilePanel);
             this.panel2.Controls.Add(this.datetimeTarget);
             this.panel2.Controls.Add(this.panel25);
             this.panel2.Controls.Add(this.panelUploadFile);
@@ -2538,6 +2556,151 @@
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(1501, 1090);
             this.panel2.TabIndex = 65;
+            // 
+            // checklistPanel
+            // 
+            this.checklistPanel.BackColor = System.Drawing.Color.Black;
+            this.checklistPanel.Controls.Add(this.panel31);
+            this.checklistPanel.Controls.Add(this.label98);
+            this.checklistPanel.Controls.Add(this.checklistPath);
+            this.checklistPanel.Controls.Add(this.checklistSelect);
+            this.checklistPanel.Location = new System.Drawing.Point(829, 968);
+            this.checklistPanel.Name = "checklistPanel";
+            this.checklistPanel.Size = new System.Drawing.Size(300, 53);
+            this.checklistPanel.TabIndex = 142;
+            // 
+            // panel31
+            // 
+            this.panel31.BackColor = System.Drawing.Color.Khaki;
+            this.panel31.Controls.Add(this.label97);
+            this.panel31.Dock = System.Windows.Forms.DockStyle.Left;
+            this.panel31.Location = new System.Drawing.Point(0, 0);
+            this.panel31.Name = "panel31";
+            this.panel31.Size = new System.Drawing.Size(29, 53);
+            this.panel31.TabIndex = 139;
+            // 
+            // label97
+            // 
+            this.label97.AutoSize = true;
+            this.label97.BackColor = System.Drawing.Color.Khaki;
+            this.label97.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label97.ForeColor = System.Drawing.Color.Black;
+            this.label97.Location = new System.Drawing.Point(2, 15);
+            this.label97.Name = "label97";
+            this.label97.Size = new System.Drawing.Size(30, 20);
+            this.label97.TabIndex = 29;
+            this.label97.Text = "12.";
+            this.label97.Click += new System.EventHandler(this.label97_Click);
+            // 
+            // label98
+            // 
+            this.label98.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.label98.AutoSize = true;
+            this.label98.Font = new System.Drawing.Font("Segoe UI Black", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label98.ForeColor = System.Drawing.Color.White;
+            this.label98.Location = new System.Drawing.Point(38, 3);
+            this.label98.Name = "label98";
+            this.label98.Size = new System.Drawing.Size(62, 13);
+            this.label98.TabIndex = 134;
+            this.label98.Text = "Checklist :";
+            // 
+            // checklistPath
+            // 
+            this.checklistPath.Location = new System.Drawing.Point(36, 19);
+            this.checklistPath.Name = "checklistPath";
+            this.checklistPath.ReadOnly = true;
+            this.checklistPath.Size = new System.Drawing.Size(143, 28);
+            this.checklistPath.TabIndex = 135;
+            this.checklistPath.Text = "";
+            this.checklistPath.TextChanged += new System.EventHandler(this.checklistPath_TextChanged);
+            // 
+            // checklistSelect
+            // 
+            this.checklistSelect.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(114)))), ((int)(((byte)(155)))));
+            this.checklistSelect.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(91)))), ((int)(((byte)(124)))));
+            this.checklistSelect.FlatAppearance.BorderSize = 2;
+            this.checklistSelect.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.checklistSelect.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.checklistSelect.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.checklistSelect.Location = new System.Drawing.Point(185, 19);
+            this.checklistSelect.Name = "checklistSelect";
+            this.checklistSelect.Size = new System.Drawing.Size(109, 28);
+            this.checklistSelect.TabIndex = 136;
+            this.checklistSelect.Text = "SELECT FILE";
+            this.checklistSelect.UseVisualStyleBackColor = false;
+            this.checklistSelect.Click += new System.EventHandler(this.checklistSelect_Click);
+            // 
+            // additionalFilePanel
+            // 
+            this.additionalFilePanel.BackColor = System.Drawing.Color.Black;
+            this.additionalFilePanel.Controls.Add(this.panel29);
+            this.additionalFilePanel.Controls.Add(this.label96);
+            this.additionalFilePanel.Controls.Add(this.additionalFileUpload);
+            this.additionalFilePanel.Controls.Add(this.additionalFileUploadSelect);
+            this.additionalFilePanel.Location = new System.Drawing.Point(1184, 967);
+            this.additionalFilePanel.Name = "additionalFilePanel";
+            this.additionalFilePanel.Size = new System.Drawing.Size(300, 53);
+            this.additionalFilePanel.TabIndex = 141;
+            // 
+            // panel29
+            // 
+            this.panel29.BackColor = System.Drawing.Color.Khaki;
+            this.panel29.Controls.Add(this.label95);
+            this.panel29.Dock = System.Windows.Forms.DockStyle.Left;
+            this.panel29.Location = new System.Drawing.Point(0, 0);
+            this.panel29.Name = "panel29";
+            this.panel29.Size = new System.Drawing.Size(29, 53);
+            this.panel29.TabIndex = 139;
+            // 
+            // label95
+            // 
+            this.label95.AutoSize = true;
+            this.label95.BackColor = System.Drawing.Color.Khaki;
+            this.label95.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label95.ForeColor = System.Drawing.Color.Black;
+            this.label95.Location = new System.Drawing.Point(2, 15);
+            this.label95.Name = "label95";
+            this.label95.Size = new System.Drawing.Size(30, 20);
+            this.label95.TabIndex = 29;
+            this.label95.Text = "13.";
+            // 
+            // label96
+            // 
+            this.label96.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.label96.AutoSize = true;
+            this.label96.Font = new System.Drawing.Font("Segoe UI Black", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label96.ForeColor = System.Drawing.Color.White;
+            this.label96.Location = new System.Drawing.Point(38, 3);
+            this.label96.Name = "label96";
+            this.label96.Size = new System.Drawing.Size(50, 13);
+            this.label96.TabIndex = 134;
+            this.label96.Text = "Others :";
+            // 
+            // additionalFileUpload
+            // 
+            this.additionalFileUpload.Location = new System.Drawing.Point(36, 19);
+            this.additionalFileUpload.Name = "additionalFileUpload";
+            this.additionalFileUpload.ReadOnly = true;
+            this.additionalFileUpload.Size = new System.Drawing.Size(144, 28);
+            this.additionalFileUpload.TabIndex = 135;
+            this.additionalFileUpload.Text = "";
+            this.additionalFileUpload.TextChanged += new System.EventHandler(this.additionalFileUpload_TextChanged);
+            // 
+            // additionalFileUploadSelect
+            // 
+            this.additionalFileUploadSelect.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(114)))), ((int)(((byte)(155)))));
+            this.additionalFileUploadSelect.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(91)))), ((int)(((byte)(124)))));
+            this.additionalFileUploadSelect.FlatAppearance.BorderSize = 2;
+            this.additionalFileUploadSelect.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.additionalFileUploadSelect.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.additionalFileUploadSelect.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.additionalFileUploadSelect.Location = new System.Drawing.Point(186, 19);
+            this.additionalFileUploadSelect.Name = "additionalFileUploadSelect";
+            this.additionalFileUploadSelect.Size = new System.Drawing.Size(109, 28);
+            this.additionalFileUploadSelect.TabIndex = 136;
+            this.additionalFileUploadSelect.Text = "SELECT FILE";
+            this.additionalFileUploadSelect.UseVisualStyleBackColor = false;
+            this.additionalFileUploadSelect.Click += new System.EventHandler(this.additionalFileUploadSelect_Click);
             // 
             // datetimeTarget
             // 
@@ -2651,7 +2814,7 @@
             this.panelUploadFile.Controls.Add(this.btnSelectFile);
             this.panelUploadFile.Location = new System.Drawing.Point(461, 967);
             this.panelUploadFile.Name = "panelUploadFile";
-            this.panelUploadFile.Size = new System.Drawing.Size(597, 53);
+            this.panelUploadFile.Size = new System.Drawing.Size(300, 53);
             this.panelUploadFile.TabIndex = 140;
             // 
             // panel14
@@ -2682,18 +2845,18 @@
             this.label69.AutoSize = true;
             this.label69.Font = new System.Drawing.Font("Segoe UI Black", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label69.ForeColor = System.Drawing.Color.White;
-            this.label69.Location = new System.Drawing.Point(33, 3);
+            this.label69.Location = new System.Drawing.Point(38, 4);
             this.label69.Name = "label69";
-            this.label69.Size = new System.Drawing.Size(84, 13);
+            this.label69.Size = new System.Drawing.Size(133, 13);
             this.label69.TabIndex = 134;
-            this.label69.Text = "UPLOAD FILE :";
+            this.label69.Text = "Cargo Photo and Label:";
             // 
             // richtxtFilePath
             // 
             this.richtxtFilePath.Location = new System.Drawing.Point(36, 19);
             this.richtxtFilePath.Name = "richtxtFilePath";
             this.richtxtFilePath.ReadOnly = true;
-            this.richtxtFilePath.Size = new System.Drawing.Size(441, 28);
+            this.richtxtFilePath.Size = new System.Drawing.Size(143, 28);
             this.richtxtFilePath.TabIndex = 135;
             this.richtxtFilePath.Text = "";
             this.richtxtFilePath.TextChanged += new System.EventHandler(this.richtxtFilePath_TextChanged);
@@ -2706,7 +2869,7 @@
             this.btnSelectFile.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSelectFile.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSelectFile.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.btnSelectFile.Location = new System.Drawing.Point(481, 19);
+            this.btnSelectFile.Location = new System.Drawing.Point(185, 19);
             this.btnSelectFile.Name = "btnSelectFile";
             this.btnSelectFile.Size = new System.Drawing.Size(109, 28);
             this.btnSelectFile.TabIndex = 136;
@@ -2729,7 +2892,7 @@
             this.checkUrgent.AutoSize = true;
             this.checkUrgent.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.checkUrgent.ForeColor = System.Drawing.Color.Gray;
-            this.checkUrgent.Location = new System.Drawing.Point(1249, 983);
+            this.checkUrgent.Location = new System.Drawing.Point(1329, 1077);
             this.checkUrgent.Name = "checkUrgent";
             this.checkUrgent.Size = new System.Drawing.Size(148, 21);
             this.checkUrgent.TabIndex = 132;
@@ -2811,7 +2974,7 @@
             this.btnSubmit.FlatAppearance.BorderSize = 0;
             this.btnSubmit.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnSubmit.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.btnSubmit.Location = new System.Drawing.Point(1064, 966);
+            this.btnSubmit.Location = new System.Drawing.Point(1144, 1060);
             this.btnSubmit.Name = "btnSubmit";
             this.btnSubmit.Size = new System.Drawing.Size(179, 53);
             this.btnSubmit.TabIndex = 128;
@@ -2895,7 +3058,7 @@
             this.button3.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.button3.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button3.ForeColor = System.Drawing.Color.White;
-            this.button3.Location = new System.Drawing.Point(1324, 20482);
+            this.button3.Location = new System.Drawing.Point(1324, 20642);
             this.button3.Name = "button3";
             this.button3.Size = new System.Drawing.Size(156, 37);
             this.button3.TabIndex = 121;
@@ -2911,7 +3074,7 @@
             this.btnForApprovalNotif.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnForApprovalNotif.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnForApprovalNotif.ForeColor = System.Drawing.Color.White;
-            this.btnForApprovalNotif.Location = new System.Drawing.Point(1324, 20534);
+            this.btnForApprovalNotif.Location = new System.Drawing.Point(1324, 20694);
             this.btnForApprovalNotif.Name = "btnForApprovalNotif";
             this.btnForApprovalNotif.Size = new System.Drawing.Size(156, 37);
             this.btnForApprovalNotif.TabIndex = 118;
@@ -2923,7 +3086,7 @@
             this.label83.AutoSize = true;
             this.label83.Font = new System.Drawing.Font("Segoe UI Black", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label83.ForeColor = System.Drawing.Color.Blue;
-            this.label83.Location = new System.Drawing.Point(478, 20505);
+            this.label83.Location = new System.Drawing.Point(478, 20665);
             this.label83.Name = "label83";
             this.label83.Size = new System.Drawing.Size(434, 13);
             this.label83.TabIndex = 117;
@@ -2936,7 +3099,7 @@
             this.label84.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.label84.AutoSize = true;
             this.label84.Font = new System.Drawing.Font("Segoe UI Semibold", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label84.Location = new System.Drawing.Point(477, 20528);
+            this.label84.Location = new System.Drawing.Point(477, 20688);
             this.label84.Name = "label84";
             this.label84.Size = new System.Drawing.Size(157, 13);
             this.label84.TabIndex = 116;
@@ -2949,7 +3112,7 @@
             this.textBox27.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.textBox27.Font = new System.Drawing.Font("Segoe UI Semibold", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox27.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.textBox27.Location = new System.Drawing.Point(636, 20521);
+            this.textBox27.Location = new System.Drawing.Point(636, 20681);
             this.textBox27.Name = "textBox27";
             this.textBox27.Size = new System.Drawing.Size(107, 27);
             this.textBox27.TabIndex = 115;
@@ -3041,6 +3204,14 @@
             this.panel9.PerformLayout();
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
+            this.checklistPanel.ResumeLayout(false);
+            this.checklistPanel.PerformLayout();
+            this.panel31.ResumeLayout(false);
+            this.panel31.PerformLayout();
+            this.additionalFilePanel.ResumeLayout(false);
+            this.additionalFilePanel.PerformLayout();
+            this.panel29.ResumeLayout(false);
+            this.panel29.PerformLayout();
             this.panel25.ResumeLayout(false);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
@@ -3276,5 +3447,17 @@
         private System.Windows.Forms.Label lblRandomCode3;
         private System.Windows.Forms.Label label94;
         private System.Windows.Forms.DateTimePicker datetimeTarget;
+        private System.Windows.Forms.Panel additionalFilePanel;
+        private System.Windows.Forms.Panel panel29;
+        private System.Windows.Forms.Label label95;
+        private System.Windows.Forms.Label label96;
+        private System.Windows.Forms.RichTextBox additionalFileUpload;
+        private System.Windows.Forms.Button additionalFileUploadSelect;
+        private System.Windows.Forms.Panel checklistPanel;
+        private System.Windows.Forms.Panel panel31;
+        private System.Windows.Forms.Label label97;
+        private System.Windows.Forms.Label label98;
+        private System.Windows.Forms.RichTextBox checklistPath;
+        private System.Windows.Forms.Button checklistSelect;
     }
 }
